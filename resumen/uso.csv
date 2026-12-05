@@ -1,2 +1,10 @@
 tipo,poste,nombre,linea,veces
-visitas,,,,0
+visitas,,,,28
+poste_consultado,115,Av. Ilustración  / Parque Félix De Azara,,2
+poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,2
+poste_consultado,236,Av. San Juan Bosco N.º 7,,1
+poste_consultado,798,Sobrarbe N.º 3,,1
+linea,,,35,9
+linea,,,23,1
+linea,,,28,1
+linea,,,41,1
