@@ -6,6 +6,8 @@ Datos abiertos y analítica **anónima** de [ZGZ Desplázate](https://desplazate
 
 **Visor público:** https://kourtincat.github.io/2611_zgzdesplazate-data/
 
+**Código en GitHub:** [datos (este repositorio)](https://github.com/kourtincat/2611_zgzdesplazate-data) · [app ZGZ Desplázate](https://github.com/kourtincat/2611_zgzdesplazate)
+
 Se actualiza cada noche desde el servidor de la app. Proyecto de investigación y desarrollo profesional personal de [Fleur Courtin (kourtin)](https://www.linkedin.com/in/kourtin/). No oficial: sin relación con Avanza Zaragoza ni con el Ayuntamiento de Zaragoza.
 
 ## Qué hay
