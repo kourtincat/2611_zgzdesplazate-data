@@ -1,0 +1,42 @@
+# Vigilancia gratuita: cada 30 min comprueba que la app responde. Si falla dos veces seguidas, abre una incidencia
+# (GitHub avisa por correo a quien vigila el repositorio) y la cierra sola cuando vuelve.
+name: Vigilancia de la web
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comprobar la web y la API
+        id: check
+        run: |
+          ok=1
+          for url in "https://desplazate.kourtin.com/" "https://desplazate.kourtin.com/api/health"; do
+            for intento in 1 2; do
+              code=$(curl -s -o /dev/null -w "%{http_code}" -m 20 "$url" || echo 000)
+              [ "$code" = "200" ] && break
+              sleep 60
+            done
+            echo "$url -> $code"
+            [ "$code" = "200" ] || ok=0
+          done
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
+      - name: Abrir o cerrar la incidencia
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const ok = "${{ steps.check.outputs.ok }}" === "1";
+            const title = "La web no responde";
+            const { data: open } = await github.rest.issues.listForRepo({ ...context.repo, state: "open", labels: "caida" });
+            if (!ok && !open.length) {
+              await github.rest.issues.create({ ...context.repo, title, labels: ["caida"],
+                body: `https://desplazate.kourtin.com no responde desde ${new Date().toISOString()}. Esta incidencia se cerrará sola cuando vuelva.` });
+            }
+            if (ok) for (const i of open) {
+              await github.rest.issues.createComment({ ...context.repo, issue_number: i.number, body: `Vuelve a responder (${new Date().toISOString()}).` });
+              await github.rest.issues.update({ ...context.repo, issue_number: i.number, state: "closed" });
+            }
