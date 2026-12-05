@@ -1,4 +1,6 @@
-# Desplázate Zaragoza · datos abiertos
+# ZGZ Desplázate · datos abiertos
+
+*by* **kourtin.** — medir, no suponer: lo que tarda de verdad el bus en Zaragoza, en abierto.
 
 Datos abiertos y analítica **anónima** de [ZGZ Desplázate](https://desplazate.kourtin.com), la app de bus, tranvía y Bizi de Zaragoza.
 
@@ -41,4 +43,6 @@ Los tiempos de paso de origen son de Avanza Zaragoza; aquí sólo se publican es
 
 ---
 
-*by [kourtin](https://kourtin.com)*
+---
+
+**ZGZ Desplázate** · *by* [**kourtin.**](https://kourtin.com)
