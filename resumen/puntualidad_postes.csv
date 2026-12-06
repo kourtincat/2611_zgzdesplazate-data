@@ -9,6 +9,7 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 21,154,Av. De Madrid N.º 36,21+,1,-24.1,-24.1,-24.1,0,0
 21,154,Av. De Madrid N.º 36,3-5,1,0.9,0.9,0.9,100,0
 21,154,Av. De Madrid N.º 36,0-2,1,0,0,0,100,0
+21,154,Av. De Madrid N.º 36,11-20,1,24.3,24.3,24.3,0,100
 21,158,Av. De Madrid N.º 94 / Plaza Huesca,21+,1,-24.1,-24.1,-24.1,0,0
 21,158,Av. De Madrid N.º 94 / Plaza Huesca,3-5,2,1.1,0.8,1.5,100,0
 21,163,Av. De Madrid N.º 134 / Rioja,3-5,3,0.5,0.3,13.3,67,33
@@ -16,6 +17,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 21,163,Av. De Madrid N.º 134 / Rioja,6-10,1,1.8,1.8,1.8,100,0
 21,167,Av. De Madrid N.º 158,3-5,1,26,26,26,0,100
 21,171,Av. De Madrid N.º 183,0-2,1,28.2,28.2,28.2,0,100
+21,180,Av. De Madrid N.º 285 / Los Enlaces,11-20,3,0,-0.5,0.2,100,0
+21,180,Av. De Madrid N.º 285 / Los Enlaces,6-10,2,-0.5,-0.5,-0.5,100,0
+21,180,Av. De Madrid N.º 285 / Los Enlaces,3-5,1,1.5,1.5,1.5,100,0
+21,180,Av. De Madrid N.º 285 / Los Enlaces,0-2,1,1,1,1,100,0
 21,203,Av. Puente Del Pilar / Colegio,6-10,8,1,0,2.3,75,25
 21,203,Av. Puente Del Pilar / Colegio,3-5,9,0.5,0.5,1.5,78,22
 21,203,Av. Puente Del Pilar / Colegio,0-2,2,1.3,1.1,1.4,100,0
@@ -220,6 +225,7 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 23,3063,G. Gómez Avellaneda / Rosalía De Castro,6-10,4,1,-1.4,1.8,50,25
 23,3063,G. Gómez Avellaneda / Rosalía De Castro,3-5,6,1.3,0.8,1.6,100,0
 23,3063,G. Gómez Avellaneda / Rosalía De Castro,0-2,2,1.3,1.1,1.4,100,0
+23,3075,Plaza Europa,11-20,1,27.1,27.1,27.1,0,100
 25,354,Carretera Castellón / Gasolinera,0-2,1,27.4,27.4,27.4,0,100
 25,599,Miguel Servet N.º 199,11-20,2,19.8,15.9,23.7,0,100
 25,3018,Av. Cesáreo Alierta / 3er Cinturón,11-20,1,25.6,25.6,25.6,0,100
@@ -525,9 +531,16 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,3-5,4,1,0.3,1.6,100,0
 32,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,0-2,3,-0.5,-0.7,1,67,33
 32,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,21+,1,-14,-14,-14,0,0
+33,93,Av. César Augusto / Morería,11-20,1,7.4,7.4,7.4,0,100
+33,152,Av. De Madrid N.º 29 / Aljafería,21+,2,0.8,0.1,1.4,100,0
+33,152,Av. De Madrid N.º 29 / Aljafería,11-20,2,2.5,1.5,3.5,50,50
 33,163,Av. De Madrid N.º 134 / Rioja,11-20,1,18,18,18,0,100
+33,165,Av. De Madrid N.º 139,21+,1,19,19,19,0,100
 33,167,Av. De Madrid N.º 158,0-2,1,1.1,1.1,1.1,100,0
 33,169,Av. De Madrid N.º 170,3-5,1,1.5,1.5,1.5,100,0
+33,171,Av. De Madrid N.º 183,21+,1,21,21,21,0,100
+33,173,Av. De Madrid N.º 215,11-20,1,22,22,22,0,100
+33,176,Av. De Madrid N.º 241,11-20,1,22.4,22.4,22.4,0,100
 33,317,Conde De Aranda N.º 3  / Colegio,11-20,1,12,12,12,0,100
 33,320,Conde De Aranda N.º 41,11-20,1,14,14,14,0,100
 33,324,Conde De Aranda N.º 122 / Plaza Del Portillo,11-20,1,17.4,17.4,17.4,0,100
@@ -690,7 +703,7 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 35,777,Av. San Juan De La Peña N.º 167 / Del Somport,11-20,16,3,1.4,5.4,44,56
 35,777,Av. San Juan De La Peña N.º 167 / Del Somport,6-10,16,2.4,1,4.9,44,56
 35,777,Av. San Juan De La Peña N.º 167 / Del Somport,3-5,9,1.6,0.7,2.5,67,33
-35,777,Av. San Juan De La Peña N.º 167 / Del Somport,0-2,5,1.5,1.5,1.5,80,20
+35,777,Av. San Juan De La Peña N.º 167 / Del Somport,0-2,6,1.5,1.5,3.2,67,33
 35,777,Av. San Juan De La Peña N.º 167 / Del Somport,21+,6,3.5,2.4,3.9,33,67
 35,779,Av. San Juan De La Peña N.º 182,6-10,6,2.5,1.8,3.5,33,67
 35,779,Av. San Juan De La Peña N.º 182,3-5,2,3.5,2.8,4.3,50,50
@@ -750,10 +763,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 35,3023,Av. San Juan De La Peña N.º 37,11-20,7,5,2,6.3,14,71
 35,3023,Av. San Juan De La Peña N.º 37,0-2,2,2,1.5,2.5,50,50
 35,3032,Asalto / Edificio Trovador,11-20,1,15.4,15.4,15.4,0,100
-35,3502,Av. San Juan De La Peña N.º 94,3-5,6,0.3,0,2.6,67,33
-35,3502,Av. San Juan De La Peña N.º 94,0-2,1,3,3,3,0,100
-35,3502,Av. San Juan De La Peña N.º 94,11-20,3,-2.1,-2.8,-1.8,33,0
-35,3502,Av. San Juan De La Peña N.º 94,6-10,6,0.9,0.2,1.4,83,0
+35,3502,Av. San Juan De La Peña N.º 94,3-5,8,1.3,0,4,63,38
+35,3502,Av. San Juan De La Peña N.º 94,0-2,2,2.8,2.6,2.9,0,100
+35,3502,Av. San Juan De La Peña N.º 94,11-20,5,-1.5,-2.1,4,20,40
+35,3502,Av. San Juan De La Peña N.º 94,6-10,8,1.3,0.6,2.4,63,25
 35,3503,Av. San Juan De La Peña / Cno. Los Molinos,6-10,5,1,0,3.4,40,40
 35,3503,Av. San Juan De La Peña / Cno. Los Molinos,3-5,4,0.3,-1.5,2.3,75,25
 35,3503,Av. San Juan De La Peña / Cno. Los Molinos,0-2,2,1.3,0.6,1.9,50,50
