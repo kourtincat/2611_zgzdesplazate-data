@@ -1,0 +1,25 @@
+tipo,poste,nombre,linea,veces
+visitas,,,,111
+poste_consultado,236,Av. San Juan Bosco N.º 7,,9
+poste_consultado,218,Av. Salvador Allende / Del Somport,,2
+poste_consultado,356,Ctra. Castellón / Pol. Ind. San Valero,,2
+poste_consultado,2422,Un americano en París,,1
+linea,,,35,23
+linea,,,TRA,13
+linea,,,36,11
+linea,,,25,3
+linea,,,29,3
+linea,,,53,3
+linea,,,22,2
+linea,,,31,2
+linea,,,N3,2
+linea,,,CI1,2
+linea,,,21,1
+linea,,,33,1
+linea,,,42,1
+linea,,,52,1
+linea,,,N6,1
+linea,,,N2,1
+linea,,,N7,1
+subida,1801,Romareda,TRA,1
+bajada,2401,Cantando bajo la lluvia,TRA,1
