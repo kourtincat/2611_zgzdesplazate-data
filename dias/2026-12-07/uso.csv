@@ -1,0 +1,13 @@
+tipo,poste,nombre,linea,veces
+visitas,,,,12
+poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,3
+poste_consultado,688,P. Reyes De Aragón N.º 24,,2
+poste_consultado,296,Camino Del Pilón N.º 57,,1
+linea,,,36,3
+linea,,,29,1
+linea,,,52,1
+linea,,,TRA,1
+subida,296,Camino Del Pilón N.º 57,52,1
+subida,182,Av. De Navarra N.º 1,36,1
+bajada,3008,Av. César Augusto N.º 3 / Puerta Del Carmen,52,1
+bajada,15,Camino De Juslibol,36,1
