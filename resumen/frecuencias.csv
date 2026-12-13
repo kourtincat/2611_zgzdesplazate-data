@@ -413,6 +413,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 35,laborable,22,106,44,43.5,73
 35,laborable,23,63,58.4,43.6,64.5
 35,sábado,0,2,54.1,37.3,70.8
+35,sábado,15,1,15.3,15.3,15.3
 35,sábado,17,9,6.1,5,8.4
 35,sábado,18,30,25.2,9.6,47.5
 35,sábado,19,90,15,7.5,22.7

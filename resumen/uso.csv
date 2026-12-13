@@ -1,8 +1,9 @@
 tipo,poste,nombre,linea,veces
-visitas,,,,176
-poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,10
+visitas,,,,187
+poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,11
 poste_consultado,236,Av. San Juan Bosco N.º 7,,10
 poste_consultado,1228,P. De La Constitución / Patio De La Infanta,,4
+poste_consultado,1312,Paseo De La Ribera / Cosuenda,,2
 poste_consultado,688,P. Reyes De Aragón N.º 24,,2
 poste_consultado,218,Av. Salvador Allende / Del Somport,,2
 poste_consultado,356,Ctra. Castellón / Pol. Ind. San Valero,,2
@@ -10,24 +11,24 @@ poste_consultado,115,Av. Ilustración  / Parque Félix De Azara,,2
 poste_consultado,296,Camino Del Pilón N.º 57,,1
 poste_consultado,2422,Un americano en París,,1
 poste_consultado,798,Sobrarbe N.º 3,,1
-linea,,,35,40
-linea,,,36,20
-linea,,,TRA,17
+linea,,,35,43
+linea,,,36,21
+linea,,,TRA,19
+linea,,,32,6
 linea,,,50,5
 linea,,,29,4
 linea,,,25,3
 linea,,,53,3
+linea,,,N6,2
 linea,,,52,2
 linea,,,22,2
 linea,,,31,2
 linea,,,N3,2
 linea,,,CI1,2
-linea,,,32,1
 linea,,,CI4,1
 linea,,,21,1
 linea,,,33,1
 linea,,,42,1
-linea,,,N6,1
 linea,,,N2,1
 linea,,,N7,1
 linea,,,23,1

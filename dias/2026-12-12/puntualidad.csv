@@ -1,0 +1,46 @@
+linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_min,pct_a_tiempo_2min,pct_mas_tarde
+21,56,Av. De Cataluña N.º 74 / Plaza Mozart,3-5,1,10.3,10.3,10.3,0,100
+21,171,Av. De Madrid N.º 183,6-10,1,9.4,9.4,9.4,0,100
+21,173,Av. De Madrid N.º 215,6-10,1,8.3,8.3,8.3,0,100
+21,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,1,12.8,12.8,12.8,0,100
+28,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,0-2,1,13.3,13.3,13.3,0,100
+30,1228,P. De La Constitución / Patio De La Infanta,3-5,1,12.2,12.2,12.2,0,100
+32,75,Av. De Cataluña N.º 290,0-2,1,14.4,14.4,14.4,0,100
+32,80,Av. De Cataluña / Puente Del Gállego,3-5,1,13.4,13.4,13.4,0,100
+32,165,Av. De Madrid N.º 139,6-10,1,6.4,6.4,6.4,0,100
+32,171,Av. De Madrid N.º 183,6-10,1,8.4,8.4,8.4,0,100
+32,173,Av. De Madrid N.º 215,6-10,1,10.4,10.4,10.4,0,100
+32,208,Av. Real Zaragoza N.º 65,0-2,1,13.3,13.3,13.3,0,100
+32,309,Celso Emilio Ferreiro N.º 12,3-5,1,12.8,12.8,12.8,0,100
+32,320,Conde De Aranda N.º 41,21+,1,-6.6,-6.6,-6.6,0,0
+32,320,Conde De Aranda N.º 41,3-5,1,-0.9,-0.9,-0.9,100,0
+32,714,Conde De Aranda / Plaza Del Portillo,21+,1,-4.6,-4.6,-4.6,0,0
+32,714,Conde De Aranda / Plaza Del Portillo,0-2,1,-0.9,-0.9,-0.9,100,0
+32,749,Ramiro I De Aragón N.º 24,3-5,1,11.8,11.8,11.8,0,100
+32,787,San Vicente De Paúl N.º 3,3-5,1,12.8,12.8,12.8,0,100
+32,3032,Asalto / Edificio Trovador,0-2,1,13.3,13.3,13.3,0,100
+32,3515,Av. De Cataluña / Gasolinera,3-5,1,12.3,12.3,12.3,0,100
+32,3516,Av. De Cataluña / Río Martín,3-5,1,12.4,12.4,12.4,0,100
+32,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,3-5,1,12.4,12.4,12.4,0,100
+33,155,Av. De Madrid N.º 38,3-5,1,12.8,12.8,12.8,0,100
+33,161,Av. De Madrid N.º 117,6-10,1,6.4,6.4,6.4,0,100
+33,163,Av. De Madrid N.º 134 / Rioja,6-10,1,8.8,8.8,8.8,0,100
+33,165,Av. De Madrid N.º 139,6-10,1,8.4,8.4,8.4,0,100
+33,173,Av. De Madrid N.º 215,6-10,1,10.4,10.4,10.4,0,100
+33,173,Av. De Madrid N.º 215,11-20,1,-13.9,-13.9,-13.9,0,0
+33,3008,Av. César Augusto N.º 3 / Puerta Del Carmen,0-2,1,13.3,13.3,13.3,0,100
+33,3037,Av. De Madrid N.º 58,3-5,1,10.8,10.8,10.8,0,100
+35,1258,P. De La Mina / Centro De Mayores,11-20,1,0.8,0.8,0.8,100,0
+35,3032,Asalto / Edificio Trovador,0-2,1,0.1,0.1,0.1,100,0
+38,1228,P. De La Constitución / Patio De La Infanta,0-2,1,14.4,14.4,14.4,0,100
+38,1258,P. De La Mina / Centro De Mayores,3-5,1,11.3,11.3,11.3,0,100
+39,56,Av. De Cataluña N.º 74 / Plaza Mozart,3-5,1,11.3,11.3,11.3,0,100
+40,1228,P. De La Constitución / Patio De La Infanta,3-5,1,12.2,12.2,12.2,0,100
+40,1258,P. De La Mina / Centro De Mayores,3-5,1,10.3,10.3,10.3,0,100
+50,3513,Av. De Cataluña N.º 98,3-5,1,12.3,12.3,12.3,0,100
+51,1228,P. De La Constitución / Patio De La Infanta,0-2,1,13.2,13.2,13.2,0,100
+51,3036,Av. De Madrid / Aljafería,3-5,1,11.8,11.8,11.8,0,100
+52,714,Conde De Aranda / Plaza Del Portillo,11-20,1,-0.6,-0.6,-0.6,100,0
+52,714,Conde De Aranda / Plaza Del Portillo,0-2,1,0.1,0.1,0.1,100,0
+CI3,160,Av. De Madrid N.º 108,3-5,1,12.8,12.8,12.8,0,100
+CI4,171,Av. De Madrid N.º 183,0-2,1,14.4,14.4,14.4,0,100

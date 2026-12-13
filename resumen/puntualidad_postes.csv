@@ -9,7 +9,7 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 21,55,Av. De Cataluña N.º 51,3-5,23,24.1,4,25.3,22,78
 21,55,Av. De Cataluña N.º 51,0-2,7,3.1,1.1,27,43,57
 21,55,Av. De Cataluña N.º 51,11-20,9,18.5,5.9,23.6,11,78
-21,56,Av. De Cataluña N.º 74 / Plaza Mozart,3-5,16,25.2,24.1,26,6,94
+21,56,Av. De Cataluña N.º 74 / Plaza Mozart,3-5,17,25,24,26,6,94
 21,56,Av. De Cataluña N.º 74 / Plaza Mozart,6-10,9,21.1,3.1,23,11,89
 21,56,Av. De Cataluña N.º 74 / Plaza Mozart,11-20,11,17,15.2,18.4,0,100
 21,56,Av. De Cataluña N.º 74 / Plaza Mozart,0-2,2,14,7.3,20.8,50,50
@@ -48,14 +48,14 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 21,169,Av. De Madrid N.º 170,6-10,12,22,16.2,22.4,8,92
 21,169,Av. De Madrid N.º 170,21+,1,19,19,19,0,100
 21,169,Av. De Madrid N.º 170,0-2,6,27.1,27,27.3,17,83
+21,171,Av. De Madrid N.º 183,6-10,9,20.5,9.4,22,0,100
 21,171,Av. De Madrid N.º 183,3-5,13,24.5,3,26.1,15,85
 21,171,Av. De Madrid N.º 183,11-20,18,15.1,14,24.6,0,100
 21,171,Av. De Madrid N.º 183,0-2,7,27.1,14.3,27.3,29,71
-21,171,Av. De Madrid N.º 183,6-10,8,20.9,15.4,22.3,0,100
 21,171,Av. De Madrid N.º 183,21+,1,20,20,20,0,100
+21,173,Av. De Madrid N.º 215,6-10,6,14.7,6.2,22.5,0,100
 21,173,Av. De Madrid N.º 215,11-20,14,16.3,13.3,17.1,0,100
 21,173,Av. De Madrid N.º 215,0-2,3,27,27,27.1,0,100
-21,173,Av. De Madrid N.º 215,6-10,5,21,5.5,23,0,100
 21,173,Av. De Madrid N.º 215,3-5,11,24.4,3,25.8,18,82
 21,173,Av. De Madrid N.º 215,21+,1,16,16,16,0,100
 21,175,Av. De Madrid N.º 220 / Los Enlaces,11-20,13,17.5,12.1,27.5,23,77
@@ -98,8 +98,8 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 21,632,P. De La Constitución N.º 11 / Plaza Aragón,21+,1,23,23,23,0,100
 21,632,P. De La Constitución N.º 11 / Plaza Aragón,11-20,8,14.5,13.4,19.4,0,100
 21,632,P. De La Constitución N.º 11 / Plaza Aragón,0-2,3,27.4,27.4,27.4,0,100
+21,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,8,25.8,25.3,26.4,0,100
 21,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,6-10,4,23,22.8,23,0,100
-21,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,7,26.1,25.4,26.4,0,100
 21,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,0-2,6,27,27,27.1,0,100
 21,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,11-20,8,17,16.1,19.9,0,100
 21,669,P. Pamplona N.º 4 / Plaza Paraiso,0-2,10,27.3,27.1,27.5,0,100
@@ -1271,11 +1271,11 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 28,3523,Av. De Cataluña N.º 225 / Gasolinera,21+,11,14.6,10.2,15.4,0,100
 28,3523,Av. De Cataluña N.º 225 / Gasolinera,11-20,6,12.7,12,13.8,0,100
 28,3523,Av. De Cataluña N.º 225 / Gasolinera,6-10,1,21.4,21.4,21.4,0,100
+28,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,0-2,4,4,1,8.1,50,50
 28,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,21+,7,14.7,13.9,15.8,14,86
 28,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,11-20,20,15.1,13.8,16.1,0,100
 28,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,6-10,11,6.5,2.5,19.3,27,73
 28,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,3-5,4,1.5,1.4,2.8,75,25
-28,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,0-2,3,1.5,0.5,4,67,33
 29,28,Av. Academia General Militar N.º 2,6-10,20,11.3,1.8,21.1,25,70
 29,28,Av. Academia General Militar N.º 2,0-2,4,14.2,1,27.4,50,50
 29,28,Av. Academia General Militar N.º 2,3-5,15,2.3,0.9,24.6,47,53
@@ -1539,7 +1539,7 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 30,1074,Salvador Minguijón N.º 64,11-20,6,16.6,14.8,17.8,0,100
 30,1074,Salvador Minguijón N.º 64,3-5,9,24.4,24,25,0,100
 30,1074,Salvador Minguijón N.º 64,6-10,5,22.5,20,23,0,100
-30,1228,P. De La Constitución / Patio De La Infanta,3-5,27,25.1,24.4,26,11,89
+30,1228,P. De La Constitución / Patio De La Infanta,3-5,28,25.1,24.4,26,11,89
 30,1228,P. De La Constitución / Patio De La Infanta,0-2,8,27,21.2,27.2,13,88
 30,1228,P. De La Constitución / Patio De La Infanta,11-20,10,15,13,15.9,0,80
 30,1228,P. De La Constitución / Patio De La Infanta,6-10,10,22.5,19.9,23,0,90
@@ -1832,17 +1832,17 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,73,Av. De Cataluña N.º 253,0-2,6,27,18.4,27.1,17,83
 32,73,Av. De Cataluña N.º 253,11-20,2,12.6,12,13.1,0,100
 32,73,Av. De Cataluña N.º 253,21+,3,21,18.8,21.9,0,100
+32,75,Av. De Cataluña N.º 290,0-2,3,27,20.7,27,0,100
 32,75,Av. De Cataluña N.º 290,6-10,11,21,11.5,22.7,18,82
 32,75,Av. De Cataluña N.º 290,21+,3,1,-9.8,8,33,33
 32,75,Av. De Cataluña N.º 290,3-5,8,24,17.9,24.5,25,75
 32,75,Av. De Cataluña N.º 290,11-20,17,15,13,17.1,18,82
-32,75,Av. De Cataluña N.º 290,0-2,2,27,27,27,0,100
 32,78,Av. De Cataluña / Balcón De San Lázaro,3-5,22,1.3,-0.9,21.5,59,41
 32,78,Av. De Cataluña / Balcón De San Lázaro,6-10,19,2,-0.2,11.1,32,47
 32,78,Av. De Cataluña / Balcón De San Lázaro,0-2,8,1.7,0,2.9,50,50
 32,78,Av. De Cataluña / Balcón De San Lázaro,11-20,13,14,4.9,19.6,15,85
+32,80,Av. De Cataluña / Puente Del Gállego,3-5,6,24.4,24.1,24.9,0,100
 32,80,Av. De Cataluña / Puente Del Gállego,6-10,9,19,3.5,20.1,22,78
-32,80,Av. De Cataluña / Puente Del Gállego,3-5,5,24.4,24.4,25,0,100
 32,80,Av. De Cataluña / Puente Del Gállego,11-20,16,15.9,12.2,18.1,19,81
 32,80,Av. De Cataluña / Puente Del Gállego,21+,1,-20.5,-20.5,-20.5,0,0
 32,80,Av. De Cataluña / Puente Del Gállego,0-2,1,1.5,1.5,1.5,100,0
@@ -1880,18 +1880,18 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,163,Av. De Madrid N.º 134 / Rioja,3-5,10,25.5,24.1,26.1,10,90
 32,163,Av. De Madrid N.º 134 / Rioja,21+,2,21.3,20.9,21.6,0,100
 32,163,Av. De Madrid N.º 134 / Rioja,0-2,1,27,27,27,0,100
+32,165,Av. De Madrid N.º 139,6-10,6,21.6,20.3,22.8,0,100
 32,165,Av. De Madrid N.º 139,0-2,3,27,27,27.2,0,100
 32,165,Av. De Madrid N.º 139,11-20,11,16.1,14.7,17.2,0,100
-32,165,Av. De Madrid N.º 139,6-10,5,22.1,21,23,0,100
 32,165,Av. De Madrid N.º 139,3-5,3,26.4,26.2,26.4,0,100
 32,165,Av. De Madrid N.º 139,21+,5,16.9,12.5,17.6,0,100
+32,171,Av. De Madrid N.º 183,6-10,8,13.8,1.9,20.8,38,63
 32,171,Av. De Madrid N.º 183,21+,10,16.4,13.8,19.4,0,100
-32,171,Av. De Madrid N.º 183,6-10,7,19.2,1.8,21.5,43,57
 32,171,Av. De Madrid N.º 183,11-20,19,14.5,12.4,16.1,0,89
 32,171,Av. De Madrid N.º 183,3-5,10,10.3,1.1,25.1,40,60
 32,171,Av. De Madrid N.º 183,0-2,2,14.4,8,20.9,50,50
+32,173,Av. De Madrid N.º 215,6-10,8,14.8,1,21.5,38,63
 32,173,Av. De Madrid N.º 215,21+,7,14.5,13.8,18.4,0,100
-32,173,Av. De Madrid N.º 215,6-10,7,19.2,1,22,43,57
 32,173,Av. De Madrid N.º 215,3-5,9,2,1.5,25,56,44
 32,173,Av. De Madrid N.º 215,11-20,14,15.9,13.6,17,0,93
 32,173,Av. De Madrid N.º 215,0-2,3,1,0.5,10.1,67,33
@@ -1900,11 +1900,11 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,203,Av. Puente Del Pilar / Colegio,11-20,19,14.4,-1.5,16.6,26,53
 32,203,Av. Puente Del Pilar / Colegio,21+,2,5.5,3.8,7.3,50,50
 32,203,Av. Puente Del Pilar / Colegio,0-2,3,27,13.8,27,33,67
+32,208,Av. Real Zaragoza N.º 65,0-2,2,20.4,16.9,23.9,0,100
 32,208,Av. Real Zaragoza N.º 65,11-20,12,18.1,14.9,20.2,0,100
 32,208,Av. Real Zaragoza N.º 65,3-5,2,25.8,25.6,25.9,0,100
 32,208,Av. Real Zaragoza N.º 65,6-10,2,21.4,20.4,22.4,0,100
 32,208,Av. Real Zaragoza N.º 65,21+,3,15.1,5.6,17.4,0,67
-32,208,Av. Real Zaragoza N.º 65,0-2,1,27.5,27.5,27.5,0,100
 32,240,Av. Santa Isabel N.º 9 / Av. De La Industria,6-10,10,22,21,22.5,20,80
 32,240,Av. Santa Isabel N.º 9 / Av. De La Industria,3-5,5,24,1.9,25,40,60
 32,240,Av. Santa Isabel N.º 9 / Av. De La Industria,0-2,1,2.6,2.6,2.6,0,100
@@ -1947,9 +1947,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,308,Comín Ros N.º 3,11-20,16,16.4,14.8,18.5,0,100
 32,308,Comín Ros N.º 3,0-2,4,27.4,24.8,27.4,0,100
 32,308,Comín Ros N.º 3,21+,2,14.3,11.8,16.9,0,100
+32,309,Celso Emilio Ferreiro N.º 12,3-5,8,25.1,21.9,25.5,13,88
 32,309,Celso Emilio Ferreiro N.º 12,6-10,5,22.4,21.4,23.1,0,100
 32,309,Celso Emilio Ferreiro N.º 12,11-20,18,16.2,14.1,27,0,100
-32,309,Celso Emilio Ferreiro N.º 12,3-5,7,25.2,25.1,25.7,14,86
 32,309,Celso Emilio Ferreiro N.º 12,21+,2,10.1,9.4,10.9,0,100
 32,309,Celso Emilio Ferreiro N.º 12,0-2,1,27,27,27,0,100
 32,315,Conde De Aranda N.º 2  / Colegio,0-2,5,27.1,27.1,27.4,0,100
@@ -1961,11 +1961,11 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,317,Conde De Aranda N.º 3  / Colegio,11-20,10,14.7,6.8,16.8,10,90
 32,317,Conde De Aranda N.º 3  / Colegio,0-2,4,16.8,6.3,27.2,0,100
 32,317,Conde De Aranda N.º 3  / Colegio,21+,3,16.9,5.9,20.8,0,67
-32,320,Conde De Aranda N.º 41,21+,4,16.4,11.6,20.9,0,100
+32,320,Conde De Aranda N.º 41,21+,5,12.8,8,20,0,80
+32,320,Conde De Aranda N.º 41,3-5,12,22.1,6.1,26,17,83
 32,320,Conde De Aranda N.º 41,11-20,17,15.4,10.4,16.5,12,88
 32,320,Conde De Aranda N.º 41,0-2,5,27,27,27,20,80
 32,320,Conde De Aranda N.º 41,6-10,9,19.4,7,22,0,100
-32,320,Conde De Aranda N.º 41,3-5,11,25,7.3,26.1,9,91
 32,321,Conde De Aranda N.º 62,0-2,4,27.3,20.1,27.4,25,75
 32,321,Conde De Aranda N.º 62,11-20,10,16.7,16.1,24.6,0,100
 32,321,Conde De Aranda N.º 62,6-10,5,21.4,20,21.5,20,80
@@ -2009,27 +2009,27 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,710,Plaza Aragón / Capitania,0-2,14,0.8,0,13,64,36
 32,710,Plaza Aragón / Capitania,11-20,20,7.6,-0.1,17.5,30,55
 32,710,Plaza Aragón / Capitania,21+,1,5.5,5.5,5.5,0,100
-32,714,Conde De Aranda / Plaza Del Portillo,0-2,5,27.1,27,27.4,20,80
+32,714,Conde De Aranda / Plaza Del Portillo,21+,6,20.9,1.5,26.1,0,67
+32,714,Conde De Aranda / Plaza Del Portillo,0-2,6,27.1,7.5,27.3,33,67
 32,714,Conde De Aranda / Plaza Del Portillo,6-10,11,19.4,2.2,23.1,9,73
 32,714,Conde De Aranda / Plaza Del Portillo,3-5,14,24.1,5.4,25.3,29,71
-32,714,Conde De Aranda / Plaza Del Portillo,21+,5,22,19.9,27.5,0,80
 32,714,Conde De Aranda / Plaza Del Portillo,11-20,17,15.4,11,17.4,6,88
 32,720,Plaza De España,6-10,20,3.4,1,10.8,40,60
 32,720,Plaza De España,3-5,24,2,1,16.1,54,46
 32,720,Plaza De España,11-20,25,12.5,2.5,16.4,24,76
 32,720,Plaza De España,0-2,8,1,0.9,7.9,75,25
 32,720,Plaza De España,21+,1,5.4,5.4,5.4,0,100
+32,749,Ramiro I De Aragón N.º 24,3-5,12,24.4,24.1,24.4,8,92
 32,749,Ramiro I De Aragón N.º 24,0-2,2,27,27,27,0,100
 32,749,Ramiro I De Aragón N.º 24,6-10,3,22,20.6,22.1,0,100
 32,749,Ramiro I De Aragón N.º 24,11-20,17,16.4,15.4,25.9,0,100
-32,749,Ramiro I De Aragón N.º 24,3-5,11,24.4,24.1,24.4,9,91
 32,749,Ramiro I De Aragón N.º 24,21+,2,4.3,1.1,7.4,50,50
 32,750,Ramón J. Sender N.º 4,11-20,11,16,14.3,21.3,0,100
 32,750,Ramón J. Sender N.º 4,6-10,6,21.3,20.2,23.1,0,100
 32,750,Ramón J. Sender N.º 4,3-5,5,25.1,25,26.4,0,100
 32,750,Ramón J. Sender N.º 4,0-2,2,27.2,27.1,27.3,0,100
 32,750,Ramón J. Sender N.º 4,21+,5,20.5,17,21.5,0,100
-32,787,San Vicente De Paúl N.º 3,3-5,1,24.4,24.4,24.4,0,100
+32,787,San Vicente De Paúl N.º 3,3-5,2,18.6,15.7,21.5,0,100
 32,787,San Vicente De Paúl N.º 3,11-20,5,24.6,24,26,0,100
 32,787,San Vicente De Paúl N.º 3,21+,1,22.5,22.5,22.5,0,100
 32,788,San Vicente De Paúl N.º 27,3-5,2,25.5,25.3,25.8,0,100
@@ -2068,9 +2068,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,3008,Av. César Augusto N.º 3 / Puerta Del Carmen,11-20,10,15.7,14,18.1,0,100
 32,3008,Av. César Augusto N.º 3 / Puerta Del Carmen,21+,5,11.9,7.1,18.6,20,80
 32,3008,Av. César Augusto N.º 3 / Puerta Del Carmen,0-2,4,27,20.6,27,25,75
+32,3032,Asalto / Edificio Trovador,0-2,9,27.1,27.1,27.4,0,100
 32,3032,Asalto / Edificio Trovador,6-10,6,22.1,19.9,22.4,0,100
 32,3032,Asalto / Edificio Trovador,11-20,11,17.4,15.8,22.3,0,100
-32,3032,Asalto / Edificio Trovador,0-2,8,27.1,27.1,27.4,0,100
 32,3032,Asalto / Edificio Trovador,21+,3,5,4.5,6.8,0,100
 32,3032,Asalto / Edificio Trovador,3-5,4,24.1,24.1,24.4,0,100
 32,3036,Av. De Madrid / Aljafería,3-5,15,24.1,2.4,24.8,27,73
@@ -2092,13 +2092,13 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,3514,Av. De Cataluña N.º 152 / Cme Grande Covián,6-10,8,19.2,17.7,22,13,88
 32,3514,Av. De Cataluña N.º 152 / Cme Grande Covián,21+,4,21.3,10.6,22.1,0,75
 32,3514,Av. De Cataluña N.º 152 / Cme Grande Covián,11-20,20,15.3,13.1,18.8,10,90
-32,3515,Av. De Cataluña / Gasolinera,3-5,7,24,11.8,24.7,29,71
+32,3515,Av. De Cataluña / Gasolinera,3-5,8,24,9.1,24.4,25,75
 32,3515,Av. De Cataluña / Gasolinera,21+,2,7.8,4.9,10.7,50,50
 32,3515,Av. De Cataluña / Gasolinera,6-10,10,14,2,21.8,30,70
 32,3515,Av. De Cataluña / Gasolinera,11-20,14,15.5,13.4,25.6,7,93
 32,3515,Av. De Cataluña / Gasolinera,0-2,3,27,27,27,0,100
+32,3516,Av. De Cataluña / Río Martín,3-5,10,25.2,24.5,25.9,10,90
 32,3516,Av. De Cataluña / Río Martín,21+,3,15,-6,21.8,0,67
-32,3516,Av. De Cataluña / Río Martín,3-5,9,25.4,25,26,11,89
 32,3516,Av. De Cataluña / Río Martín,6-10,11,20,9.8,22.7,9,73
 32,3516,Av. De Cataluña / Río Martín,11-20,13,14.4,13,16.4,0,85
 32,3516,Av. De Cataluña / Río Martín,0-2,2,27.4,27.4,27.4,0,100
@@ -2139,8 +2139,8 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,3524,Av. Puente Del Pilar N.º 3 / Puente De Hierro,3-5,2,25.8,25.4,26.1,0,100
 32,3524,Av. Puente Del Pilar N.º 3 / Puente De Hierro,11-20,3,27.5,20.8,28.2,0,100
 32,3524,Av. Puente Del Pilar N.º 3 / Puente De Hierro,21+,2,28.1,27.1,29,0,100
+32,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,3-5,10,8,1.6,25.1,40,60
 32,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,0-2,6,3.3,0.3,21.3,33,67
-32,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,3-5,9,3.5,1.5,25.4,44,56
 32,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,6-10,21,4.3,-0.5,19.5,19,67
 32,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,11-20,25,18,14,22.1,8,80
 32,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,21+,5,5,3,14.6,0,80
@@ -2166,7 +2166,7 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 33,152,Av. De Madrid N.º 29 / Aljafería,11-20,19,12.4,3.3,17.3,26,74
 33,152,Av. De Madrid N.º 29 / Aljafería,0-2,13,2.5,0.5,27.1,46,54
 33,152,Av. De Madrid N.º 29 / Aljafería,21+,3,2,0.8,8.8,67,33
-33,155,Av. De Madrid N.º 38,3-5,10,24.8,24,26.1,10,90
+33,155,Av. De Madrid N.º 38,3-5,11,24.5,18.4,26.1,9,91
 33,155,Av. De Madrid N.º 38,6-10,13,22.1,21.1,23,0,92
 33,155,Av. De Madrid N.º 38,0-2,3,27.1,13.5,27.3,33,67
 33,155,Av. De Madrid N.º 38,21+,4,18.9,16.8,20.6,0,100
@@ -2175,17 +2175,17 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 33,160,Av. De Madrid N.º 108,0-2,8,27,20.4,27.1,25,75
 33,160,Av. De Madrid N.º 108,11-20,5,13,-6.3,17.1,0,60
 33,160,Av. De Madrid N.º 108,6-10,8,22.8,19.9,23,0,100
+33,161,Av. De Madrid N.º 117,6-10,13,21.1,20,23.1,0,100
 33,161,Av. De Madrid N.º 117,3-5,12,26.1,24.9,26.1,0,100
-33,161,Av. De Madrid N.º 117,6-10,12,21.7,20,23.1,0,100
 33,161,Av. De Madrid N.º 117,11-20,6,15.7,14.4,17.9,0,100
 33,161,Av. De Madrid N.º 117,0-2,1,27,27,27,0,100
 33,161,Av. De Madrid N.º 117,21+,2,11,7.5,14.5,0,100
+33,163,Av. De Madrid N.º 134 / Rioja,6-10,7,21,19.7,22.1,0,100
 33,163,Av. De Madrid N.º 134 / Rioja,0-2,8,27,20.5,27.2,25,75
 33,163,Av. De Madrid N.º 134 / Rioja,3-5,14,25.3,24.5,26,14,86
 33,163,Av. De Madrid N.º 134 / Rioja,11-20,7,18,16,23.4,0,86
-33,163,Av. De Madrid N.º 134 / Rioja,6-10,6,21.5,20.3,22.1,0,100
 33,163,Av. De Madrid N.º 134 / Rioja,21+,1,14.5,14.5,14.5,0,100
-33,165,Av. De Madrid N.º 139,6-10,7,21.4,21.1,21.9,0,100
+33,165,Av. De Madrid N.º 139,6-10,8,21.3,21,21.7,0,100
 33,165,Av. De Madrid N.º 139,0-2,5,27,27,27,0,100
 33,165,Av. De Madrid N.º 139,3-5,9,25.1,25,25.4,0,100
 33,165,Av. De Madrid N.º 139,21+,3,19,9.5,20.5,33,67
@@ -2205,10 +2205,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 33,171,Av. De Madrid N.º 183,11-20,11,17,15.3,18.1,0,100
 33,171,Av. De Madrid N.º 183,6-10,11,19,6,22.8,9,91
 33,171,Av. De Madrid N.º 183,21+,3,20,11,20.5,33,67
+33,173,Av. De Madrid N.º 215,6-10,8,19.3,8.7,20.8,0,100
+33,173,Av. De Madrid N.º 215,11-20,9,16.5,14,17,0,89
 33,173,Av. De Madrid N.º 215,3-5,19,24.4,14,25.6,21,79
 33,173,Av. De Madrid N.º 215,0-2,10,27.1,27,27.3,10,90
-33,173,Av. De Madrid N.º 215,11-20,8,16.8,14.8,18.3,0,100
-33,173,Av. De Madrid N.º 215,6-10,7,19.5,11.3,21.2,0,100
 33,173,Av. De Madrid N.º 215,21+,1,21,21,21,0,100
 33,176,Av. De Madrid N.º 241,3-5,18,25.3,24.4,26.2,0,100
 33,176,Av. De Madrid N.º 241,6-10,7,23,22.2,23.1,0,100
@@ -2369,17 +2369,17 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 33,891,Sigües / Alcalá De La Selva,6-10,17,22,20.4,23,0,100
 33,891,Sigües / Alcalá De La Selva,11-20,9,16.4,15.4,27,0,100
 33,891,Sigües / Alcalá De La Selva,0-2,4,27.3,27.1,27.5,0,100
+33,3008,Av. César Augusto N.º 3 / Puerta Del Carmen,0-2,8,9.9,1,27,38,63
 33,3008,Av. César Augusto N.º 3 / Puerta Del Carmen,3-5,22,25.3,24.4,26,5,95
 33,3008,Av. César Augusto N.º 3 / Puerta Del Carmen,6-10,13,15.5,4,20.1,8,92
 33,3008,Av. César Augusto N.º 3 / Puerta Del Carmen,11-20,4,21.8,16.5,27.6,0,100
-33,3008,Av. César Augusto N.º 3 / Puerta Del Carmen,0-2,7,6.5,0.5,27,43,57
 33,3008,Av. César Augusto N.º 3 / Puerta Del Carmen,21+,2,13.3,11.4,15.1,0,100
 33,3036,Av. De Madrid / Aljafería,3-5,14,24.3,0.8,25,29,64
 33,3036,Av. De Madrid / Aljafería,0-2,7,27.1,27,27.4,14,86
 33,3036,Av. De Madrid / Aljafería,6-10,11,21,10.7,21.8,27,73
 33,3036,Av. De Madrid / Aljafería,11-20,8,16.8,15.4,18.4,0,100
 33,3036,Av. De Madrid / Aljafería,21+,1,28.5,28.5,28.5,0,100
-33,3037,Av. De Madrid N.º 58,3-5,12,25.4,24.4,26,0,100
+33,3037,Av. De Madrid N.º 58,3-5,13,25.4,24.1,26,0,100
 33,3037,Av. De Madrid N.º 58,6-10,14,21.2,20.4,22.3,0,100
 33,3037,Av. De Madrid N.º 58,0-2,8,27.4,27.4,27.5,0,100
 33,3037,Av. De Madrid N.º 58,11-20,9,18,17,29,0,100
@@ -2904,9 +2904,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 35,1248,P. De La Mina N.º 15,6-10,2,20.7,20,21.4,0,100
 35,1248,P. De La Mina N.º 15,3-5,1,25.4,25.4,25.4,0,100
 35,1248,P. De La Mina N.º 15,0-2,3,27.4,27.2,27.4,0,100
+35,1258,P. De La Mina / Centro De Mayores,11-20,8,15.5,13.2,19.6,13,88
 35,1258,P. De La Mina / Centro De Mayores,0-2,6,27.4,27.1,27.4,0,100
 35,1258,P. De La Mina / Centro De Mayores,6-10,12,21.3,19.9,23,0,83
-35,1258,P. De La Mina / Centro De Mayores,11-20,7,16,14.3,22,0,100
 35,1258,P. De La Mina / Centro De Mayores,21+,3,14,11.8,16.3,0,100
 35,1258,P. De La Mina / Centro De Mayores,3-5,6,24.6,24.4,24.9,0,100
 35,3001,P. Pamplona / Almagro,11-20,13,17.3,15.4,29,0,92
@@ -2919,9 +2919,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 35,3023,Av. San Juan De La Peña N.º 37,11-20,32,3,-1.5,12.6,22,53
 35,3023,Av. San Juan De La Peña N.º 37,0-2,21,2,0.2,3.6,57,43
 35,3023,Av. San Juan De La Peña N.º 37,21+,11,-3.5,-9.8,2.8,9,27
+35,3032,Asalto / Edificio Trovador,0-2,6,27.1,27,27.3,17,83
 35,3032,Asalto / Edificio Trovador,3-5,9,25.4,24.5,26.4,0,100
 35,3032,Asalto / Edificio Trovador,6-10,6,21.7,21.2,22.4,0,100
-35,3032,Asalto / Edificio Trovador,0-2,5,27.1,27.1,27.4,0,100
 35,3032,Asalto / Edificio Trovador,21+,5,-3,-6,11.6,0,40
 35,3032,Asalto / Edificio Trovador,11-20,11,16,15.4,17.5,0,100
 35,3502,Av. San Juan De La Peña N.º 94,3-5,39,4,1.3,25,36,62
@@ -3466,9 +3466,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 38,1166,Nuestra Señora De Los ángeles N.º 7,6-10,1,23.4,23.4,23.4,0,100
 38,1166,Nuestra Señora De Los ángeles N.º 7,11-20,8,17.7,15.2,26.5,0,100
 38,1166,Nuestra Señora De Los ángeles N.º 7,21+,2,21.5,18.5,24.5,0,100
+38,1228,P. De La Constitución / Patio De La Infanta,0-2,7,26.9,9.2,27,0,100
 38,1228,P. De La Constitución / Patio De La Infanta,3-5,7,19.5,3.6,24.5,14,86
 38,1228,P. De La Constitución / Patio De La Infanta,6-10,6,10.3,-0.7,21.5,50,50
-38,1228,P. De La Constitución / Patio De La Infanta,0-2,6,26.9,9.7,27,0,100
 38,1228,P. De La Constitución / Patio De La Infanta,11-20,11,14,11.4,16.7,9,82
 38,1228,P. De La Constitución / Patio De La Infanta,21+,6,13.3,11.1,15.4,0,100
 38,1248,P. De La Mina N.º 15,3-5,11,26,25.5,26.3,0,100
@@ -3476,7 +3476,7 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 38,1248,P. De La Mina N.º 15,6-10,3,22.4,21.8,22.7,0,100
 38,1248,P. De La Mina N.º 15,11-20,6,15.8,15,17.2,0,100
 38,1248,P. De La Mina N.º 15,21+,1,4.5,4.5,4.5,0,100
-38,1258,P. De La Mina / Centro De Mayores,3-5,11,25.1,25,25.8,0,100
+38,1258,P. De La Mina / Centro De Mayores,3-5,12,25.1,24.9,25.6,0,100
 38,1258,P. De La Mina / Centro De Mayores,11-20,7,16.1,14.5,17.6,0,100
 38,1258,P. De La Mina / Centro De Mayores,6-10,6,20.4,20.1,22.7,0,100
 38,1258,P. De La Mina / Centro De Mayores,0-2,4,27,27,27.1,0,100
@@ -3554,7 +3554,7 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 39,55,Av. De Cataluña N.º 51,0-2,6,4.2,3,21.7,17,83
 39,55,Av. De Cataluña N.º 51,11-20,2,16,16,16,0,100
 39,55,Av. De Cataluña N.º 51,21+,1,14,14,14,0,100
-39,56,Av. De Cataluña N.º 74 / Plaza Mozart,3-5,17,25,24,26,12,88
+39,56,Av. De Cataluña N.º 74 / Plaza Mozart,3-5,18,25,14.5,25.9,11,89
 39,56,Av. De Cataluña N.º 74 / Plaza Mozart,0-2,6,27.4,27.2,27.5,0,100
 39,56,Av. De Cataluña N.º 74 / Plaza Mozart,6-10,7,1.8,0,20.9,57,43
 39,56,Av. De Cataluña N.º 74 / Plaza Mozart,21+,2,9.6,6.8,12.3,0,100
@@ -3883,9 +3883,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 40,1164,Ceuta / Colegio,11-20,9,14.4,14,15,0,100
 40,1164,Ceuta / Colegio,3-5,21,25.1,24.4,26,0,100
 40,1164,Ceuta / Colegio,6-10,1,21,21,21,0,100
+40,1228,P. De La Constitución / Patio De La Infanta,3-5,25,24.5,24,25.4,16,84
 40,1228,P. De La Constitución / Patio De La Infanta,0-2,3,27,27,27.2,0,100
 40,1228,P. De La Constitución / Patio De La Infanta,6-10,10,10.8,1.3,20.6,40,60
-40,1228,P. De La Constitución / Patio De La Infanta,3-5,24,24.8,24,25.4,17,83
 40,1228,P. De La Constitución / Patio De La Infanta,11-20,10,15.1,14,17.8,10,90
 40,1228,P. De La Constitución / Patio De La Infanta,21+,2,14.2,12,16.4,0,100
 40,1248,P. De La Mina N.º 15,6-10,11,22,21.2,23.1,0,100
@@ -3893,7 +3893,7 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 40,1248,P. De La Mina N.º 15,11-20,9,14.2,13.4,14.4,0,100
 40,1248,P. De La Mina N.º 15,0-2,3,27.4,27.2,27.4,0,100
 40,1248,P. De La Mina N.º 15,21+,1,22.6,22.6,22.6,0,100
-40,1258,P. De La Mina / Centro De Mayores,3-5,14,26,25,26,7,93
+40,1258,P. De La Mina / Centro De Mayores,3-5,15,26,24.7,26,7,93
 40,1258,P. De La Mina / Centro De Mayores,0-2,6,27.2,27,27.4,17,83
 40,1258,P. De La Mina / Centro De Mayores,6-10,12,23.1,21.4,23.4,8,92
 40,1258,P. De La Mina / Centro De Mayores,21+,2,6.9,4.6,9.2,0,100
@@ -4981,9 +4981,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 50,3076,María Zambrano N.º 32 / Centro Comercial,3-5,3,2.5,1.3,13.8,33,67
 50,3076,María Zambrano N.º 32 / Centro Comercial,6-10,6,20.9,5.7,26.5,33,67
 50,3076,María Zambrano N.º 32 / Centro Comercial,21+,4,13.8,6.5,18.2,0,75
+50,3513,Av. De Cataluña N.º 98,3-5,4,7.4,1.6,15.5,25,75
 50,3513,Av. De Cataluña N.º 98,11-20,17,15.1,13.2,17.4,0,100
 50,3513,Av. De Cataluña N.º 98,0-2,3,3.5,2.3,15.3,33,67
-50,3513,Av. De Cataluña N.º 98,3-5,3,2.5,0.8,13.8,33,67
 50,3513,Av. De Cataluña N.º 98,21+,11,14.6,12.4,18.8,9,91
 50,3513,Av. De Cataluña N.º 98,6-10,6,7.5,-2.3,18.1,17,50
 51,96,Av. Cesáreo Alierta N.º 11,11-20,10,17.1,15.4,22.5,0,100
@@ -5141,9 +5141,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 51,1106,Av. Expo 2008 / Av. Pablo Gargallo,6-10,5,21,19.4,23,0,100
 51,1106,Av. Expo 2008 / Av. Pablo Gargallo,3-5,1,24.4,24.4,24.4,0,100
 51,1106,Av. Expo 2008 / Av. Pablo Gargallo,0-2,1,27.1,27.1,27.1,0,100
+51,1228,P. De La Constitución / Patio De La Infanta,0-2,6,9.6,2.6,22.5,33,67
 51,1228,P. De La Constitución / Patio De La Infanta,11-20,15,16.9,13.7,17.8,7,93
 51,1228,P. De La Constitución / Patio De La Infanta,6-10,6,20.8,7.9,22.8,0,100
-51,1228,P. De La Constitución / Patio De La Infanta,0-2,5,6,1.5,25.6,40,60
 51,1228,P. De La Constitución / Patio De La Infanta,3-5,8,25,24.8,25.5,13,88
 51,1228,P. De La Constitución / Patio De La Infanta,21+,2,20.8,16.9,24.6,0,100
 51,1292,Cesáreo Alierta Nº. 83,11-20,8,15.9,13.5,17.1,0,100
@@ -5156,8 +5156,8 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 51,3028,Av. Cesáreo Alierta N.º 36,6-10,1,22.4,22.4,22.4,0,100
 51,3028,Av. Cesáreo Alierta N.º 36,11-20,14,16,14.1,17.8,0,100
 51,3028,Av. Cesáreo Alierta N.º 36,21+,1,-7.6,-7.6,-7.6,0,0
+51,3036,Av. De Madrid / Aljafería,3-5,9,24.4,24,24.5,11,89
 51,3036,Av. De Madrid / Aljafería,6-10,8,21.8,14.8,22.5,25,75
-51,3036,Av. De Madrid / Aljafería,3-5,8,24.4,24.1,24.6,13,88
 51,3036,Av. De Madrid / Aljafería,0-2,4,27.4,20.7,27.4,25,75
 51,3036,Av. De Madrid / Aljafería,11-20,11,14.5,14,16.6,0,100
 51,3036,Av. De Madrid / Aljafería,21+,4,15.9,7.1,19.6,0,75
@@ -5291,8 +5291,8 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,11-20,10,17,15.3,17.3,0,100
 52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,10,25.1,24.3,26.3,20,80
 52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,0-2,2,13,6,20,50,50
-52,714,Conde De Aranda / Plaza Del Portillo,11-20,11,15.4,14.8,16.3,9,91
-52,714,Conde De Aranda / Plaza Del Portillo,0-2,2,27.1,27,27.1,0,100
+52,714,Conde De Aranda / Plaza Del Portillo,11-20,12,15.2,14.4,16.2,17,83
+52,714,Conde De Aranda / Plaza Del Portillo,0-2,3,27,13.5,27.1,33,67
 52,714,Conde De Aranda / Plaza Del Portillo,6-10,8,15.3,2,18.7,25,75
 52,714,Conde De Aranda / Plaza Del Portillo,3-5,8,9.8,0.3,24.5,50,50
 52,714,Conde De Aranda / Plaza Del Portillo,21+,1,17.6,17.6,17.6,0,100
@@ -6577,7 +6577,7 @@ CI2,3512,Valle De Broto / Av. San Juan De La Peña,0-2,12,27.4,27.1,27.4,0,100
 CI2,3512,Valle De Broto / Av. San Juan De La Peña,6-10,13,23,21.4,23.1,0,100
 CI2,3512,Valle De Broto / Av. San Juan De La Peña,11-20,1,15.1,15.1,15.1,0,100
 CI2,3512,Valle De Broto / Av. San Juan De La Peña,21+,1,16,16,16,0,100
-CI3,160,Av. De Madrid N.º 108,3-5,16,25.3,24.5,26,13,88
+CI3,160,Av. De Madrid N.º 108,3-5,17,25.1,24.4,26,12,88
 CI3,160,Av. De Madrid N.º 108,6-10,7,22,20,22.5,14,86
 CI3,160,Av. De Madrid N.º 108,0-2,6,14.7,1.6,27.1,33,67
 CI3,160,Av. De Madrid N.º 108,11-20,8,15.6,15,16.1,0,100
@@ -6793,7 +6793,7 @@ CI4,78,Av. De Cataluña / Balcón De San Lázaro,0-2,9,27,3,27,22,78
 CI4,78,Av. De Cataluña / Balcón De San Lázaro,6-10,21,2.4,1,18.9,48,52
 CI4,78,Av. De Cataluña / Balcón De San Lázaro,11-20,12,14.9,7.4,20.7,8,92
 CI4,78,Av. De Cataluña / Balcón De San Lázaro,21+,3,7,5,14,0,100
-CI4,171,Av. De Madrid N.º 183,0-2,7,27.1,27,27.3,0,100
+CI4,171,Av. De Madrid N.º 183,0-2,8,27.1,27,27.2,0,100
 CI4,171,Av. De Madrid N.º 183,3-5,16,24.1,2.3,25.6,25,75
 CI4,171,Av. De Madrid N.º 183,11-20,10,17.9,16.3,25.2,0,100
 CI4,171,Av. De Madrid N.º 183,6-10,6,14.8,4.3,21.6,17,83
