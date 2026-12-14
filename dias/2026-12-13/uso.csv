@@ -1,0 +1,16 @@
+tipo,poste,nombre,linea,veces
+visitas,,,,7
+poste_consultado,616,Pablo Ruiz Picasso N.º 35,,8
+poste_consultado,212,Av. Salvador Allende N.º 67,,5
+poste_consultado,15,Camino De Juslibol,,2
+poste_consultado,611,Pablo Ruiz Picasso N.º 2,,2
+poste_consultado,612,Pablo Ruiz Picasso N.º 5,,2
+poste_consultado,78,Av. De Cataluña / Balcón De San Lázaro,,1
+poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,1
+poste_consultado,1228,P. De La Constitución / Patio De La Infanta,,1
+linea,,,44,8
+linea,,,35,4
+linea,,,50,2
+linea,,,23,1
+subida,212,Av. Salvador Allende N.º 67,44,1
+subida,616,Pablo Ruiz Picasso N.º 35,44,1
