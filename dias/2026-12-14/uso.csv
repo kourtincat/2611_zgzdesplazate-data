@@ -1,0 +1,11 @@
+tipo,poste,nombre,linea,veces
+visitas,,,,9
+poste_consultado,3023,Av. San Juan De La Peña N.º 37,,2
+poste_consultado,134,Av. Gómez Laguna N.º 20,,1
+poste_consultado,135,Av. Gómez Laguna N.º 25,,1
+poste_consultado,772,Av. San Juan De La Peña / Más De Las Matas,,1
+linea,,,35,6
+linea,,,34,1
+linea,,,36,1
+subida,239,Av. San Juan Bosco / Hospital Clínico,35,1
+bajada,78,Av. De Cataluña / Balcón De San Lázaro,35,1
