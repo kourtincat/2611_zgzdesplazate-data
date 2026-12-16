@@ -1,11 +1,11 @@
 tipo,poste,nombre,linea,veces
-visitas,,,,203
-poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,12
+visitas,,,,213
+poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,13
 poste_consultado,236,Av. San Juan Bosco N.º 7,,10
 poste_consultado,616,Pablo Ruiz Picasso N.º 35,,8
 poste_consultado,212,Av. Salvador Allende N.º 67,,5
 poste_consultado,1228,P. De La Constitución / Patio De La Infanta,,5
-poste_consultado,3023,Av. San Juan De La Peña N.º 37,,2
+poste_consultado,3023,Av. San Juan De La Peña N.º 37,,4
 poste_consultado,15,Camino De Juslibol,,2
 poste_consultado,611,Pablo Ruiz Picasso N.º 2,,2
 poste_consultado,612,Pablo Ruiz Picasso N.º 5,,2
@@ -21,15 +21,17 @@ poste_consultado,78,Av. De Cataluña / Balcón De San Lázaro,,1
 poste_consultado,296,Camino Del Pilón N.º 57,,1
 poste_consultado,2422,Un americano en París,,1
 poste_consultado,798,Sobrarbe N.º 3,,1
-linea,,,35,53
+linea,,,35,56
 linea,,,36,22
 linea,,,TRA,19
+linea,,,50,9
 linea,,,44,8
-linea,,,50,7
 linea,,,32,6
 linea,,,29,4
 linea,,,25,3
 linea,,,53,3
+linea,,,39,2
+linea,,,60,2
 linea,,,23,2
 linea,,,N6,2
 linea,,,52,2
@@ -46,11 +48,11 @@ linea,,,N2,1
 linea,,,N7,1
 linea,,,28,1
 linea,,,41,1
+subida,777,Av. San Juan De La Peña N.º 167 / Del Somport,35,2
 subida,3076,María Zambrano N.º 32 / Centro Comercial,50,2
 subida,1801,Romareda,TRA,1
 subida,296,Camino Del Pilón N.º 57,52,1
 subida,182,Av. De Navarra N.º 1,36,1
-subida,777,Av. San Juan De La Peña N.º 167 / Del Somport,35,1
 subida,212,Av. Salvador Allende N.º 67,44,1
 subida,616,Pablo Ruiz Picasso N.º 35,44,1
 subida,239,Av. San Juan Bosco / Hospital Clínico,35,1

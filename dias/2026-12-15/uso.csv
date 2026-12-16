@@ -1,0 +1,9 @@
+tipo,poste,nombre,linea,veces
+visitas,,,,10
+poste_consultado,3023,Av. San Juan De La Peña N.º 37,,2
+poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,1
+linea,,,35,3
+linea,,,39,2
+linea,,,50,2
+linea,,,60,2
+subida,777,Av. San Juan De La Peña N.º 167 / Del Somport,35,1

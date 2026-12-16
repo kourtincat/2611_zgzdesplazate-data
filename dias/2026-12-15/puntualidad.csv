@@ -1,0 +1,343 @@
+linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_min,pct_a_tiempo_2min,pct_mas_tarde
+21,55,Av. De Cataluña N.º 51,3-5,8,1.3,0,3.7,63,38
+21,55,Av. De Cataluña N.º 51,6-10,4,1.5,1.4,2.4,75,25
+21,55,Av. De Cataluña N.º 51,0-2,3,1,0.8,1,100,0
+21,55,Av. De Cataluña N.º 51,21+,1,-12.5,-12.5,-12.5,0,0
+23,232,Av. De San José N.º 200,3-5,3,0.4,0.2,1,100,0
+23,232,Av. De San José N.º 200,0-2,1,1,1,1,100,0
+23,232,Av. De San José N.º 200,11-20,3,0,-7.5,0,67,0
+23,232,Av. De San José N.º 200,6-10,2,0.3,0.1,0.4,100,0
+23,3060,María Zambrano / León Felipe,3-5,7,1.5,-0.3,5.1,71,29
+23,3060,María Zambrano / León Felipe,0-2,4,1,-0.2,2.5,50,50
+23,3060,María Zambrano / León Felipe,6-10,6,-0.6,-2,0.6,50,17
+28,54,Av. De Cataluña N.º 17,6-10,6,0.5,-2.6,1.4,50,17
+28,54,Av. De Cataluña N.º 17,3-5,3,1,0.3,1.5,100,0
+28,54,Av. De Cataluña N.º 17,0-2,1,1.5,1.5,1.5,100,0
+28,54,Av. De Cataluña N.º 17,11-20,5,-3.5,-7.5,-3.5,20,0
+28,54,Av. De Cataluña N.º 17,21+,4,-11.5,-12.2,-11,0,0
+28,55,Av. De Cataluña N.º 51,6-10,4,-1.8,-3.8,0.1,50,0
+28,55,Av. De Cataluña N.º 51,3-5,4,1,-0.3,1.6,75,0
+28,55,Av. De Cataluña N.º 51,0-2,1,2,2,2,100,0
+28,55,Av. De Cataluña N.º 51,11-20,5,-4,-8,-4,20,0
+28,55,Av. De Cataluña N.º 51,21+,2,-12.5,-12.5,-12.5,0,0
+28,78,Av. De Cataluña / Balcón De San Lázaro,11-20,3,-5.5,-7.5,-3.1,33,0
+28,78,Av. De Cataluña / Balcón De San Lázaro,6-10,2,-2.1,-3.6,-0.7,50,0
+28,78,Av. De Cataluña / Balcón De San Lázaro,3-5,3,0.2,-0.7,0.7,100,0
+28,78,Av. De Cataluña / Balcón De San Lázaro,0-2,1,-0.3,-0.3,-0.3,100,0
+28,78,Av. De Cataluña / Balcón De San Lázaro,21+,1,-12,-12,-12,0,0
+28,1003,Av. De Cataluña / Plaza Mozart,6-10,3,-0.5,-0.8,0,100,0
+28,1003,Av. De Cataluña / Plaza Mozart,3-5,1,2,2,2,100,0
+28,1003,Av. De Cataluña / Plaza Mozart,11-20,2,-3,-3.3,-2.8,0,0
+28,1003,Av. De Cataluña / Plaza Mozart,0-2,1,1.5,1.5,1.5,100,0
+29,213,Av. Salvador Allende Fte. N.º 85,3-5,6,1,-0.3,1.5,100,0
+29,213,Av. Salvador Allende Fte. N.º 85,0-2,3,1,0.8,1.3,100,0
+29,213,Av. Salvador Allende Fte. N.º 85,11-20,4,1,-0.5,2,100,0
+29,213,Av. Salvador Allende Fte. N.º 85,6-10,5,1,0,1.5,80,20
+29,214,Av. Salvador Allende / San Juan De La Peña,6-10,5,-0.2,-0.5,1.9,60,20
+29,214,Av. Salvador Allende / San Juan De La Peña,0-2,1,2.3,2.3,2.3,0,100
+29,214,Av. Salvador Allende / San Juan De La Peña,3-5,3,2,0.5,2,100,0
+29,218,Av. Salvador Allende / Del Somport,3-5,5,0.5,-0.5,1.5,100,0
+29,218,Av. Salvador Allende / Del Somport,6-10,5,0.5,-1,1.9,100,0
+29,218,Av. Salvador Allende / Del Somport,11-20,4,1.5,0.8,2.1,75,25
+29,218,Av. Salvador Allende / Del Somport,0-2,1,0,0,0,100,0
+29,585,Miguel Servet N.º 28,3-5,3,1,0.7,1.8,67,33
+29,585,Miguel Servet N.º 28,0-2,1,-0.5,-0.5,-0.5,100,0
+29,585,Miguel Servet N.º 28,11-20,2,0,-0.3,0.3,100,0
+29,585,Miguel Servet N.º 28,6-10,3,2.5,2.5,2.5,0,100
+29,745,Plaza San Miguel,11-20,2,1,0.8,1.3,100,0
+29,745,Plaza San Miguel,6-10,1,4,4,4,0,100
+29,745,Plaza San Miguel,3-5,2,4,3.8,4.3,0,100
+31,464,Fray Julián Garcés N.º 52,6-10,2,0.8,0.4,1.1,100,0
+31,464,Fray Julián Garcés N.º 52,3-5,3,1.5,0.5,1.8,100,0
+31,464,Fray Julián Garcés N.º 52,11-20,2,-6.3,-8.9,-3.6,50,0
+31,635,P. De Cuéllar N.º 20 / Iglesia,6-10,3,1.5,-0.1,1.8,100,0
+31,635,P. De Cuéllar N.º 20 / Iglesia,3-5,5,0.5,0,2,80,20
+32,55,Av. De Cataluña N.º 51,3-5,11,0.9,0.5,1.3,82,18
+32,55,Av. De Cataluña N.º 51,11-20,5,-0.5,-2,0,80,0
+32,55,Av. De Cataluña N.º 51,0-2,2,2,1.8,2.3,50,50
+32,55,Av. De Cataluña N.º 51,6-10,6,0.8,0.1,1.4,83,0
+32,61,Av. De Cataluña N.º 103,3-5,1,-0.8,-0.8,-0.8,100,0
+32,1003,Av. De Cataluña / Plaza Mozart,3-5,7,1.5,0.8,1.8,86,14
+32,1003,Av. De Cataluña / Plaza Mozart,0-2,6,1,1,1.8,100,0
+32,1003,Av. De Cataluña / Plaza Mozart,6-10,8,0.8,-0.3,1.5,88,0
+32,1003,Av. De Cataluña / Plaza Mozart,11-20,4,-0.3,-3.4,0,75,0
+33,464,Fray Julián Garcés N.º 52,6-10,2,-0.3,-0.5,-0.2,100,0
+33,464,Fray Julián Garcés N.º 52,3-5,2,0.5,0.5,0.5,100,0
+33,464,Fray Julián Garcés N.º 52,0-2,1,0,0,0,100,0
+33,635,P. De Cuéllar N.º 20 / Iglesia,6-10,1,-0.7,-0.7,-0.7,100,0
+33,635,P. De Cuéllar N.º 20 / Iglesia,3-5,2,0.5,-0.3,1.3,100,0
+33,635,P. De Cuéllar N.º 20 / Iglesia,0-2,1,1,1,1,100,0
+33,730,Plaza De Las Canteras,6-10,1,0.4,0.4,0.4,100,0
+33,730,Plaza De Las Canteras,3-5,2,0.8,0.6,0.9,100,0
+33,730,Plaza De Las Canteras,0-2,2,0.8,0.6,0.9,100,0
+34,464,Fray Julián Garcés N.º 52,0-2,2,2.1,1.3,3,50,50
+34,464,Fray Julián Garcés N.º 52,6-10,3,0,-0.3,1.3,67,33
+34,464,Fray Julián Garcés N.º 52,3-5,2,2,1,3,50,50
+34,467,Fray Julián Garcés N.º 88,0-2,1,1.3,1.3,1.3,100,0
+34,467,Fray Julián Garcés N.º 88,3-5,3,-0.5,-0.8,1.8,67,33
+34,467,Fray Julián Garcés N.º 88,6-10,4,1.3,-1,3.1,25,50
+34,635,P. De Cuéllar N.º 20 / Iglesia,6-10,4,1.8,-2.8,4.8,25,50
+34,635,P. De Cuéllar N.º 20 / Iglesia,3-5,3,1.5,1,3.3,67,33
+34,635,P. De Cuéllar N.º 20 / Iglesia,0-2,1,4.5,4.5,4.5,0,100
+34,730,Plaza De Las Canteras,3-5,3,-0.5,-0.5,2,67,33
+34,730,Plaza De Las Canteras,6-10,2,1.3,0.1,2.4,50,50
+35,54,Av. De Cataluña N.º 17,6-10,6,1.8,0.3,2.9,50,50
+35,54,Av. De Cataluña N.º 17,0-2,7,1.4,0.3,3.3,57,43
+35,54,Av. De Cataluña N.º 17,3-5,5,0.5,0.5,3.5,60,40
+35,54,Av. De Cataluña N.º 17,11-20,1,-2.5,-2.5,-2.5,0,0
+35,78,Av. De Cataluña / Balcón De San Lázaro,11-20,2,1,0,2,50,50
+35,78,Av. De Cataluña / Balcón De San Lázaro,6-10,5,1.5,1,3.5,60,40
+35,78,Av. De Cataluña / Balcón De San Lázaro,0-2,7,3.5,0.5,5.3,43,57
+35,78,Av. De Cataluña / Balcón De San Lázaro,3-5,6,3,0.8,7.1,50,50
+35,736,,3-5,1,-2.2,-2.2,-2.2,0,0
+35,777,Av. San Juan De La Peña N.º 167 / Del Somport,11-20,1,0.5,0.5,0.5,100,0
+35,777,Av. San Juan De La Peña N.º 167 / Del Somport,6-10,1,10.5,10.5,10.5,0,100
+35,777,Av. San Juan De La Peña N.º 167 / Del Somport,3-5,3,8,7.5,9.8,0,100
+35,777,Av. San Juan De La Peña N.º 167 / Del Somport,0-2,2,4.5,3.8,5.3,0,100
+35,3023,Av. San Juan De La Peña N.º 37,6-10,2,0.3,-1.6,2.1,0,50
+35,3023,Av. San Juan De La Peña N.º 37,0-2,3,1.5,1.3,3.8,67,33
+35,3023,Av. San Juan De La Peña N.º 37,3-5,3,1,-0.3,1.8,67,33
+35,3023,Av. San Juan De La Peña N.º 37,11-20,2,-13.5,-14,-13,0,0
+36,3023,Av. San Juan De La Peña N.º 37,6-10,2,1,0.8,1.3,100,0
+36,3023,Av. San Juan De La Peña N.º 37,3-5,2,0,0,0,100,0
+36,3023,Av. San Juan De La Peña N.º 37,0-2,1,1,1,1,100,0
+36,3501,Valle De Broto N.º 9,3-5,2,-0.2,-0.3,-0.1,100,0
+36,3501,Valle De Broto N.º 9,21+,1,-23.5,-23.5,-23.5,0,0
+36,3501,Valle De Broto N.º 9,6-10,2,0,-0.3,0.3,100,0
+38,585,Miguel Servet N.º 28,6-10,2,-0.8,-2.4,0.9,0,50
+38,585,Miguel Servet N.º 28,0-2,2,0.8,0.6,0.9,100,0
+38,585,Miguel Servet N.º 28,3-5,3,2,0.5,2,100,0
+39,54,Av. De Cataluña N.º 17,6-10,6,1.8,0.8,2.4,67,33
+39,54,Av. De Cataluña N.º 17,3-5,11,1,0.5,2.3,73,27
+39,54,Av. De Cataluña N.º 17,11-20,1,0,0,0,100,0
+39,54,Av. De Cataluña N.º 17,0-2,4,-0.3,-0.6,0.5,100,0
+39,55,Av. De Cataluña N.º 51,3-5,8,2,0.8,5,50,50
+39,55,Av. De Cataluña N.º 51,0-2,7,1.5,0.5,2.2,71,29
+39,55,Av. De Cataluña N.º 51,11-20,2,0,-0.5,0.5,100,0
+39,55,Av. De Cataluña N.º 51,6-10,3,2.5,1.3,2.8,33,67
+39,78,Av. De Cataluña / Balcón De San Lázaro,3-5,6,1.8,0.8,4.6,67,33
+39,78,Av. De Cataluña / Balcón De San Lázaro,6-10,1,4.6,4.6,4.6,0,100
+39,78,Av. De Cataluña / Balcón De San Lázaro,0-2,4,3.3,1.4,5.1,50,50
+39,221,Av. De San José N.º 10,3-5,3,0.4,-0.3,0.5,100,0
+39,221,Av. De San José N.º 10,6-10,4,-0.8,-1.1,-0.3,100,0
+39,221,Av. De San José N.º 10,0-2,1,1,1,1,100,0
+39,222,Av. De San José N.º 34,3-5,3,-0.1,-0.8,2.7,67,33
+39,222,Av. De San José N.º 34,0-2,1,-0.5,-0.5,-0.5,100,0
+39,222,Av. De San José N.º 34,6-10,3,3.5,1.3,3.8,33,67
+39,224,Av. De San José N.º 66,3-5,2,1.2,1.1,1.3,100,0
+39,224,Av. De San José N.º 66,6-10,2,1.3,-0.1,2.6,50,50
+39,224,Av. De San José N.º 66,0-2,2,4,2.3,5.8,50,50
+39,224,Av. De San José N.º 66,11-20,1,3.5,3.5,3.5,0,100
+39,226,Av. De San José N.º 70,6-10,3,-0.1,-0.3,2.9,67,33
+39,226,Av. De San José N.º 70,3-5,2,1,0.8,1.3,100,0
+39,226,Av. De San José N.º 70,0-2,3,1.5,1,4.5,67,33
+39,226,Av. De San José N.º 70,11-20,1,2.5,2.5,2.5,0,100
+39,228,Av. De San José N.º 124,6-10,1,-4.6,-4.6,-4.6,0,0
+39,228,Av. De San José N.º 124,3-5,5,0.5,-1,0.5,100,0
+39,228,Av. De San José N.º 124,11-20,1,-1,-1,-1,100,0
+39,228,Av. De San José N.º 124,0-2,1,5.5,5.5,5.5,0,100
+39,232,Av. De San José N.º 200,6-10,2,0,0,0,100,0
+39,232,Av. De San José N.º 200,3-5,4,0.5,-0.5,1.5,50,25
+39,232,Av. De San José N.º 200,0-2,2,2.3,0.9,3.6,50,50
+39,235,Av. De San José / Av. Tenor Fleta,6-10,2,0.5,0,1,100,0
+39,235,Av. De San José / Av. Tenor Fleta,3-5,6,0.5,-0.5,1.5,83,17
+39,266,Balbino Orensanz N.º 7,6-10,9,0,-0.5,0.5,89,11
+39,266,Balbino Orensanz N.º 7,3-5,10,-0.3,-0.5,0,90,0
+39,266,Balbino Orensanz N.º 7,0-2,4,0.8,0.5,1.1,100,0
+39,267,Balbino Orensanz N.º 29,11-20,1,0,0,0,100,0
+39,267,Balbino Orensanz N.º 29,6-10,7,0.4,0,0.5,100,0
+39,267,Balbino Orensanz N.º 29,3-5,11,0.5,0,0.5,100,0
+39,267,Balbino Orensanz N.º 29,0-2,5,-0.5,-1,0.5,100,0
+39,270,Betore Bergua N.º 1,3-5,3,0.5,0.3,0.8,100,0
+39,451,Felisa Galé N.º 7,3-5,9,0.5,0,1.5,89,11
+39,451,Felisa Galé N.º 7,6-10,7,0.5,0,1.8,71,29
+39,451,Felisa Galé N.º 7,0-2,3,0.5,0.3,2.5,67,33
+39,464,Fray Julián Garcés N.º 52,6-10,1,1,1,1,100,0
+39,464,Fray Julián Garcés N.º 52,3-5,2,3.3,2.4,4.1,50,50
+39,464,Fray Julián Garcés N.º 52,0-2,3,1,0.5,2.5,67,33
+39,464,Fray Julián Garcés N.º 52,11-20,1,-1.5,-1.5,-1.5,100,0
+39,467,Fray Julián Garcés N.º 88,0-2,3,0,-0.3,2,67,33
+39,467,Fray Julián Garcés N.º 88,6-10,3,2,1.5,2.3,67,33
+39,467,Fray Julián Garcés N.º 88,3-5,1,1.5,1.5,1.5,100,0
+39,508,Ignacio Zapata / Ruste,6-10,9,1,0,1.4,100,0
+39,508,Ignacio Zapata / Ruste,3-5,6,0.3,-0.5,1,100,0
+39,508,Ignacio Zapata / Ruste,0-2,4,0.3,-0.1,0.6,100,0
+39,548,Lapuyade N.º 3,3-5,4,2.5,0.9,4,50,50
+39,548,Lapuyade N.º 3,6-10,2,0.3,-1.6,2.1,0,50
+39,548,Lapuyade N.º 3,0-2,1,1,1,1,100,0
+39,549,Lapuyade N.º 43,3-5,6,-0.3,-0.5,1.5,67,17
+39,549,Lapuyade N.º 43,6-10,2,2.3,1.1,3.4,50,50
+39,549,Lapuyade N.º 43,0-2,2,2,1.3,2.8,50,50
+39,585,Miguel Servet N.º 28,6-10,2,1,0,2,50,50
+39,585,Miguel Servet N.º 28,3-5,4,2.5,1.8,3,25,75
+39,635,P. De Cuéllar N.º 20 / Iglesia,3-5,3,0.5,-0.5,1.1,100,0
+39,635,P. De Cuéllar N.º 20 / Iglesia,6-10,1,-5.5,-5.5,-5.5,0,0
+39,730,Plaza De Las Canteras,3-5,3,1,0.5,1.3,100,0
+39,730,Plaza De Las Canteras,0-2,1,2,2,2,100,0
+39,730,Plaza De Las Canteras,11-20,1,-5,-5,-5,0,0
+39,745,Plaza San Miguel,6-10,3,3.5,0.5,4,0,67
+39,745,Plaza San Miguel,3-5,3,1.5,-0.3,2.3,67,33
+39,859,Villa De Ansó / Fray Julián Garcés,3-5,5,0.5,0.5,1,80,20
+39,859,Villa De Ansó / Fray Julián Garcés,6-10,1,-4,-4,-4,0,0
+39,1003,Av. De Cataluña / Plaza Mozart,0-2,6,1.3,0.6,2.6,67,33
+39,1003,Av. De Cataluña / Plaza Mozart,11-20,1,-0.5,-0.5,-0.5,100,0
+39,1003,Av. De Cataluña / Plaza Mozart,6-10,4,1,0.1,1.6,100,0
+39,1003,Av. De Cataluña / Plaza Mozart,3-5,5,2.5,2,4,40,60
+39,1009,Mesones De Isuela,0-2,4,1.7,0.6,2.8,50,50
+39,1009,Mesones De Isuela,6-10,2,1.5,1,2,50,50
+39,1009,Mesones De Isuela,3-5,2,2.3,1.6,2.9,50,50
+39,1010,Cuarte / Castillo De Loarre,0-2,3,1.5,0.8,2.7,67,33
+39,1010,Cuarte / Castillo De Loarre,6-10,3,1.5,-0.5,2.3,33,33
+39,1010,Cuarte / Castillo De Loarre,3-5,3,2.5,1.3,2.8,33,67
+39,1010,Cuarte / Castillo De Loarre,11-20,1,-5,-5,-5,0,0
+40,221,Av. De San José N.º 10,3-5,4,0,-0.8,0.8,100,0
+40,221,Av. De San José N.º 10,6-10,1,1.5,1.5,1.5,100,0
+40,222,Av. De San José N.º 34,3-5,3,3,1,3.5,33,67
+40,222,Av. De San José N.º 34,6-10,1,3,3,3,0,100
+40,222,Av. De San José N.º 34,0-2,1,0,0,0,100,0
+40,224,Av. De San José N.º 66,3-5,3,0,-0.5,0.3,100,0
+40,224,Av. De San José N.º 66,6-10,2,0,0,0,100,0
+40,226,Av. De San José N.º 70,3-5,5,0.5,0.5,1,100,0
+40,226,Av. De San José N.º 70,6-10,2,1,0.5,1.5,100,0
+40,228,Av. De San José N.º 124,3-5,2,4,3.2,4.7,0,100
+40,228,Av. De San José N.º 124,0-2,3,2,1.3,2.8,67,33
+40,228,Av. De San José N.º 124,11-20,1,2,2,2,100,0
+40,228,Av. De San José N.º 124,6-10,2,2.5,2.3,2.8,50,50
+40,232,Av. De San José N.º 200,11-20,1,-12.6,-12.6,-12.6,0,0
+40,232,Av. De San José N.º 200,6-10,1,-4.5,-4.5,-4.5,0,0
+40,232,Av. De San José N.º 200,3-5,1,-1,-1,-1,100,0
+40,232,Av. De San José N.º 200,0-2,1,-1.5,-1.5,-1.5,100,0
+40,235,Av. De San José / Av. Tenor Fleta,3-5,2,2.3,1.1,3.4,50,50
+40,235,Av. De San José / Av. Tenor Fleta,0-2,1,4.5,4.5,4.5,0,100
+40,585,Miguel Servet N.º 28,3-5,2,-0.3,-0.6,0.1,100,0
+40,585,Miguel Servet N.º 28,0-2,1,1.5,1.5,1.5,100,0
+40,585,Miguel Servet N.º 28,6-10,1,-4.5,-4.5,-4.5,0,0
+42,464,Fray Julián Garcés N.º 52,6-10,3,-2,-3.3,-1.3,67,0
+42,464,Fray Julián Garcés N.º 52,3-5,5,-0.5,-1.5,0,80,20
+42,464,Fray Julián Garcés N.º 52,0-2,2,3.3,1.9,4.6,50,50
+43,561,María Zambrano N.º 16 / Pablo Neruda,11-20,1,1.4,1.4,1.4,100,0
+43,561,María Zambrano N.º 16 / Pablo Neruda,6-10,1,4.3,4.3,4.3,0,100
+43,561,María Zambrano N.º 16 / Pablo Neruda,3-5,2,3.1,2.6,3.6,0,100
+43,561,María Zambrano N.º 16 / Pablo Neruda,0-2,1,1.5,1.5,1.5,100,0
+43,3076,María Zambrano N.º 32 / Centro Comercial,6-10,1,2.6,2.6,2.6,0,100
+43,3076,María Zambrano N.º 32 / Centro Comercial,3-5,1,3.1,3.1,3.1,0,100
+43,3076,María Zambrano N.º 32 / Centro Comercial,0-2,1,2.5,2.5,2.5,0,100
+44,61,Av. De Cataluña N.º 103,0-2,1,0.7,0.7,0.7,100,0
+44,213,Av. Salvador Allende Fte. N.º 85,6-10,3,13.5,13.3,13.7,0,100
+44,213,Av. Salvador Allende Fte. N.º 85,3-5,8,4.8,1.5,8.4,25,63
+44,214,Av. Salvador Allende / San Juan De La Peña,11-20,1,13.9,13.9,13.9,0,100
+44,214,Av. Salvador Allende / San Juan De La Peña,6-10,4,11.5,7,13.6,25,75
+44,214,Av. Salvador Allende / San Juan De La Peña,3-5,5,5.5,3,8,20,80
+44,451,Felisa Galé N.º 7,6-10,6,1.3,-1.3,1.9,67,17
+44,451,Felisa Galé N.º 7,3-5,5,-0.5,-0.5,4,40,40
+44,451,Felisa Galé N.º 7,0-2,2,4.5,4,5,0,100
+44,451,Felisa Galé N.º 7,21+,1,-10.5,-10.5,-10.5,0,0
+44,451,Felisa Galé N.º 7,11-20,2,-8.3,-8.9,-7.6,0,0
+44,1003,Av. De Cataluña / Plaza Mozart,11-20,3,-2,-9.8,-1.5,67,0
+44,1003,Av. De Cataluña / Plaza Mozart,6-10,1,-3.5,-3.5,-3.5,0,0
+44,1003,Av. De Cataluña / Plaza Mozart,3-5,5,0.1,0,1.5,80,20
+50,54,Av. De Cataluña N.º 17,3-5,3,2,1.5,2.3,67,33
+50,54,Av. De Cataluña N.º 17,11-20,3,0.5,-0.5,0.8,100,0
+50,54,Av. De Cataluña N.º 17,6-10,2,1.3,0.4,2.1,50,50
+50,54,Av. De Cataluña N.º 17,0-2,1,1,1,1,100,0
+50,55,Av. De Cataluña N.º 51,0-2,2,1.3,1.1,1.4,100,0
+50,55,Av. De Cataluña N.º 51,11-20,3,1,0.3,1.3,100,0
+50,55,Av. De Cataluña N.º 51,6-10,2,1.8,1.1,2.4,50,50
+50,55,Av. De Cataluña N.º 51,3-5,1,3.5,3.5,3.5,0,100
+50,78,Av. De Cataluña / Balcón De San Lázaro,3-5,5,0,-0.5,2,80,20
+50,78,Av. De Cataluña / Balcón De San Lázaro,0-2,1,1,1,1,100,0
+50,78,Av. De Cataluña / Balcón De San Lázaro,11-20,5,0.5,-3.5,1.5,40,20
+50,78,Av. De Cataluña / Balcón De San Lázaro,6-10,2,0.8,-0.4,1.9,50,50
+50,266,Balbino Orensanz N.º 7,11-20,1,-3,-3,-3,0,0
+50,266,Balbino Orensanz N.º 7,6-10,2,-1.3,-1.4,-1.1,100,0
+50,266,Balbino Orensanz N.º 7,3-5,2,-0.8,-1.4,-0.1,100,0
+50,267,Balbino Orensanz N.º 29,6-10,1,-1.5,-1.5,-1.5,100,0
+50,267,Balbino Orensanz N.º 29,3-5,1,0.5,0.5,0.5,100,0
+50,267,Balbino Orensanz N.º 29,0-2,1,-1,-1,-1,100,0
+50,451,Felisa Galé N.º 7,11-20,2,0,-0.5,0.5,100,0
+50,451,Felisa Galé N.º 7,6-10,1,0.5,0.5,0.5,100,0
+50,451,Felisa Galé N.º 7,3-5,2,1.3,0.6,1.9,50,50
+50,477,García Arista N.º 16,6-10,2,1.5,1,2,50,50
+50,477,García Arista N.º 16,3-5,3,0.5,0.3,1.3,100,0
+50,477,García Arista N.º 16,0-2,1,1,1,1,100,0
+50,508,Ignacio Zapata / Ruste,6-10,1,-1,-1,-1,100,0
+50,508,Ignacio Zapata / Ruste,3-5,1,1,1,1,100,0
+50,508,Ignacio Zapata / Ruste,0-2,1,1.5,1.5,1.5,100,0
+50,561,María Zambrano N.º 16 / Pablo Neruda,6-10,1,-2,-2,-2,100,0
+50,561,María Zambrano N.º 16 / Pablo Neruda,0-2,1,0.6,0.6,0.6,100,0
+50,616,Pablo Ruiz Picasso N.º 35,11-20,1,-4,-4,-4,0,0
+50,616,Pablo Ruiz Picasso N.º 35,6-10,3,-2.5,-3,-1.9,33,0
+50,616,Pablo Ruiz Picasso N.º 35,3-5,2,-0.8,-1.1,-0.4,100,0
+50,897,Av. San Gregorio / Olímpica,3-5,1,-1,-1,-1,100,0
+50,911,Betore Bergua N.º 1,6-10,2,-1.9,-2.4,-1.5,50,0
+50,911,Betore Bergua N.º 1,3-5,1,0,0,0,100,0
+50,1003,Av. De Cataluña / Plaza Mozart,6-10,1,0.5,0.5,0.5,100,0
+50,1003,Av. De Cataluña / Plaza Mozart,3-5,1,2,2,2,100,0
+50,1003,Av. De Cataluña / Plaza Mozart,0-2,1,1.5,1.5,1.5,100,0
+50,1005,Hospital Royo Villanova / Urgencias,6-10,1,1.3,1.3,1.3,100,0
+50,1005,Hospital Royo Villanova / Urgencias,3-5,1,1.8,1.8,1.8,100,0
+50,1099,Arquitecto La Figuera / Zalmedina,6-10,2,-0.5,-1.8,0.8,50,0
+50,1099,Arquitecto La Figuera / Zalmedina,3-5,3,1.5,0.3,2.8,67,33
+50,3003,Av. José Atarés / Tv Aragón,3-5,2,1.9,1.8,1.9,100,0
+50,3003,Av. José Atarés / Tv Aragón,0-2,1,0.5,0.5,0.5,100,0
+50,3060,María Zambrano / León Felipe,6-10,1,-2,-2,-2,100,0
+50,3076,María Zambrano N.º 32 / Centro Comercial,11-20,1,-1.9,-1.9,-1.9,100,0
+50,3076,María Zambrano N.º 32 / Centro Comercial,6-10,1,-1,-1,-1,100,0
+50,3076,María Zambrano N.º 32 / Centro Comercial,3-5,1,0,0,0,100,0
+60,240,Av. Santa Isabel N.º 9 / Av. De La Industria,0-2,1,-0.2,-0.2,-0.2,100,0
+60,1003,Av. De Cataluña / Plaza Mozart,11-20,1,-5,-5,-5,0,0
+60,1003,Av. De Cataluña / Plaza Mozart,6-10,7,0,-0.3,0.5,86,0
+60,1003,Av. De Cataluña / Plaza Mozart,3-5,5,0.5,0,1,80,0
+60,1003,Av. De Cataluña / Plaza Mozart,0-2,3,1,0.8,1.3,100,0
+60,3059,Valle De Broto / Kasán,0-2,1,0.7,0.7,0.7,100,0
+60,3501,Valle De Broto N.º 9,3-5,4,2.3,0.8,3.5,50,50
+60,3501,Valle De Broto N.º 9,0-2,3,0.5,0,1.3,100,0
+60,3501,Valle De Broto N.º 9,6-10,2,0.5,-0.5,1.5,50,50
+C1,467,Fray Julián Garcés N.º 88,0-2,2,1.7,1.1,2.3,50,50
+C1,467,Fray Julián Garcés N.º 88,11-20,2,1.5,1.5,1.5,100,0
+C1,467,Fray Julián Garcés N.º 88,6-10,2,1.3,1.1,1.4,100,0
+C1,467,Fray Julián Garcés N.º 88,3-5,1,1,1,1,100,0
+C1,730,Plaza De Las Canteras,11-20,1,1,1,1,100,0
+C1,730,Plaza De Las Canteras,6-10,3,2,1.8,2.5,67,33
+C1,730,Plaza De Las Canteras,3-5,2,1,1,1,100,0
+C4,464,Fray Julián Garcés N.º 52,6-10,1,1,1,1,100,0
+C4,464,Fray Julián Garcés N.º 52,3-5,3,2,0.3,2,100,0
+C4,464,Fray Julián Garcés N.º 52,0-2,1,0,0,0,100,0
+CI1,3501,Valle De Broto N.º 9,0-2,3,0,-0.3,0,100,0
+CI1,3501,Valle De Broto N.º 9,6-10,2,-1.8,-2.1,-1.4,50,0
+CI1,3501,Valle De Broto N.º 9,3-5,4,0.3,-1,1.6,100,0
+CI2,561,María Zambrano N.º 16 / Pablo Neruda,3-5,7,1,0.3,1.9,86,14
+CI2,561,María Zambrano N.º 16 / Pablo Neruda,11-20,4,0,-2.9,0.3,75,0
+CI2,561,María Zambrano N.º 16 / Pablo Neruda,6-10,8,0.9,0.3,1.5,88,0
+CI2,561,María Zambrano N.º 16 / Pablo Neruda,0-2,2,1.8,0.9,2.6,50,50
+CI2,3060,María Zambrano / León Felipe,11-20,3,0.1,-5.7,1.1,67,0
+CI2,3060,María Zambrano / León Felipe,6-10,5,1.1,1.1,2,100,0
+CI2,3060,María Zambrano / León Felipe,0-2,3,2.1,1.3,2.5,33,67
+CI2,3060,María Zambrano / León Felipe,3-5,5,2.5,1.9,5,40,60
+CI2,3076,María Zambrano N.º 32 / Centro Comercial,3-5,5,2,0.6,2.9,60,40
+CI2,3076,María Zambrano N.º 32 / Centro Comercial,11-20,5,0.2,0.1,1.3,80,0
+CI2,3076,María Zambrano N.º 32 / Centro Comercial,6-10,3,-0.4,-0.5,-0.4,100,0
+CI2,3076,María Zambrano N.º 32 / Centro Comercial,0-2,5,1.5,1.5,4,60,40
+CI2,3512,Valle De Broto / Av. San Juan De La Peña,0-2,1,0.2,0.2,0.2,100,0
+CI3,221,Av. De San José N.º 10,3-5,7,0.5,0.3,1.3,100,0
+CI3,221,Av. De San José N.º 10,0-2,3,0.5,0,0.8,100,0
+CI3,222,Av. De San José N.º 34,3-5,6,0.8,0.5,1,100,0
+CI3,222,Av. De San José N.º 34,0-2,2,0.8,0.6,0.9,100,0
+CI3,222,Av. De San José N.º 34,6-10,2,-0.5,-1.3,0.3,100,0
+CI3,224,Av. De San José N.º 66,3-5,3,1,0.5,1.3,100,0
+CI3,224,Av. De San José N.º 66,0-2,4,1.5,1.1,1.8,75,25
+CI3,224,Av. De San José N.º 66,6-10,1,0.5,0.5,0.5,100,0
+CI3,226,Av. De San José N.º 70,0-2,3,0.5,0.3,0.9,100,0
+CI3,226,Av. De San José N.º 70,6-10,2,-0.5,-1,0,100,0
+CI3,226,Av. De San José N.º 70,3-5,4,0.5,-0.4,1.1,100,0
+CI4,78,Av. De Cataluña / Balcón De San Lázaro,6-10,5,0.5,0,5.5,60,40
+CI4,78,Av. De Cataluña / Balcón De San Lázaro,0-2,2,4.3,2.9,5.6,50,50
+CI4,78,Av. De Cataluña / Balcón De San Lázaro,3-5,4,1.5,1,1.5,100,0
+CI4,78,Av. De Cataluña / Balcón De San Lázaro,21+,1,-5.6,-5.6,-5.6,0,0
+CI4,78,Av. De Cataluña / Balcón De San Lázaro,11-20,3,0,0,0.5,100,0
+CI4,1099,Arquitecto La Figuera / Zalmedina,0-2,4,0.6,0.1,0.8,100,0
+CI4,1099,Arquitecto La Figuera / Zalmedina,6-10,3,2,0.1,2,100,0
+CI4,1099,Arquitecto La Figuera / Zalmedina,3-5,2,1.5,1,2,50,50
+CI4,3003,Av. José Atarés / Tv Aragón,3-5,3,1.6,-0.2,3.8,67,33
+CI4,3003,Av. José Atarés / Tv Aragón,6-10,2,6.8,6.6,6.9,0,100
+CI4,3003,Av. José Atarés / Tv Aragón,0-2,2,4,3.3,4.8,0,100
