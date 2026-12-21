@@ -1,9 +1,10 @@
 tipo,poste,nombre,linea,veces
-visitas,,,,224
-poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,13
+visitas,,,,236
+poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,16
+poste_consultado,616,Pablo Ruiz Picasso N.º 35,,14
 poste_consultado,236,Av. San Juan Bosco N.º 7,,10
-poste_consultado,616,Pablo Ruiz Picasso N.º 35,,8
-poste_consultado,212,Av. Salvador Allende N.º 67,,5
+poste_consultado,212,Av. Salvador Allende N.º 67,,6
+poste_consultado,3076,María Zambrano N.º 32 / Centro Comercial,,5
 poste_consultado,1228,P. De La Constitución / Patio De La Infanta,,5
 poste_consultado,3023,Av. San Juan De La Peña N.º 37,,4
 poste_consultado,78,Av. De Cataluña / Balcón De San Lázaro,,2
@@ -15,18 +16,20 @@ poste_consultado,688,P. Reyes De Aragón N.º 24,,2
 poste_consultado,218,Av. Salvador Allende / Del Somport,,2
 poste_consultado,356,Ctra. Castellón / Pol. Ind. San Valero,,2
 poste_consultado,115,Av. Ilustración  / Parque Félix De Azara,,2
-poste_consultado,3076,María Zambrano N.º 32 / Centro Comercial,,1
+poste_consultado,47,Av. De América N.º 83,,1
+poste_consultado,615,Pablo Ruiz Picasso N.º 34,,1
+poste_consultado,1702,Emperador Carlos V,,1
 poste_consultado,134,Av. Gómez Laguna N.º 20,,1
 poste_consultado,135,Av. Gómez Laguna N.º 25,,1
 poste_consultado,772,Av. San Juan De La Peña / Más De Las Matas,,1
 poste_consultado,296,Camino Del Pilón N.º 57,,1
 poste_consultado,2422,Un americano en París,,1
 poste_consultado,798,Sobrarbe N.º 3,,1
-linea,,,35,58
-linea,,,36,22
+linea,,,35,59
+linea,,,36,24
 linea,,,TRA,19
-linea,,,50,11
-linea,,,44,8
+linea,,,50,17
+linea,,,44,13
 linea,,,39,7
 linea,,,32,6
 linea,,,23,4
@@ -34,6 +37,7 @@ linea,,,29,4
 linea,,,31,3
 linea,,,25,3
 linea,,,53,3
+linea,,,42,2
 linea,,,33,2
 linea,,,34,2
 linea,,,60,2
@@ -45,7 +49,6 @@ linea,,,CI1,2
 linea,,,51,1
 linea,,,CI4,1
 linea,,,21,1
-linea,,,42,1
 linea,,,N2,1
 linea,,,N7,1
 linea,,,28,1
