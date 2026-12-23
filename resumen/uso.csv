@@ -1,21 +1,23 @@
 tipo,poste,nombre,linea,veces
-visitas,,,,238
+visitas,,,,245
 poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,16
-poste_consultado,616,Pablo Ruiz Picasso N.º 35,,14
+poste_consultado,616,Pablo Ruiz Picasso N.º 35,,15
 poste_consultado,236,Av. San Juan Bosco N.º 7,,10
-poste_consultado,212,Av. Salvador Allende N.º 67,,6
+poste_consultado,212,Av. Salvador Allende N.º 67,,8
 poste_consultado,3076,María Zambrano N.º 32 / Centro Comercial,,5
 poste_consultado,1228,P. De La Constitución / Patio De La Infanta,,5
 poste_consultado,3023,Av. San Juan De La Peña N.º 37,,4
+poste_consultado,688,P. Reyes De Aragón N.º 24,,3
+poste_consultado,3062,G. Gómez Avellaneda N.º 47,,2
 poste_consultado,78,Av. De Cataluña / Balcón De San Lázaro,,2
 poste_consultado,15,Camino De Juslibol,,2
 poste_consultado,611,Pablo Ruiz Picasso N.º 2,,2
 poste_consultado,612,Pablo Ruiz Picasso N.º 5,,2
 poste_consultado,1312,Paseo De La Ribera / Cosuenda,,2
-poste_consultado,688,P. Reyes De Aragón N.º 24,,2
 poste_consultado,218,Av. Salvador Allende / Del Somport,,2
 poste_consultado,356,Ctra. Castellón / Pol. Ind. San Valero,,2
 poste_consultado,115,Av. Ilustración  / Parque Félix De Azara,,2
+poste_consultado,575,Mariano Baselga N.º 11,,1
 poste_consultado,47,Av. De América N.º 83,,1
 poste_consultado,615,Pablo Ruiz Picasso N.º 34,,1
 poste_consultado,1702,Emperador Carlos V,,1
@@ -26,13 +28,13 @@ poste_consultado,296,Camino Del Pilón N.º 57,,1
 poste_consultado,2422,Un americano en París,,1
 poste_consultado,798,Sobrarbe N.º 3,,1
 linea,,,35,59
-linea,,,36,24
+linea,,,36,26
 linea,,,TRA,19
 linea,,,50,17
 linea,,,44,13
 linea,,,39,7
+linea,,,23,6
 linea,,,32,6
-linea,,,23,5
 linea,,,29,4
 linea,,,31,3
 linea,,,25,3
