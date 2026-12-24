@@ -1,6 +1,6 @@
 tipo,poste,nombre,linea,veces
-visitas,,,,245
-poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,16
+visitas,,,,247
+poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,17
 poste_consultado,616,Pablo Ruiz Picasso N.º 35,,15
 poste_consultado,236,Av. San Juan Bosco N.º 7,,10
 poste_consultado,212,Av. Salvador Allende N.º 67,,8
@@ -27,8 +27,8 @@ poste_consultado,772,Av. San Juan De La Peña / Más De Las Matas,,1
 poste_consultado,296,Camino Del Pilón N.º 57,,1
 poste_consultado,2422,Un americano en París,,1
 poste_consultado,798,Sobrarbe N.º 3,,1
-linea,,,35,59
-linea,,,36,26
+linea,,,35,60
+linea,,,36,27
 linea,,,TRA,19
 linea,,,50,17
 linea,,,44,13
@@ -39,6 +39,7 @@ linea,,,29,4
 linea,,,31,3
 linea,,,25,3
 linea,,,53,3
+linea,,,21,2
 linea,,,42,2
 linea,,,33,2
 linea,,,34,2
@@ -50,12 +51,11 @@ linea,,,N3,2
 linea,,,CI1,2
 linea,,,51,1
 linea,,,CI4,1
-linea,,,21,1
 linea,,,N2,1
 linea,,,N7,1
 linea,,,28,1
 linea,,,41,1
-subida,777,Av. San Juan De La Peña N.º 167 / Del Somport,35,2
+subida,777,Av. San Juan De La Peña N.º 167 / Del Somport,35,3
 subida,3076,María Zambrano N.º 32 / Centro Comercial,50,2
 subida,1801,Romareda,TRA,1
 subida,296,Camino Del Pilón N.º 57,52,1
