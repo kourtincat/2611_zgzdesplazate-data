@@ -1,0 +1,11 @@
+tipo,poste,nombre,linea,veces
+visitas,,,,9
+poste_consultado,230,Av. De San José N.º 159,,3
+poste_consultado,78,Av. De Cataluña / Balcón De San Lázaro,,2
+poste_consultado,235,Av. De San José / Av. Tenor Fleta,,1
+poste_consultado,1228,P. De La Constitución / Patio De La Infanta,,1
+poste_consultado,1300,Café Florián / Vaporetto,,1
+linea,,,35,3
+linea,,,23,1
+linea,,,36,1
+linea,,,TRA,1
