@@ -1,5 +1,5 @@
 tipo,poste,nombre,linea,veces
-visitas,,,,268
+visitas,,,,274
 poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,18
 poste_consultado,616,Pablo Ruiz Picasso N.º 35,,15
 poste_consultado,236,Av. San Juan Bosco N.º 7,,10
@@ -8,6 +8,7 @@ poste_consultado,3076,María Zambrano N.º 32 / Centro Comercial,,7
 poste_consultado,1228,P. De La Constitución / Patio De La Infanta,,6
 poste_consultado,78,Av. De Cataluña / Balcón De San Lázaro,,4
 poste_consultado,3023,Av. San Juan De La Peña N.º 37,,4
+poste_consultado,768,San Juan De La Cruz N.º 2,,3
 poste_consultado,230,Av. De San José N.º 159,,3
 poste_consultado,688,P. Reyes De Aragón N.º 24,,3
 poste_consultado,3062,G. Gómez Avellaneda N.º 47,,2
@@ -39,11 +40,14 @@ linea,,,23,7
 linea,,,39,7
 linea,,,32,6
 linea,,,22,5
+linea,,,21,4
 linea,,,29,4
-linea,,,21,3
+linea,,,57,3
+linea,,,N2,3
 linea,,,31,3
 linea,,,25,3
 linea,,,53,3
+linea,,,CI4,2
 linea,,,42,2
 linea,,,33,2
 linea,,,34,2
@@ -52,9 +56,8 @@ linea,,,N6,2
 linea,,,52,2
 linea,,,N3,2
 linea,,,CI1,2
+linea,,,N4,1
 linea,,,51,1
-linea,,,CI4,1
-linea,,,N2,1
 linea,,,N7,1
 linea,,,28,1
 linea,,,41,1

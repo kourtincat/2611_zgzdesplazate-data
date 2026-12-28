@@ -35,11 +35,13 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 21,169,Av. De Madrid N.º 170,6-10,5,0.9,0.5,1.1,100,0
 21,169,Av. De Madrid N.º 170,3-5,7,1.5,-0.1,2,71,29
 21,169,Av. De Madrid N.º 170,0-2,1,0.5,0.5,0.5,100,0
+21,171,Av. De Madrid N.º 183,3-5,8,2,0.6,3,50,50
 21,171,Av. De Madrid N.º 183,0-2,2,1,0.8,1.3,100,0
-21,171,Av. De Madrid N.º 183,3-5,4,2,1.3,2.6,50,50
 21,171,Av. De Madrid N.º 183,6-10,2,3.8,3.4,4.1,0,100
-21,173,Av. De Madrid N.º 215,3-5,5,2.5,1.5,3,40,60
-21,173,Av. De Madrid N.º 215,6-10,2,5,4.8,5.3,0,100
+21,173,Av. De Madrid N.º 215,3-5,8,2.1,1.4,2.6,50,50
+21,173,Av. De Madrid N.º 215,11-20,1,-4.5,-4.5,-4.5,0,0
+21,173,Av. De Madrid N.º 215,6-10,3,4.5,0.3,5,0,67
+21,173,Av. De Madrid N.º 215,0-2,1,2.5,2.5,2.5,0,100
 21,175,Av. De Madrid N.º 220 / Los Enlaces,3-5,7,0.5,-0.3,1.3,71,29
 21,175,Av. De Madrid N.º 220 / Los Enlaces,0-2,1,1,1,1,100,0
 21,175,Av. De Madrid N.º 220 / Los Enlaces,11-20,1,-2.5,-2.5,-2.5,0,0
@@ -179,10 +181,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 22,239,Av. San Juan Bosco / Hospital Clínico,11-20,10,-0.8,-1.4,0.9,70,10
 22,239,Av. San Juan Bosco / Hospital Clínico,6-10,18,0.8,-0.3,1.9,83,11
 22,239,Av. San Juan Bosco / Hospital Clínico,3-5,17,0.6,0.5,2,82,18
-22,313,Av. Compromiso De Caspe N.º 48,3-5,2,1.5,1.3,1.8,100,0
-22,313,Av. Compromiso De Caspe N.º 48,0-2,1,-0.5,-0.5,-0.5,100,0
-22,313,Av. Compromiso De Caspe N.º 48,11-20,2,2,2,2,100,0
-22,313,Av. Compromiso De Caspe N.º 48,6-10,3,1.5,1.3,2,67,33
+22,313,Av. Compromiso De Caspe N.º 48,3-5,4,1.3,0.8,1.6,100,0
+22,313,Av. Compromiso De Caspe N.º 48,11-20,5,0.5,-1.5,2,100,0
+22,313,Av. Compromiso De Caspe N.º 48,6-10,5,1.5,1,1.5,80,20
+22,313,Av. Compromiso De Caspe N.º 48,0-2,2,0.5,0,1,100,0
 22,338,Coso N.º 126,3-5,9,1,0.5,2,89,11
 22,338,Coso N.º 126,21+,1,-19.5,-19.5,-19.5,0,0
 22,338,Coso N.º 126,11-20,3,-0.5,-7.3,0.5,67,0
@@ -209,9 +211,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 22,676,P. María Agustín N.º 37,6-10,7,1,-0.3,1.5,71,14
 22,676,P. María Agustín N.º 37,3-5,9,0.5,0,1.5,100,0
 22,676,P. María Agustín N.º 37,0-2,1,2,2,2,100,0
-22,682,P. Pamplona / Puerta Del Carmen,0-2,6,1.3,0.3,1.9,83,17
-22,682,P. Pamplona / Puerta Del Carmen,3-5,6,2,0.4,2.5,50,50
-22,682,P. Pamplona / Puerta Del Carmen,6-10,2,1.8,1.6,1.9,100,0
+22,682,P. Pamplona / Puerta Del Carmen,6-10,4,1.8,0.6,2.3,75,25
+22,682,P. Pamplona / Puerta Del Carmen,3-5,10,2,0.1,3.6,50,50
+22,682,P. Pamplona / Puerta Del Carmen,0-2,7,1.5,0.5,2.5,71,29
 22,750,Ramón J. Sender N.º 4,6-10,1,-1.9,-1.9,-1.9,100,0
 22,750,Ramón J. Sender N.º 4,0-2,1,0.7,0.7,0.7,100,0
 22,788,San Vicente De Paúl N.º 27,6-10,1,0.4,0.4,0.4,100,0
@@ -238,9 +240,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 22,3001,P. Pamplona / Almagro,11-20,5,-2,-10,5,20,40
 22,3001,P. Pamplona / Almagro,6-10,17,1.6,1,5,53,41
 22,3001,P. Pamplona / Almagro,0-2,4,1.3,0.9,2.8,75,25
-22,3015,Av. Compromiso De Caspe N.º 26,3-5,3,2,0.8,2,100,0
-22,3015,Av. Compromiso De Caspe N.º 26,11-20,2,1.3,1.1,1.5,100,0
-22,3015,Av. Compromiso De Caspe N.º 26,6-10,3,0.1,0.1,1.3,67,33
+22,3015,Av. Compromiso De Caspe N.º 26,3-5,5,0.2,-0.4,2,100,0
+22,3015,Av. Compromiso De Caspe N.º 26,11-20,5,-0.5,-2.5,1,60,0
+22,3015,Av. Compromiso De Caspe N.º 26,6-10,5,0.1,0,2,80,20
 22,3015,Av. Compromiso De Caspe N.º 26,0-2,1,0.5,0.5,0.5,100,0
 22,3032,Asalto / Edificio Trovador,3-5,2,1.1,0.8,1.3,100,0
 22,3051,Vía Hispanidad N.º 56,3-5,2,-2,-2,-2,100,0
@@ -270,19 +272,20 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 23,250,Av. Tenor Fleta N.º 3,0-2,1,1,1,1,100,0
 23,251,Av. Tenor Fleta N.º 33,6-10,5,1,0,3,40,40
 23,251,Av. Tenor Fleta N.º 33,3-5,4,1.5,-0.1,3.5,50,50
-23,252,Av. Tenor Fleta N.º 34,3-5,9,1,0,2,78,22
-23,252,Av. Tenor Fleta N.º 34,0-2,6,3,1.1,4.5,33,67
-23,252,Av. Tenor Fleta N.º 34,6-10,7,1.5,-2,2.8,43,43
+23,252,Av. Tenor Fleta N.º 34,6-10,9,0.5,-2,2.5,56,33
+23,252,Av. Tenor Fleta N.º 34,3-5,12,0.7,-0.5,2.1,75,25
+23,252,Av. Tenor Fleta N.º 34,0-2,9,2.5,0.5,3,44,56
+23,252,Av. Tenor Fleta N.º 34,11-20,1,-7,-7,-7,0,0
 23,253,Av. Tenor Fleta N.º 57,6-10,6,1,-0.3,1.5,67,17
 23,253,Av. Tenor Fleta N.º 57,3-5,4,1,0.3,1.8,75,25
 23,253,Av. Tenor Fleta N.º 57,0-2,2,0.3,0.1,0.4,100,0
-23,254,Av. Tenor Fleta N.º 62,3-5,10,1.8,0.7,5.9,60,40
-23,254,Av. Tenor Fleta N.º 62,0-2,6,1.3,1,1.9,83,17
-23,254,Av. Tenor Fleta N.º 62,6-10,8,2,0.9,3,50,38
-23,254,Av. Tenor Fleta N.º 62,11-20,1,-0.5,-0.5,-0.5,100,0
-23,255,Av. Tenor Fleta N.º 82,6-10,9,2,0,3,44,44
-23,255,Av. Tenor Fleta N.º 82,3-5,8,2,1.2,3.8,50,50
-23,255,Av. Tenor Fleta N.º 82,0-2,10,1.8,0.6,2,80,20
+23,254,Av. Tenor Fleta N.º 62,6-10,10,1.8,-0.6,2.8,60,30
+23,254,Av. Tenor Fleta N.º 62,3-5,13,1.5,0,4,69,31
+23,254,Av. Tenor Fleta N.º 62,0-2,8,1.3,1,2,88,13
+23,254,Av. Tenor Fleta N.º 62,11-20,2,-3.8,-5.4,-2.1,50,0
+23,255,Av. Tenor Fleta N.º 82,6-10,13,0,-2.5,2.6,38,31
+23,255,Av. Tenor Fleta N.º 82,0-2,11,1.5,0.5,2,82,18
+23,255,Av. Tenor Fleta N.º 82,3-5,11,1.5,0.3,3,55,36
 23,255,Av. Tenor Fleta N.º 82,11-20,1,2.5,2.5,2.5,0,100
 23,256,Av. Tenor Fleta N.º 89,3-5,5,1.5,1,3,60,40
 23,256,Av. Tenor Fleta N.º 89,0-2,2,1.5,1.3,1.8,100,0
@@ -306,9 +309,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 23,478,García Lorca N.º 13,0-2,2,0.5,-0.3,1.3,100,0
 23,478,García Lorca N.º 13,11-20,2,-10.8,-11.4,-10.1,0,0
 23,478,García Lorca N.º 13,6-10,5,-1.5,-1.5,-1,100,0
-23,493,Valle De Broto / G.Gómez Avellaneda,6-10,1,0.7,0.7,0.7,100,0
-23,493,Valle De Broto / G.Gómez Avellaneda,3-5,3,-0.5,-1,0,100,0
-23,493,Valle De Broto / G.Gómez Avellaneda,0-2,1,0.5,0.5,0.5,100,0
+23,493,Valle De Broto / G.Gómez Avellaneda,3-5,6,0.5,-0.3,0.9,83,17
+23,493,Valle De Broto / G.Gómez Avellaneda,6-10,4,1.4,0.5,2.3,75,25
+23,493,Valle De Broto / G.Gómez Avellaneda,0-2,3,0.5,0.5,0.8,100,0
 23,609,Oviedo N.º 175,11-20,2,-11.5,-13,-10,0,0
 23,609,Oviedo N.º 175,6-10,2,0.5,0.3,0.8,100,0
 23,609,Oviedo N.º 175,3-5,5,1,-0.5,1,100,0
@@ -380,7 +383,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 23,759,Villa De Pau / Puente,3-5,4,1,0.9,1.1,100,0
 23,759,Villa De Pau / Puente,0-2,2,0.5,0.5,0.5,100,0
 23,759,Villa De Pau / Puente,6-10,3,1,-3.8,1,67,0
-23,812,Valle De Broto / Campus Digital,3-5,6,0.5,-1,0.6,100,0
+23,812,Valle De Broto / Campus Digital,0-2,3,0.5,0.5,2,67,33
+23,812,Valle De Broto / Campus Digital,6-10,2,1,0.5,1.5,100,0
+23,812,Valle De Broto / Campus Digital,3-5,9,0.5,-0.5,1.5,89,11
 23,813,Valle De Broto / Av. José Atarés,11-20,5,4.5,-6.5,5.5,0,60
 23,813,Valle De Broto / Av. José Atarés,6-10,9,2.1,1.6,4,33,56
 23,813,Valle De Broto / Av. José Atarés,3-5,8,1.2,0.8,1.6,88,13
@@ -457,18 +462,18 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 23,3035,Plaza Europa,0-2,7,0.5,-0.3,0.8,100,0
 23,3035,Plaza Europa,11-20,3,-5.5,-6.2,-4.3,0,0
 23,3035,Plaza Europa,6-10,7,1.5,0.5,2.3,57,29
-23,3060,María Zambrano / León Felipe,3-5,13,1.5,0,2,77,23
-23,3060,María Zambrano / León Felipe,0-2,6,0.1,-0.4,1.7,67,33
+23,3060,María Zambrano / León Felipe,0-2,8,0.7,-0.2,2.5,63,38
+23,3060,María Zambrano / León Felipe,6-10,12,-0.6,-1.7,2.1,58,25
+23,3060,María Zambrano / León Felipe,3-5,14,1.5,0,2,79,21
 23,3060,María Zambrano / León Felipe,11-20,1,3.5,3.5,3.5,0,100
-23,3060,María Zambrano / León Felipe,6-10,11,-0.5,-1.8,2.3,55,27
 23,3063,G. Gómez Avellaneda / Rosalía De Castro,11-20,5,5.5,5,5.5,0,80
 23,3063,G. Gómez Avellaneda / Rosalía De Castro,6-10,9,1.5,-4,3.5,22,44
 23,3063,G. Gómez Avellaneda / Rosalía De Castro,3-5,9,1,1,1.5,78,22
 23,3063,G. Gómez Avellaneda / Rosalía De Castro,0-2,2,1.3,1.1,1.4,100,0
-23,3075,Plaza Europa,3-5,4,-0.7,-1.6,0.7,100,0
+23,3075,Plaza Europa,3-5,6,0.6,-1.1,1.4,100,0
+23,3075,Plaza Europa,6-10,3,-3,-3.3,-0.3,0,33
+23,3075,Plaza Europa,0-2,3,1,0,2.5,67,33
 23,3075,Plaza Europa,11-20,1,-2,-2,-2,100,0
-23,3075,Plaza Europa,6-10,2,-3.3,-3.4,-3.1,0,0
-23,3075,Plaza Europa,0-2,2,0,-0.5,0.5,100,0
 25,96,Av. Cesáreo Alierta N.º 11,6-10,1,0.5,0.5,0.5,100,0
 25,96,Av. Cesáreo Alierta N.º 11,3-5,1,-0.5,-0.5,-0.5,100,0
 25,96,Av. Cesáreo Alierta N.º 11,0-2,1,0.5,0.5,0.5,100,0
@@ -517,8 +522,8 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 28,72,Av. De Cataluña N.º 226,0-2,1,0.5,0.5,0.5,100,0
 28,75,Av. De Cataluña N.º 290,21+,1,-27.9,-27.9,-27.9,0,0
 28,75,Av. De Cataluña N.º 290,3-5,2,0.6,0.1,1.1,100,0
+28,78,Av. De Cataluña / Balcón De San Lázaro,3-5,14,0,-0.9,0.5,100,0
 28,78,Av. De Cataluña / Balcón De San Lázaro,6-10,6,-1.5,-2.4,-0.6,67,0
-28,78,Av. De Cataluña / Balcón De San Lázaro,3-5,13,0,-0.5,0.5,100,0
 28,78,Av. De Cataluña / Balcón De San Lázaro,0-2,6,0,-0.2,0.8,100,0
 28,78,Av. De Cataluña / Balcón De San Lázaro,11-20,11,-5,-5.5,-4,18,0
 28,78,Av. De Cataluña / Balcón De San Lázaro,21+,3,-7.8,-9.9,-7.4,0,0
@@ -698,9 +703,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 29,3508,Av. Academia General Militar N.º 7,11-20,16,-1.8,-2.3,0.1,75,0
 29,3508,Av. Academia General Militar N.º 7,21+,2,-10.7,-12.3,-9.1,0,0
 29,3508,Av. Academia General Militar N.º 7,0-2,9,1.5,0.5,1.6,89,11
-30,313,Av. Compromiso De Caspe N.º 48,3-5,3,0.1,-0.4,0.5,100,0
-30,313,Av. Compromiso De Caspe N.º 48,6-10,4,-1.5,-1.5,-1.1,100,0
-30,313,Av. Compromiso De Caspe N.º 48,0-2,2,0.8,0.4,1.1,100,0
+30,313,Av. Compromiso De Caspe N.º 48,3-5,8,-0.2,-0.6,1.1,88,13
+30,313,Av. Compromiso De Caspe N.º 48,11-20,2,-8,-10.8,-5.3,0,0
+30,313,Av. Compromiso De Caspe N.º 48,6-10,6,-1.5,-1.5,-0.8,100,0
+30,313,Av. Compromiso De Caspe N.º 48,0-2,3,0,0,0.8,100,0
 30,632,P. De La Constitución N.º 11 / Plaza Aragón,0-2,3,1.5,0.8,2.5,67,33
 30,632,P. De La Constitución N.º 11 / Plaza Aragón,11-20,2,-7.3,-8.6,-5.9,0,0
 30,632,P. De La Constitución N.º 11 / Plaza Aragón,6-10,2,-0.5,-2,1,0,50
@@ -708,20 +714,23 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 30,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,2,1.3,0.6,1.9,50,50
 30,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,0-2,2,1,0.5,1.5,100,0
 30,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,6-10,6,8.3,4.9,10.5,0,100
-30,760,Salvador Minguijón N.º 10,0-2,2,0.6,0,1.1,100,0
-30,760,Salvador Minguijón N.º 10,3-5,4,0.7,-0.4,1.8,75,25
-30,760,Salvador Minguijón N.º 10,6-10,1,1.1,1.1,1.1,100,0
+30,760,Salvador Minguijón N.º 10,6-10,4,0.8,-0.3,1.8,50,25
+30,760,Salvador Minguijón N.º 10,3-5,6,0.9,0.1,2.6,67,33
+30,760,Salvador Minguijón N.º 10,0-2,4,0.8,-0.1,1.8,75,25
+30,760,Salvador Minguijón N.º 10,11-20,3,-3,-8.3,-2.5,33,0
 30,1228,P. De La Constitución / Patio De La Infanta,11-20,3,-5,-6.8,-4.5,0,0
 30,1228,P. De La Constitución / Patio De La Infanta,0-2,3,1.5,1,2.1,67,33
 30,1228,P. De La Constitución / Patio De La Infanta,6-10,4,1,-0.1,1.5,50,25
 30,1228,P. De La Constitución / Patio De La Infanta,3-5,7,0.5,-0.8,1,100,0
 30,1258,P. De La Mina / Centro De Mayores,3-5,3,-1.4,-1.4,0.6,67,33
-30,3015,Av. Compromiso De Caspe N.º 26,0-2,2,0.9,0.7,1.2,100,0
-30,3015,Av. Compromiso De Caspe N.º 26,6-10,3,-2.5,-3,-1.8,33,0
-30,3015,Av. Compromiso De Caspe N.º 26,3-5,2,0.5,0.3,0.8,100,0
-30,3020,Salvador Minguijón / Amistad,0-2,2,1.4,0.5,2.4,50,50
-30,3020,Salvador Minguijón / Amistad,3-5,2,2,1.6,2.5,50,50
-30,3020,Salvador Minguijón / Amistad,6-10,1,0.5,0.5,0.5,100,0
+30,3015,Av. Compromiso De Caspe N.º 26,3-5,7,0,0,1,100,0
+30,3015,Av. Compromiso De Caspe N.º 26,6-10,7,-2,-2.3,-1,71,0
+30,3015,Av. Compromiso De Caspe N.º 26,0-2,3,0.5,-0.3,0.9,100,0
+30,3015,Av. Compromiso De Caspe N.º 26,11-20,2,-7.3,-10.4,-4.1,50,0
+30,3020,Salvador Minguijón / Amistad,6-10,4,1.8,-0.1,3,50,50
+30,3020,Salvador Minguijón / Amistad,3-5,5,2,1.1,2,80,20
+30,3020,Salvador Minguijón / Amistad,11-20,1,-13.5,-13.5,-13.5,0,0
+30,3020,Salvador Minguijón / Amistad,0-2,4,1.3,0.3,2.4,75,25
 31,7,León Moyano / Alhama De Aragón,6-10,10,0.8,-0.5,1.9,70,20
 31,7,León Moyano / Alhama De Aragón,3-5,6,0.3,-1.1,1.3,67,17
 31,7,León Moyano / Alhama De Aragón,0-2,2,3.3,2.6,3.9,50,50
@@ -845,9 +854,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,82,Av. César Augusto N.º 4 / Puerta Del Carmen,0-2,1,-1.2,-1.2,-1.2,100,0
 32,82,Av. César Augusto N.º 4 / Puerta Del Carmen,3-5,2,-0.7,-0.8,-0.6,100,0
 32,82,Av. César Augusto N.º 4 / Puerta Del Carmen,11-20,1,-12.5,-12.5,-12.5,0,0
-32,93,Av. César Augusto / Morería,3-5,8,0.4,-0.3,0.8,88,13
+32,93,Av. César Augusto / Morería,3-5,12,0.1,-0.1,0.8,92,8
+32,93,Av. César Augusto / Morería,6-10,3,0,-1.8,0.4,67,0
 32,93,Av. César Augusto / Morería,11-20,3,-13.5,-13.8,-9.4,0,0
-32,93,Av. César Augusto / Morería,6-10,2,-1.4,-2.4,-0.3,50,0
 32,152,Av. De Madrid N.º 29 / Aljafería,3-5,16,0.6,-0.5,1.6,81,19
 32,152,Av. De Madrid N.º 29 / Aljafería,0-2,10,0,-0.5,1,90,10
 32,152,Av. De Madrid N.º 29 / Aljafería,11-20,9,-3.5,-5,-1.5,33,11
@@ -863,14 +872,16 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,163,Av. De Madrid N.º 134 / Rioja,11-20,1,0.6,0.6,0.6,100,0
 32,163,Av. De Madrid N.º 134 / Rioja,6-10,2,1.6,0.8,2.5,50,50
 32,163,Av. De Madrid N.º 134 / Rioja,3-5,2,2.5,1.6,3.3,50,50
-32,171,Av. De Madrid N.º 183,6-10,3,1.6,1.3,1.8,100,0
-32,171,Av. De Madrid N.º 183,3-5,4,1.3,0.8,1.8,75,25
+32,171,Av. De Madrid N.º 183,21+,3,-1,-1.4,-1,100,0
+32,171,Av. De Madrid N.º 183,11-20,5,-0.5,-2.5,1.5,40,20
+32,171,Av. De Madrid N.º 183,6-10,6,2,1.7,2,83,17
+32,171,Av. De Madrid N.º 183,3-5,5,1.5,1,2.5,60,40
 32,171,Av. De Madrid N.º 183,0-2,2,1.5,1.5,1.5,100,0
-32,171,Av. De Madrid N.º 183,11-20,2,-7.3,-9.6,-4.9,0,0
-32,173,Av. De Madrid N.º 215,3-5,5,1.5,0.6,1.6,100,0
+32,173,Av. De Madrid N.º 215,21+,1,-0.5,-0.5,-0.5,100,0
+32,173,Av. De Madrid N.º 215,11-20,4,2,-1.5,2,75,0
+32,173,Av. De Madrid N.º 215,6-10,5,1,1,1.5,80,20
+32,173,Av. De Madrid N.º 215,3-5,7,1.6,1.1,1.9,100,0
 32,173,Av. De Madrid N.º 215,0-2,2,0.5,0.3,0.8,100,0
-32,173,Av. De Madrid N.º 215,6-10,3,1,0.8,1,100,0
-32,173,Av. De Madrid N.º 215,11-20,1,-12,-12,-12,0,0
 32,203,Av. Puente Del Pilar / Colegio,11-20,9,-5,-11.5,-0.5,44,0
 32,203,Av. Puente Del Pilar / Colegio,6-10,11,0,-1.3,1.8,55,27
 32,203,Av. Puente Del Pilar / Colegio,3-5,12,0.5,-0.7,2.1,75,25
@@ -884,22 +895,23 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 32,248,Av. Santa Isabel N.º 141,6-10,2,2,1.8,2.1,50,50
 32,248,Av. Santa Isabel N.º 141,3-5,1,2,2,2,100,0
 32,309,Celso Emilio Ferreiro N.º 12,3-5,1,-0.4,-0.4,-0.4,100,0
-32,315,Conde De Aranda N.º 2  / Colegio,3-5,1,2.3,2.3,2.3,0,100
+32,315,Conde De Aranda N.º 2  / Colegio,6-10,4,0.5,-0.3,0.8,75,0
+32,315,Conde De Aranda N.º 2  / Colegio,3-5,4,1,0.8,1.3,75,25
+32,315,Conde De Aranda N.º 2  / Colegio,11-20,1,-1,-1,-1,100,0
 32,315,Conde De Aranda N.º 2  / Colegio,0-2,1,2.2,2.2,2.2,0,100
-32,315,Conde De Aranda N.º 2  / Colegio,6-10,1,-2.7,-2.7,-2.7,0,0
 32,317,Conde De Aranda N.º 3  / Colegio,6-10,1,1,1,1,100,0
 32,317,Conde De Aranda N.º 3  / Colegio,3-5,1,2,2,2,100,0
 32,320,Conde De Aranda N.º 41,3-5,5,0.6,0.5,3.6,60,40
 32,320,Conde De Aranda N.º 41,0-2,4,0.6,0.5,1.8,75,25
 32,320,Conde De Aranda N.º 41,11-20,3,0.1,-2,1.4,33,33
 32,320,Conde De Aranda N.º 41,6-10,2,2.8,2.6,2.9,0,100
+32,321,Conde De Aranda N.º 62,6-10,3,-0.5,-1.1,0,100,0
+32,321,Conde De Aranda N.º 62,0-2,3,1,0,1.5,100,0
 32,321,Conde De Aranda N.º 62,3-5,4,0.3,-0.2,0.9,100,0
-32,321,Conde De Aranda N.º 62,0-2,1,-0.9,-0.9,-0.9,100,0
-32,321,Conde De Aranda N.º 62,6-10,1,-1.7,-1.7,-1.7,100,0
+32,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,4,-0.9,-1.1,-0.6,100,0
+32,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,4,-0.1,-0.5,0.1,100,0
+32,324,Conde De Aranda N.º 122 / Plaza Del Portillo,0-2,3,0.5,0.5,0.5,100,0
 32,324,Conde De Aranda N.º 122 / Plaza Del Portillo,11-20,1,-13.5,-13.5,-13.5,0,0
-32,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,2,-0.8,-1.1,-0.5,100,0
-32,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,2,-1.1,-1.3,-0.9,100,0
-32,324,Conde De Aranda N.º 122 / Plaza Del Portillo,0-2,1,0.5,0.5,0.5,100,0
 32,432,Plaza De Ariño,11-20,11,-1,-3.3,-0.3,64,9
 32,432,Plaza De Ariño,6-10,20,0.6,0,1.8,70,20
 32,432,Plaza De Ariño,3-5,18,1,0.3,1.5,94,6
@@ -988,10 +1000,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 33,46,Av. De América N.º 69,3-5,17,2,1,5,59,41
 33,46,Av. De América N.º 69,6-10,4,1.3,-0.6,2.3,50,25
 33,46,Av. De América N.º 69,0-2,5,1.5,0.5,3,60,40
-33,93,Av. César Augusto / Morería,3-5,7,1.8,1.4,3.7,57,43
-33,93,Av. César Augusto / Morería,0-2,5,1,0,1.4,80,20
+33,93,Av. César Augusto / Morería,3-5,12,2.1,1.3,3.6,50,50
+33,93,Av. César Augusto / Morería,6-10,5,0.4,0,2.5,60,40
+33,93,Av. César Augusto / Morería,0-2,6,1,0.3,1.3,83,17
 33,93,Av. César Augusto / Morería,11-20,1,-1.5,-1.5,-1.5,100,0
-33,93,Av. César Augusto / Morería,6-10,3,0,-0.4,0.2,100,0
 33,152,Av. De Madrid N.º 29 / Aljafería,3-5,21,1,0,2,90,10
 33,152,Av. De Madrid N.º 29 / Aljafería,6-10,8,1.5,0.3,2,88,13
 33,152,Av. De Madrid N.º 29 / Aljafería,0-2,9,0.5,0,0.5,89,11
@@ -1010,27 +1022,29 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 33,169,Av. De Madrid N.º 170,6-10,2,1.6,1.3,1.8,50,50
 33,169,Av. De Madrid N.º 170,3-5,2,2.3,1.9,2.6,50,50
 33,169,Av. De Madrid N.º 170,0-2,2,1.5,1.3,1.8,100,0
-33,171,Av. De Madrid N.º 183,3-5,4,3,1.5,4.1,50,50
-33,171,Av. De Madrid N.º 183,6-10,4,4.8,2.9,6,25,75
-33,171,Av. De Madrid N.º 183,0-2,2,0.8,0.4,1.1,100,0
-33,173,Av. De Madrid N.º 215,11-20,1,-13.5,-13.5,-13.5,0,0
-33,173,Av. De Madrid N.º 215,3-5,5,0.5,-0.5,1.9,80,20
-33,173,Av. De Madrid N.º 215,6-10,2,3.3,3.1,3.4,0,100
-33,173,Av. De Madrid N.º 215,0-2,2,1.8,1.1,2.4,50,50
-33,315,Conde De Aranda N.º 2  / Colegio,6-10,2,0.1,0.1,0.2,100,0
-33,315,Conde De Aranda N.º 2  / Colegio,3-5,1,0.2,0.2,0.2,100,0
-33,315,Conde De Aranda N.º 2  / Colegio,0-2,1,1.5,1.5,1.5,100,0
+33,171,Av. De Madrid N.º 183,0-2,4,0.8,-0.1,2.6,75,25
+33,171,Av. De Madrid N.º 183,11-20,2,-2.5,-7.5,2.5,0,50
+33,171,Av. De Madrid N.º 183,6-10,7,6,4.8,7.3,14,86
+33,171,Av. De Madrid N.º 183,3-5,5,4,2,4.5,40,60
+33,173,Av. De Madrid N.º 215,11-20,2,-5.5,-9.5,-1.5,0,50
+33,173,Av. De Madrid N.º 215,6-10,5,3,3,3.5,0,100
+33,173,Av. De Madrid N.º 215,3-5,7,0.5,0,1.7,86,14
+33,173,Av. De Madrid N.º 215,0-2,3,2,1.3,2.5,67,33
+33,315,Conde De Aranda N.º 2  / Colegio,0-2,4,2.5,1.3,3.9,50,50
+33,315,Conde De Aranda N.º 2  / Colegio,6-10,5,2.5,0.3,3.5,40,60
+33,315,Conde De Aranda N.º 2  / Colegio,3-5,4,2,0.8,3.5,50,50
 33,317,Conde De Aranda N.º 3  / Colegio,6-10,2,3.8,3.6,3.9,0,100
 33,317,Conde De Aranda N.º 3  / Colegio,3-5,3,1,0.8,1.5,100,0
 33,317,Conde De Aranda N.º 3  / Colegio,0-2,2,0.3,0.1,0.4,100,0
 33,320,Conde De Aranda N.º 41,3-5,8,1.1,0,3.1,63,38
 33,320,Conde De Aranda N.º 41,6-10,4,0.9,-0.5,2.1,75,25
 33,320,Conde De Aranda N.º 41,0-2,4,0.6,0.3,0.7,100,0
-33,321,Conde De Aranda N.º 62,3-5,4,1.1,0.9,1.3,100,0
-33,321,Conde De Aranda N.º 62,6-10,1,1.8,1.8,1.8,100,0
-33,324,Conde De Aranda N.º 122 / Plaza Del Portillo,0-2,3,0.5,0,1.3,100,0
-33,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,2,-0.6,-0.9,-0.2,100,0
-33,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,1,-1.7,-1.7,-1.7,100,0
+33,321,Conde De Aranda N.º 62,0-2,3,1.5,0.8,3.5,67,33
+33,321,Conde De Aranda N.º 62,6-10,5,3,2,3.5,40,60
+33,321,Conde De Aranda N.º 62,3-5,7,1.4,1.1,3,57,43
+33,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,4,2.5,1.1,3.3,50,50
+33,324,Conde De Aranda N.º 122 / Plaza Del Portillo,0-2,6,0.8,-0.3,1.8,83,17
+33,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,4,1.8,-0.2,3.8,50,50
 33,464,Fray Julián Garcés N.º 52,6-10,9,-0.5,-0.7,0.5,100,0
 33,464,Fray Julián Garcés N.º 52,3-5,10,1,0.5,2.8,70,30
 33,464,Fray Julián Garcés N.º 52,0-2,5,0.5,0,0.5,100,0
@@ -1109,12 +1123,14 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 33,3036,Av. De Madrid / Aljafería,3-5,8,0,-0.9,1.2,88,0
 33,3036,Av. De Madrid / Aljafería,0-2,3,0,-0.1,1,100,0
 33,3037,Av. De Madrid N.º 58,3-5,4,0.1,-0.5,2.7,75,25
-34,42,Av. De La Almozara N.º 22,6-10,3,-0.9,-0.9,1.3,67,33
-34,42,Av. De La Almozara N.º 22,3-5,3,3,1.3,3.8,33,67
-34,42,Av. De La Almozara N.º 22,0-2,2,2.2,2.1,2.3,50,50
-34,43,Av. De La Almozara N.º 50,0-2,1,0.5,0.5,0.5,100,0
-34,43,Av. De La Almozara N.º 50,6-10,1,3.5,3.5,3.5,0,100
-34,43,Av. De La Almozara N.º 50,3-5,2,3.3,3,3.6,0,100
+34,42,Av. De La Almozara N.º 22,6-10,10,2.5,-0.3,6,50,50
+34,42,Av. De La Almozara N.º 22,3-5,9,0,-0.5,3,67,33
+34,42,Av. De La Almozara N.º 22,0-2,3,2,1,2.2,67,33
+34,42,Av. De La Almozara N.º 22,11-20,3,-1,-4.8,3.3,33,33
+34,43,Av. De La Almozara N.º 50,6-10,7,5,2.6,5,29,71
+34,43,Av. De La Almozara N.º 50,3-5,5,2.6,0.5,4,40,60
+34,43,Av. De La Almozara N.º 50,11-20,2,-1,-5.3,3.3,0,50
+34,43,Av. De La Almozara N.º 50,0-2,2,0.8,0.6,0.9,100,0
 34,44,Av.De América N.º 27,0-2,7,0,0,1,100,0
 34,44,Av.De América N.º 27,3-5,15,1,0,1,100,0
 34,44,Av.De América N.º 27,6-10,6,1.5,1.5,1.9,100,0
@@ -1125,47 +1141,54 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 34,48,Av. De América N.º 107,6-10,3,0,-1,0.3,100,0
 34,48,Av. De América N.º 107,3-5,1,1,1,1,100,0
 34,48,Av. De América N.º 107,0-2,2,0.3,-0.1,0.6,100,0
-34,93,Av. César Augusto / Morería,3-5,7,1.3,0.1,1.9,71,29
-34,93,Av. César Augusto / Morería,0-2,3,2,1.5,3.3,67,33
+34,93,Av. César Augusto / Morería,6-10,7,1.8,1,3.8,71,29
+34,93,Av. César Augusto / Morería,0-2,5,2,0.9,4.5,60,40
+34,93,Av. César Augusto / Morería,3-5,9,1.3,0.3,2.2,67,33
 34,93,Av. César Augusto / Morería,21+,1,-7.5,-7.5,-7.5,0,0
-34,93,Av. César Augusto / Morería,6-10,3,1.8,1.6,1.9,100,0
 34,191,Av. De Navarra / C.M.E. Inocencio Jiménez,11-20,1,-5.5,-5.5,-5.5,0,0
 34,191,Av. De Navarra / C.M.E. Inocencio Jiménez,6-10,4,-2.8,-3.4,-1.5,25,0
 34,191,Av. De Navarra / C.M.E. Inocencio Jiménez,0-2,3,-0.5,-0.5,-0.5,100,0
 34,191,Av. De Navarra / C.M.E. Inocencio Jiménez,3-5,3,0,-0.3,1,100,0
-34,194,Av. Pablo Gargallo N.º 71,3-5,6,1,0.3,1.8,83,17
-34,194,Av. Pablo Gargallo N.º 71,0-2,2,1,0.8,1.3,100,0
-34,194,Av. Pablo Gargallo N.º 71,6-10,1,1,1,1,100,0
+34,194,Av. Pablo Gargallo N.º 71,6-10,6,0.5,-0.4,1,83,0
+34,194,Av. Pablo Gargallo N.º 71,0-2,5,1,0.5,1.5,100,0
+34,194,Av. Pablo Gargallo N.º 71,3-5,7,1,0.3,1.5,86,14
+34,194,Av. Pablo Gargallo N.º 71,21+,1,-10,-10,-10,0,0
+34,194,Av. Pablo Gargallo N.º 71,11-20,2,-5.8,-6.4,-5.1,0,0
 34,195,Av. Pablo Gargallo N.º 95,0-2,5,0.5,0.5,1.5,100,0
 34,195,Av. Pablo Gargallo N.º 95,3-5,3,0.5,0.3,0.8,100,0
 34,195,Av. Pablo Gargallo N.º 95,6-10,2,0.3,-0.6,1.1,100,0
-34,198,Av. Pablo Gargallo / Bonn,3-5,6,0.8,0.1,2.9,67,33
-34,198,Av. Pablo Gargallo / Bonn,6-10,3,0,-0.5,1.8,67,33
-34,198,Av. Pablo Gargallo / Bonn,0-2,2,2,1.4,2.5,50,50
-34,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,3-5,5,1,1,1.5,80,20
-34,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,0-2,2,1.3,0.9,1.6,100,0
-34,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,6-10,1,1.5,1.5,1.5,100,0
-34,200,Av. Pablo Gargallo / Plaza Europa,3-5,6,0.8,0.5,2.1,67,33
-34,200,Av. Pablo Gargallo / Plaza Europa,0-2,1,1.5,1.5,1.5,100,0
-34,200,Av. Pablo Gargallo / Plaza Europa,6-10,2,-1.5,-3.5,0.5,0,50
-34,206,Av. Puerta De Sancho N.º 23,3-5,5,0.5,0.5,3,60,40
-34,206,Av. Puerta De Sancho N.º 23,6-10,2,1,-0.5,2.6,50,50
-34,206,Av. Puerta De Sancho N.º 23,0-2,1,1.5,1.5,1.5,100,0
-34,315,Conde De Aranda N.º 2  / Colegio,3-5,3,1.8,1.4,2.2,67,33
+34,198,Av. Pablo Gargallo / Bonn,0-2,4,1.2,0.9,1.9,75,25
+34,198,Av. Pablo Gargallo / Bonn,6-10,5,0,0,0,80,20
+34,198,Av. Pablo Gargallo / Bonn,3-5,9,0.5,0,1,78,22
+34,198,Av. Pablo Gargallo / Bonn,11-20,1,-8.5,-8.5,-8.5,0,0
+34,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,6-10,4,-0.8,-1.4,0,75,0
+34,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,3-5,7,1,1,1.3,86,14
+34,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,0-2,3,0.5,0.3,1.3,100,0
+34,200,Av. Pablo Gargallo / Plaza Europa,3-5,10,0.8,-0.3,1.4,80,20
+34,200,Av. Pablo Gargallo / Plaza Europa,6-10,5,-1,-2,0,60,20
+34,200,Av. Pablo Gargallo / Plaza Europa,0-2,2,1,0.8,1.3,100,0
+34,206,Av. Puerta De Sancho N.º 23,6-10,7,3.5,0,4.3,43,57
+34,206,Av. Puerta De Sancho N.º 23,3-5,8,0.5,0.3,3.3,63,38
+34,206,Av. Puerta De Sancho N.º 23,0-2,5,1,1,1.5,80,20
+34,206,Av. Puerta De Sancho N.º 23,11-20,3,4,-2.8,5.8,0,67
+34,315,Conde De Aranda N.º 2  / Colegio,6-10,2,6.8,6.6,6.9,0,100
+34,315,Conde De Aranda N.º 2  / Colegio,3-5,6,2.3,1.9,4.8,50,50
+34,315,Conde De Aranda N.º 2  / Colegio,0-2,1,5,5,5,0,100
 34,320,Conde De Aranda N.º 41,3-5,8,0.8,0.3,1.9,88,13
 34,320,Conde De Aranda N.º 41,0-2,2,1.5,1.3,1.8,100,0
 34,320,Conde De Aranda N.º 41,6-10,4,1,0.4,1.9,75,25
 34,320,Conde De Aranda N.º 41,11-20,1,0.5,0.5,0.5,100,0
+34,321,Conde De Aranda N.º 62,6-10,3,5.5,3.2,6.3,33,67
+34,321,Conde De Aranda N.º 62,3-5,6,3.8,2.1,5.4,33,67
 34,321,Conde De Aranda N.º 62,0-2,3,0.4,0,1.5,67,33
-34,321,Conde De Aranda N.º 62,3-5,2,2.1,1.9,2.4,50,50
-34,321,Conde De Aranda N.º 62,6-10,1,0.9,0.9,0.9,100,0
-34,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,2,1.7,1.3,2.1,50,50
-34,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,1,3.5,3.5,3.5,0,100
-34,324,Conde De Aranda N.º 122 / Plaza Del Portillo,0-2,3,2.3,0.9,2.5,33,67
+34,324,Conde De Aranda N.º 122 / Plaza Del Portillo,11-20,1,8,8,8,0,100
+34,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,5,6.5,2.5,6.5,20,80
+34,324,Conde De Aranda N.º 122 / Plaza Del Portillo,0-2,5,2.6,2.3,3.5,20,80
+34,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,2,3.3,3.1,3.4,0,100
+34,355,Estación Delicias / Acceso Salidas,0-2,8,1.3,0.7,2,75,25
+34,355,Estación Delicias / Acceso Salidas,3-5,11,1,-0.3,4,64,36
+34,355,Estación Delicias / Acceso Salidas,6-10,7,0,-1,5.3,43,43
 34,355,Estación Delicias / Acceso Salidas,11-20,1,-3.5,-3.5,-3.5,0,0
-34,355,Estación Delicias / Acceso Salidas,6-10,5,-0.5,-1.5,0,60,20
-34,355,Estación Delicias / Acceso Salidas,3-5,9,1,0,2.5,67,33
-34,355,Estación Delicias / Acceso Salidas,0-2,5,1,0,1.5,80,20
 34,464,Fray Julián Garcés N.º 52,11-20,2,-6.5,-6.5,-6.5,0,0
 34,464,Fray Julián Garcés N.º 52,3-5,12,1.5,0.8,2.9,67,33
 34,464,Fray Julián Garcés N.º 52,0-2,10,1,0.5,1.9,80,20
@@ -1202,9 +1225,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 34,681,P. Pamplona N.º 1 / Plaza Paraíso,3-5,5,1.5,0,1.5,60,20
 34,681,P. Pamplona N.º 1 / Plaza Paraíso,6-10,2,0.8,0.6,0.9,100,0
 34,681,P. Pamplona N.º 1 / Plaza Paraíso,0-2,2,1,0.8,1.3,100,0
-34,682,P. Pamplona / Puerta Del Carmen,3-5,6,2,-0.1,3.4,50,50
-34,682,P. Pamplona / Puerta Del Carmen,0-2,6,1.8,1,2.9,50,50
-34,682,P. Pamplona / Puerta Del Carmen,6-10,2,0,-2,2,0,50
+34,682,P. Pamplona / Puerta Del Carmen,6-10,6,2.8,1.1,5.1,33,50
+34,682,P. Pamplona / Puerta Del Carmen,3-5,9,2,0,3.5,56,44
+34,682,P. Pamplona / Puerta Del Carmen,0-2,9,2.5,1,3,44,56
 34,690,P. De Sagasta N.º 11 / Bolonia,6-10,5,-0.5,-3.5,1.7,60,0
 34,690,P. De Sagasta N.º 11 / Bolonia,3-5,8,0.5,0.1,1.6,100,0
 34,690,P. De Sagasta N.º 11 / Bolonia,0-2,2,0,-0.3,0.3,100,0
@@ -1234,9 +1257,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 34,714,Conde De Aranda / Plaza Del Portillo,3-5,8,1,0,2,100,0
 34,714,Conde De Aranda / Plaza Del Portillo,0-2,3,-0.5,-0.8,0.5,100,0
 34,714,Conde De Aranda / Plaza Del Portillo,11-20,1,0,0,0,100,0
-34,729,Plaza Europa,3-5,4,3.8,2.5,4.1,25,75
-34,729,Plaza Europa,0-2,2,2.5,2,2.9,50,50
-34,729,Plaza Europa,6-10,2,0,0,0,100,0
+34,729,Plaza Europa,6-10,9,1,0,6,44,44
+34,729,Plaza Europa,3-5,9,0.7,0,4,56,44
+34,729,Plaza Europa,0-2,4,2.5,1,3.8,50,50
+34,729,Plaza Europa,11-20,2,8.8,8.4,9.1,0,100
 34,730,Plaza De Las Canteras,11-20,1,-6.5,-6.5,-6.5,0,0
 34,730,Plaza De Las Canteras,0-2,7,1,1,1.3,86,14
 34,730,Plaza De Las Canteras,6-10,6,0.3,-0.8,2.8,50,33
@@ -1253,12 +1277,14 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 34,1031,Estación Delicias / Acceso Salidas,6-10,1,1.5,1.5,1.5,100,0
 34,1097,Estación Delicias / Acceso Estación Autobuses,3-5,6,0.8,0.1,1,100,0
 34,1097,Estación Delicias / Acceso Estación Autobuses,0-2,2,1,1,1,100,0
-34,1106,Av. Expo 2008 / Av. Pablo Gargallo,6-10,7,1,0,1.3,86,14
-34,1106,Av. Expo 2008 / Av. Pablo Gargallo,3-5,9,1.5,0.5,2,78,22
-34,1106,Av. Expo 2008 / Av. Pablo Gargallo,0-2,4,2.8,1.1,4.6,50,50
-34,1140,Av. Pablo Gargallo N.º 116,3-5,6,0.5,0.5,4.6,67,33
-34,1140,Av. Pablo Gargallo N.º 116,6-10,2,-1.4,-1.5,-1.4,100,0
-34,1140,Av. Pablo Gargallo N.º 116,0-2,1,-0.5,-0.5,-0.5,100,0
+34,1106,Av. Expo 2008 / Av. Pablo Gargallo,3-5,12,1.8,0.3,3.5,67,33
+34,1106,Av. Expo 2008 / Av. Pablo Gargallo,11-20,1,3.5,3.5,3.5,0,100
+34,1106,Av. Expo 2008 / Av. Pablo Gargallo,6-10,8,1,0,2.3,75,25
+34,1106,Av. Expo 2008 / Av. Pablo Gargallo,0-2,5,1.5,1,4,60,40
+34,1140,Av. Pablo Gargallo N.º 116,3-5,8,0.5,0.5,1.9,75,25
+34,1140,Av. Pablo Gargallo N.º 116,6-10,5,3.5,-1.4,3.5,40,60
+34,1140,Av. Pablo Gargallo N.º 116,0-2,2,2.5,1,4,50,50
+34,1140,Av. Pablo Gargallo N.º 116,11-20,1,-9.5,-9.5,-9.5,0,0
 34,1214,Diputados / Aljafería,3-5,4,1.5,0.9,2.3,75,25
 34,1214,Diputados / Aljafería,0-2,4,0.8,0.4,1.1,100,0
 34,1214,Diputados / Aljafería,6-10,2,-2.5,-4.3,-0.8,50,0
@@ -1312,10 +1338,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 35,54,Av. De Cataluña N.º 17,0-2,13,1,-0.5,1.4,77,23
 35,54,Av. De Cataluña N.º 17,6-10,15,1,-0.5,2.5,53,33
 35,54,Av. De Cataluña N.º 17,11-20,4,0.8,-0.3,1.1,75,0
-35,78,Av. De Cataluña / Balcón De San Lázaro,6-10,16,1.3,0.5,2.8,63,38
-35,78,Av. De Cataluña / Balcón De San Lázaro,3-5,26,1.8,0.5,4.1,65,35
-35,78,Av. De Cataluña / Balcón De San Lázaro,0-2,16,1,0.5,5.1,63,38
-35,78,Av. De Cataluña / Balcón De San Lázaro,11-20,5,0.5,-1,3,40,40
+35,78,Av. De Cataluña / Balcón De San Lázaro,3-5,29,1.5,0.5,3.7,66,34
+35,78,Av. De Cataluña / Balcón De San Lázaro,0-2,18,1,0.5,4.6,67,33
+35,78,Av. De Cataluña / Balcón De San Lázaro,11-20,6,0,-0.9,2.4,50,33
+35,78,Av. De Cataluña / Balcón De San Lázaro,6-10,18,1.3,0.5,2.5,67,33
 35,203,Av. Puente Del Pilar / Colegio,3-5,8,1.5,0.8,2.1,75,25
 35,203,Av. Puente Del Pilar / Colegio,0-2,7,1,0.8,1.6,86,14
 35,203,Av. Puente Del Pilar / Colegio,6-10,7,1.1,-0.7,3,43,43
@@ -1351,10 +1377,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 35,327,Condes De Aragón / Vía Hispanidad,0-2,7,0.5,0,1,100,0
 35,327,Condes De Aragón / Vía Hispanidad,6-10,16,1,0.2,2.1,69,25
 35,327,Condes De Aragón / Vía Hispanidad,11-20,4,-1.5,-2.3,-1.3,75,0
+35,329,Corona De Aragón N.º 51,6-10,4,2.1,1.5,2.7,50,50
+35,329,Corona De Aragón N.º 51,3-5,7,2,-0.3,2.8,57,29
+35,329,Corona De Aragón N.º 51,0-2,2,0.5,0.5,0.5,100,0
 35,329,Corona De Aragón N.º 51,11-20,1,3.5,3.5,3.5,0,100
-35,329,Corona De Aragón N.º 51,6-10,2,2,1,3,50,50
-35,329,Corona De Aragón N.º 51,3-5,5,2,-2,3.5,40,40
-35,329,Corona De Aragón N.º 51,0-2,1,0.5,0.5,0.5,100,0
 35,432,Plaza De Ariño,6-10,14,1.3,-0.8,2.9,43,36
 35,432,Plaza De Ariño,3-5,25,2,1,2.5,60,40
 35,432,Plaza De Ariño,0-2,10,1.3,0.6,2.4,70,30
@@ -1478,10 +1504,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 35,986,La Fragua N.º 15,3-5,21,0.5,0,1.5,90,10
 35,986,La Fragua N.º 15,21+,4,-15.2,-17.9,-9.7,25,0
 35,986,La Fragua N.º 15,0-2,7,0.5,0.5,0.9,86,14
-35,993,La Fragua / Parque Tapices De Goya,6-10,37,0.5,-1,1,78,11
-35,993,La Fragua / Parque Tapices De Goya,3-5,38,0,-1,0.9,82,16
-35,993,La Fragua / Parque Tapices De Goya,11-20,19,-0.5,-1.5,1,74,11
-35,993,La Fragua / Parque Tapices De Goya,0-2,8,1,0.8,2.1,75,25
+35,993,La Fragua / Parque Tapices De Goya,11-20,20,-0.5,-1.5,1,75,10
+35,993,La Fragua / Parque Tapices De Goya,6-10,42,0.5,-1,1.5,81,10
+35,993,La Fragua / Parque Tapices De Goya,3-5,41,0,-1,1,83,15
+35,993,La Fragua / Parque Tapices De Goya,0-2,9,1,1,1.5,78,22
 35,993,La Fragua / Parque Tapices De Goya,21+,4,-14.5,-17.4,-10.1,0,0
 35,1228,P. De La Constitución / Patio De La Infanta,11-20,1,-4,-4,-4,0,0
 35,1228,P. De La Constitución / Patio De La Infanta,6-10,2,0.6,-0.4,1.5,50,50
@@ -1718,10 +1744,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 36,3035,Plaza Europa,3-5,16,1,-0.1,1.5,81,13
 36,3035,Plaza Europa,6-10,4,1.3,1,1.6,100,0
 36,3035,Plaza Europa,0-2,4,0.5,0.1,0.9,100,0
-36,3042,Rioja / Parque Castillo Palomar,6-10,6,0.5,0.5,1.3,83,17
-36,3042,Rioja / Parque Castillo Palomar,0-2,2,0.8,0.6,0.9,100,0
-36,3042,Rioja / Parque Castillo Palomar,3-5,3,1,0,1,100,0
-36,3042,Rioja / Parque Castillo Palomar,11-20,1,0,0,0,100,0
+36,3042,Rioja / Parque Castillo Palomar,11-20,2,0.3,0.1,0.4,100,0
+36,3042,Rioja / Parque Castillo Palomar,6-10,7,0.5,0.5,2,71,29
+36,3042,Rioja / Parque Castillo Palomar,3-5,4,1,0.5,1.5,75,25
+36,3042,Rioja / Parque Castillo Palomar,0-2,3,1,0.8,2.3,67,33
 36,3047,Rioja N.º 22,6-10,10,0.3,-0.4,1,80,20
 36,3047,Rioja N.º 22,3-5,7,1,0.5,1.3,100,0
 36,3047,Rioja N.º 22,0-2,4,1.8,1.5,2,100,0
@@ -1784,10 +1810,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 38,277,Carmen N.º 19,3-5,8,0.8,0.3,1,100,0
 38,277,Carmen N.º 19,0-2,5,1,0.5,1.1,100,0
 38,277,Carmen N.º 19,11-20,3,-1,-5.3,-0.5,67,0
-38,329,Corona De Aragón N.º 51,6-10,4,1,-0.2,2.1,50,25
-38,329,Corona De Aragón N.º 51,3-5,2,1.8,0.9,2.6,50,50
+38,329,Corona De Aragón N.º 51,6-10,5,1.5,0.5,1.5,60,20
+38,329,Corona De Aragón N.º 51,3-5,3,3.5,1.8,3.5,33,67
+38,329,Corona De Aragón N.º 51,0-2,4,1.5,0.8,2.4,75,25
 38,329,Corona De Aragón N.º 51,11-20,2,-4.8,-7.4,-2.1,50,0
-38,329,Corona De Aragón N.º 51,0-2,3,1,0.5,2.3,67,33
 38,505,Hernán Cortés N.º 6,3-5,23,1,0.1,2,83,17
 38,505,Hernán Cortés N.º 6,0-2,12,1.3,0.5,2,83,17
 38,505,Hernán Cortés N.º 6,6-10,25,1.4,0.5,2,80,20
@@ -1850,9 +1876,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 39,55,Av. De Cataluña N.º 51,0-2,16,1,0.4,2.5,69,31
 39,56,Av. De Cataluña N.º 74 / Plaza Mozart,6-10,4,0,-0.6,0.9,75,25
 39,56,Av. De Cataluña N.º 74 / Plaza Mozart,3-5,4,1.3,0.8,1.9,75,25
-39,78,Av. De Cataluña / Balcón De San Lázaro,6-10,21,1,-0.5,2,57,24
-39,78,Av. De Cataluña / Balcón De San Lázaro,3-5,34,1.5,0.5,2.5,65,32
-39,78,Av. De Cataluña / Balcón De San Lázaro,0-2,25,1,0.9,2.8,72,28
+39,78,Av. De Cataluña / Balcón De San Lázaro,3-5,41,1.5,0.5,2.5,71,27
+39,78,Av. De Cataluña / Balcón De San Lázaro,6-10,23,1,-0.5,1.8,57,22
+39,78,Av. De Cataluña / Balcón De San Lázaro,0-2,26,1,0.8,2.5,73,27
 39,78,Av. De Cataluña / Balcón De San Lázaro,11-20,5,-4.5,-5,-0.5,40,0
 39,203,Av. Puente Del Pilar / Colegio,6-10,15,-0.1,-0.5,0,93,0
 39,203,Av. Puente Del Pilar / Colegio,0-2,11,0,0,2.2,73,27
@@ -1866,9 +1892,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 39,222,Av. De San José N.º 34,0-2,5,-0.5,-0.5,-0.5,80,20
 39,222,Av. De San José N.º 34,6-10,6,1.5,-0.9,3.9,50,50
 39,222,Av. De San José N.º 34,11-20,1,4.5,4.5,4.5,0,100
-39,223,Av. De San José N.º 45,3-5,14,1.3,0.6,2.8,64,36
-39,223,Av. De San José N.º 45,0-2,10,1.3,0.5,1.9,80,20
-39,223,Av. De San José N.º 45,6-10,3,0.5,0,0.8,100,0
+39,223,Av. De San José N.º 45,3-5,17,1.5,1,3,65,35
+39,223,Av. De San José N.º 45,0-2,13,1.5,0.5,2,77,23
+39,223,Av. De San José N.º 45,6-10,4,0.8,0.3,1,100,0
+39,223,Av. De San José N.º 45,11-20,1,-8,-8,-8,0,0
 39,224,Av. De San José N.º 66,0-2,6,3.8,0.8,7.1,50,50
 39,224,Av. De San José N.º 66,3-5,9,1,0,2.5,67,33
 39,224,Av. De San José N.º 66,6-10,5,0,-0.5,3,60,40
@@ -1987,12 +2014,14 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 39,1010,Cuarte / Castillo De Loarre,6-10,10,2.5,0.8,3,40,50
 39,1010,Cuarte / Castillo De Loarre,0-2,8,1.3,0,2.5,75,25
 39,1010,Cuarte / Castillo De Loarre,11-20,1,-5,-5,-5,0,0
-39,3029,Av. De San José N.º 69,3-5,13,1,1,2,77,23
-39,3029,Av. De San José N.º 69,0-2,6,4,2.8,4.9,0,100
-39,3029,Av. De San José N.º 69,6-10,4,-0.3,-0.5,0.1,100,0
-39,3030,Av. De San José N.º 7,6-10,4,-0.3,-0.7,1.8,75,25
-39,3030,Av. De San José N.º 7,3-5,16,1.3,0.5,2.5,69,31
-39,3030,Av. De San José N.º 7,0-2,4,1.3,0.8,1.6,100,0
+39,3029,Av. De San José N.º 69,3-5,16,1,1,2.3,75,25
+39,3029,Av. De San José N.º 69,6-10,5,-0.5,-0.5,0,100,0
+39,3029,Av. De San José N.º 69,0-2,8,3,2.4,4.6,25,75
+39,3029,Av. De San José N.º 69,11-20,1,-8,-8,-8,0,0
+39,3030,Av. De San José N.º 7,3-5,21,1.5,0.5,2.5,67,33
+39,3030,Av. De San José N.º 7,6-10,5,-0.5,-0.5,0,80,20
+39,3030,Av. De San José N.º 7,0-2,6,1.3,1,1.5,100,0
+39,3030,Av. De San José N.º 7,11-20,1,-8,-8,-8,0,0
 39,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,6-10,13,0.5,-0.5,2,92,8
 39,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,3-5,14,1.8,0.5,2.5,64,36
 39,3525,Av. Puente Del Pilar N.º 8 / Puente De Hierro,11-20,4,0.3,-3.5,0.5,75,0
@@ -2006,10 +2035,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 40,222,Av. De San José N.º 34,3-5,13,0.5,-0.5,1.5,77,23
 40,222,Av. De San José N.º 34,0-2,2,2,1,3,50,50
 40,222,Av. De San José N.º 34,6-10,5,0.5,0.5,1,80,20
-40,223,Av. De San José N.º 45,3-5,16,1.8,0.5,6.4,63,38
-40,223,Av. De San José N.º 45,0-2,4,0.5,0.3,0.8,100,0
+40,223,Av. De San José N.º 45,3-5,20,1.6,0.9,3.8,65,35
+40,223,Av. De San José N.º 45,0-2,7,0.5,0,1,100,0
+40,223,Av. De San José N.º 45,6-10,5,0.5,-0.5,0.9,100,0
 40,223,Av. De San José N.º 45,11-20,2,-5.3,-5.4,-5.1,0,0
-40,223,Av. De San José N.º 45,6-10,2,1.2,1.1,1.4,100,0
 40,224,Av. De San José N.º 66,3-5,14,0.8,0,1.9,86,14
 40,224,Av. De San José N.º 66,0-2,2,0.8,0.1,1.4,100,0
 40,224,Av. De San José N.º 66,6-10,5,0,-0.5,0,80,20
@@ -2072,13 +2101,13 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 40,1258,P. De La Mina / Centro De Mayores,0-2,1,-1.5,-1.5,-1.5,100,0
 40,1275,Melilla,6-10,3,0.5,0.5,0.5,100,0
 40,1275,Melilla,3-5,3,0.5,0.5,0.5,100,0
-40,3029,Av. De San José N.º 69,0-2,4,1.5,1.1,1.9,75,25
+40,3029,Av. De San José N.º 69,0-2,7,1.5,1.1,2.3,71,29
+40,3029,Av. De San José N.º 69,6-10,5,1.5,1,1.5,100,0
+40,3029,Av. De San José N.º 69,3-5,13,1.1,0,2,77,23
 40,3029,Av. De San José N.º 69,11-20,2,-5.8,-5.9,-5.6,0,0
-40,3029,Av. De San José N.º 69,3-5,10,0.8,0,1.8,80,20
-40,3029,Av. De San José N.º 69,6-10,2,1.7,1.6,1.8,100,0
-40,3030,Av. De San José N.º 7,6-10,6,0.8,0.5,5.5,67,33
-40,3030,Av. De San José N.º 7,3-5,17,1.4,0.5,2.6,65,35
-40,3030,Av. De San José N.º 7,0-2,3,0.4,-0.3,0.4,100,0
+40,3030,Av. De San José N.º 7,3-5,19,1.4,0.5,3.3,63,37
+40,3030,Av. De San José N.º 7,0-2,5,0.4,0,0.4,80,20
+40,3030,Av. De San José N.º 7,6-10,7,0.5,0.3,4,71,29
 40,3030,Av. De San José N.º 7,11-20,1,-5,-5,-5,0,0
 41,111,Av. De La Ilustración N.º 28,3-5,2,1.1,1,1.1,100,0
 41,111,Av. De La Ilustración N.º 28,6-10,3,2.5,2.3,2.5,33,67
@@ -2147,11 +2176,14 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 41,1190,Av. De La Ilustración / Gasolinera,3-5,2,2.3,1.6,2.9,50,50
 41,1190,Av. De La Ilustración / Gasolinera,0-2,1,1,1,1,100,0
 41,1274,Hernán Cortés N.º 10,3-5,1,1,1,1,100,0
-42,42,Av. De La Almozara N.º 22,6-10,2,-3.8,-4.6,-2.9,50,0
-42,42,Av. De La Almozara N.º 22,3-5,2,2.3,2.1,2.4,50,50
-42,42,Av. De La Almozara N.º 22,0-2,1,1,1,1,100,0
-42,43,Av. De La Almozara N.º 50,6-10,2,-5.8,-6.1,-5.4,0,0
-42,43,Av. De La Almozara N.º 50,3-5,1,-1,-1,-1,100,0
+42,42,Av. De La Almozara N.º 22,6-10,7,1,-2.8,1.3,57,14
+42,42,Av. De La Almozara N.º 22,3-5,7,1,0.5,2.1,71,29
+42,42,Av. De La Almozara N.º 22,0-2,3,1,0.5,1,100,0
+42,42,Av. De La Almozara N.º 22,11-20,2,-5.3,-8.4,-2.1,50,0
+42,43,Av. De La Almozara N.º 50,6-10,9,0.5,-4,2,44,22
+42,43,Av. De La Almozara N.º 50,3-5,6,0.5,0.5,2.4,67,33
+42,43,Av. De La Almozara N.º 50,11-20,3,1.5,1.3,1.5,100,0
+42,43,Av. De La Almozara N.º 50,0-2,2,0.8,0.4,1.1,100,0
 42,44,Av.De América N.º 27,6-10,11,0.5,-1,1.9,64,27
 42,44,Av.De América N.º 27,3-5,11,0.3,-0.3,1,82,18
 42,44,Av.De América N.º 27,0-2,6,1.5,0.8,2.2,67,33
@@ -2176,18 +2208,22 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 42,189,Av. De Navarra / Centro Cívico,11-20,4,6,3.1,7.3,0,75
 42,189,Av. De Navarra / Centro Cívico,6-10,3,6,3,6.3,33,67
 42,189,Av. De Navarra / Centro Cívico,3-5,4,3.5,1.9,4.8,25,75
-42,194,Av. Pablo Gargallo N.º 71,3-5,2,4,3.8,4.3,0,100
+42,194,Av. Pablo Gargallo N.º 71,6-10,3,1.5,1,1.5,100,0
+42,194,Av. Pablo Gargallo N.º 71,3-5,3,3.5,1.8,4,33,67
 42,194,Av. Pablo Gargallo N.º 71,0-2,5,2,1,3.5,60,40
 42,194,Av. Pablo Gargallo N.º 71,21+,1,-16.5,-16.5,-16.5,0,0
-42,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,3-5,2,5,5,5,0,100
-42,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,0-2,4,2,1.5,3,50,50
+42,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,6-10,1,0,0,0,100,0
+42,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,3-5,3,5,3,5,33,67
+42,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,0-2,5,1.5,1.5,2.5,60,40
 42,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,21+,1,-16,-16,-16,0,0
-42,200,Av. Pablo Gargallo / Plaza Europa,3-5,4,3.5,2.7,4.3,25,75
-42,200,Av. Pablo Gargallo / Plaza Europa,0-2,3,2,1.5,2.5,67,33
+42,200,Av. Pablo Gargallo / Plaza Europa,6-10,1,0,0,0,100,0
+42,200,Av. Pablo Gargallo / Plaza Europa,3-5,5,3,1.8,4,40,60
+42,200,Av. Pablo Gargallo / Plaza Europa,0-2,4,2,1.8,2.3,75,25
 42,200,Av. Pablo Gargallo / Plaza Europa,21+,1,-15.7,-15.7,-15.7,0,0
-42,206,Av. Puerta De Sancho N.º 23,11-20,1,-6,-6,-6,0,0
-42,206,Av. Puerta De Sancho N.º 23,6-10,1,-2,-2,-2,100,0
-42,206,Av. Puerta De Sancho N.º 23,0-2,1,1.1,1.1,1.1,100,0
+42,206,Av. Puerta De Sancho N.º 23,6-10,11,0.5,0,1.8,82,18
+42,206,Av. Puerta De Sancho N.º 23,0-2,3,0.5,0.5,0.8,100,0
+42,206,Av. Puerta De Sancho N.º 23,11-20,2,-2.5,-4.3,-0.8,50,0
+42,206,Av. Puerta De Sancho N.º 23,3-5,4,1.5,1.1,1.5,100,0
 42,209,Av. Ramón Sainz De Varanda / Colegio,3-5,40,0,-0.9,0.6,93,0
 42,209,Av. Ramón Sainz De Varanda / Colegio,6-10,20,-1.2,-2.1,-0.4,75,0
 42,209,Av. Ramón Sainz De Varanda / Colegio,0-2,16,0,-0.4,0,100,0
@@ -2211,8 +2247,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 42,464,Fray Julián Garcés N.º 52,11-20,2,-0.5,-1,0,100,0
 42,472,Gabriel Gombao N.º 9,6-10,1,-4,-4,-4,0,0
 42,472,Gabriel Gombao N.º 9,3-5,1,-2,-2,-2,100,0
-42,493,Valle De Broto / G.Gómez Avellaneda,3-5,1,-1,-1,-1,100,0
-42,493,Valle De Broto / G.Gómez Avellaneda,0-2,1,0,0,0,100,0
+42,493,Valle De Broto / G.Gómez Avellaneda,3-5,4,0.5,-0.3,1.1,100,0
+42,493,Valle De Broto / G.Gómez Avellaneda,0-2,3,0,0,0.3,100,0
+42,493,Valle De Broto / G.Gómez Avellaneda,6-10,1,-1,-1,-1,100,0
+42,493,Valle De Broto / G.Gómez Avellaneda,21+,1,-21,-21,-21,0,0
 42,493,Valle De Broto / G.Gómez Avellaneda,11-20,1,-15.5,-15.5,-15.5,0,0
 42,543,Av. Juan Pablo Ii N.º 60,3-5,19,0.5,-0.6,1.6,89,11
 42,543,Av. Juan Pablo Ii N.º 60,6-10,17,-0.5,-1.5,1,65,12
@@ -2231,16 +2269,18 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 42,716,P. Fernando El Católico N.º 70,6-10,3,-0.5,-0.9,0,100,0
 42,716,P. Fernando El Católico N.º 70,0-2,4,1.5,0.4,2.8,50,50
 42,716,P. Fernando El Católico N.º 70,3-5,2,1.5,1.5,1.5,100,0
-42,729,Plaza Europa,3-5,5,-0.5,-1.5,0.5,80,20
-42,729,Plaza Europa,0-2,2,1.5,0.8,2.3,50,50
-42,729,Plaza Europa,6-10,1,-5.5,-5.5,-5.5,0,0
+42,729,Plaza Europa,3-5,14,-0.3,-0.9,2.1,64,29
+42,729,Plaza Europa,0-2,4,1.5,-0.3,3,50,50
+42,729,Plaza Europa,11-20,1,1,1,1,100,0
+42,729,Plaza Europa,6-10,5,0,-0.5,1.5,60,20
 42,758,Villa De Pau N.º 19,0-2,7,0.5,0.3,1.5,100,0
 42,758,Villa De Pau N.º 19,6-10,6,1.1,0.6,1.1,83,0
 42,758,Villa De Pau N.º 19,3-5,8,1.3,0.5,1.6,88,13
 42,758,Villa De Pau N.º 19,11-20,1,0.5,0.5,0.5,100,0
-42,812,Valle De Broto / Campus Digital,11-20,1,-2.5,-2.5,-2.5,0,0
-42,812,Valle De Broto / Campus Digital,6-10,1,0,0,0,100,0
-42,812,Valle De Broto / Campus Digital,3-5,2,0.5,0.3,0.8,100,0
+42,812,Valle De Broto / Campus Digital,3-5,4,1,0.8,1.1,100,0
+42,812,Valle De Broto / Campus Digital,0-2,2,0.3,-0.1,0.6,100,0
+42,812,Valle De Broto / Campus Digital,11-20,2,-1.8,-2.1,-1.4,50,0
+42,812,Valle De Broto / Campus Digital,6-10,3,0,0,0.5,100,0
 42,813,Valle De Broto / Av. José Atarés,0-2,8,1.8,1.3,2.8,63,38
 42,813,Valle De Broto / Av. José Atarés,3-5,9,2.5,2,3,33,67
 42,813,Valle De Broto / Av. José Atarés,11-20,3,-1,-1.5,0.3,100,0
@@ -2258,25 +2298,38 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 42,864,Violante De Hungría / Escuela De Idiomas,6-10,13,1,-1.2,3.4,69,31
 42,864,Violante De Hungría / Escuela De Idiomas,3-5,12,0.6,-0.5,1.5,83,17
 42,864,Violante De Hungría / Escuela De Idiomas,21+,5,-22,-23,-14.9,0,0
-42,3042,Rioja / Parque Castillo Palomar,3-5,6,1.3,1,3.8,67,33
-42,3042,Rioja / Parque Castillo Palomar,0-2,6,1.3,0.6,2.3,67,33
-42,3042,Rioja / Parque Castillo Palomar,6-10,3,-0.9,-0.9,1.8,67,33
+42,904,Embarcadero N.º 28,6-10,3,0.4,0,0.7,100,0
+42,904,Embarcadero N.º 28,0-2,1,0,0,0,100,0
+42,905,Vía Ibérica / Hospital Militar,11-20,1,0,0,0,100,0
+42,905,Vía Ibérica / Hospital Militar,6-10,1,0,0,0,100,0
+42,905,Vía Ibérica / Hospital Militar,3-5,2,1.8,1.6,1.9,100,0
+42,905,Vía Ibérica / Hospital Militar,0-2,1,0.5,0.5,0.5,100,0
+42,1198,Embarcadero / Vía Ibérica,6-10,1,-0.5,-0.5,-0.5,100,0
+42,1198,Embarcadero / Vía Ibérica,0-2,1,2,2,2,100,0
+42,3042,Rioja / Parque Castillo Palomar,0-2,7,1.5,0.8,2,71,29
+42,3042,Rioja / Parque Castillo Palomar,6-10,4,-0.9,-0.9,0.5,75,25
+42,3042,Rioja / Parque Castillo Palomar,3-5,8,1.3,0.9,2.6,75,25
 42,3042,Rioja / Parque Castillo Palomar,11-20,1,-3.4,-3.4,-3.4,0,0
 42,3047,Rioja N.º 22,11-20,3,-12.5,-13.8,-9.8,0,0
 42,3047,Rioja N.º 22,3-5,11,0.9,-1.1,1.7,91,9
 42,3047,Rioja N.º 22,6-10,6,0,-3.1,0.9,67,0
 42,3047,Rioja N.º 22,0-2,3,1,0.8,1.3,100,0
-42,3075,Plaza Europa,6-10,2,-0.3,-1.1,0.6,100,0
-42,3075,Plaza Europa,3-5,2,2,1.3,2.8,50,50
-42,3075,Plaza Europa,0-2,2,2.8,2.1,3.4,50,50
+42,3075,Plaza Europa,0-2,4,1.8,1.5,2.5,75,25
+42,3075,Plaza Europa,6-10,3,0.5,-0.8,1,100,0
+42,3075,Plaza Europa,3-5,4,2,1.3,2.8,50,50
 42,3075,Plaza Europa,11-20,2,0,-0.3,0.3,100,0
+43,561,María Zambrano N.º 16 / Pablo Neruda,6-10,3,2,1.3,3.1,67,33
+43,561,María Zambrano N.º 16 / Pablo Neruda,3-5,3,3,2.5,3.5,0,100
+43,561,María Zambrano N.º 16 / Pablo Neruda,0-2,2,1.8,1.6,1.9,100,0
 43,561,María Zambrano N.º 16 / Pablo Neruda,11-20,1,1.4,1.4,1.4,100,0
-43,561,María Zambrano N.º 16 / Pablo Neruda,6-10,1,4.3,4.3,4.3,0,100
-43,561,María Zambrano N.º 16 / Pablo Neruda,3-5,2,3.1,2.6,3.6,0,100
-43,561,María Zambrano N.º 16 / Pablo Neruda,0-2,1,1.5,1.5,1.5,100,0
-43,3076,María Zambrano N.º 32 / Centro Comercial,6-10,2,1.1,0.3,1.8,50,50
-43,3076,María Zambrano N.º 32 / Centro Comercial,3-5,3,1.9,1.2,2.5,67,33
-43,3076,María Zambrano N.º 32 / Centro Comercial,0-2,3,1.5,1,2,67,33
+43,565,María Zambrano N.º 48,6-10,1,1,1,1,100,0
+43,565,María Zambrano N.º 48,3-5,1,2,2,2,100,0
+43,565,María Zambrano N.º 48,0-2,1,0.5,0.5,0.5,100,0
+43,1075,María Zambrano N.º 60,6-10,1,0.5,0.5,0.5,100,0
+43,1075,María Zambrano N.º 60,3-5,2,0.8,0.4,1.1,100,0
+43,3076,María Zambrano N.º 32 / Centro Comercial,6-10,4,1.8,1,2.1,75,25
+43,3076,María Zambrano N.º 32 / Centro Comercial,3-5,5,1.9,1,2,80,20
+43,3076,María Zambrano N.º 32 / Centro Comercial,0-2,4,1,0.4,1.8,75,25
 44,61,Av. De Cataluña N.º 103,0-2,1,0.7,0.7,0.7,100,0
 44,61,Av. De Cataluña N.º 103,6-10,2,2.7,2.3,3.2,50,50
 44,61,Av. De Cataluña N.º 103,3-5,1,3.2,3.2,3.2,0,100
@@ -2292,19 +2345,28 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 44,451,Felisa Galé N.º 7,0-2,5,3,2,3.5,40,60
 44,451,Felisa Galé N.º 7,11-20,3,-7,-8.3,-3.8,33,0
 44,451,Felisa Galé N.º 7,21+,1,-10.5,-10.5,-10.5,0,0
+44,565,María Zambrano N.º 48,11-20,1,0,0,0,100,0
+44,565,María Zambrano N.º 48,6-10,2,-0.5,-0.5,-0.5,100,0
+44,565,María Zambrano N.º 48,3-5,1,1.5,1.5,1.5,100,0
+44,565,María Zambrano N.º 48,0-2,1,0,0,0,100,0
 44,616,Pablo Ruiz Picasso N.º 35,11-20,3,1.4,0.7,1.4,100,0
 44,616,Pablo Ruiz Picasso N.º 35,6-10,3,2.5,2,3,33,67
 44,616,Pablo Ruiz Picasso N.º 35,3-5,1,1.5,1.5,1.5,100,0
-44,760,Salvador Minguijón N.º 10,6-10,4,2.8,1.9,3.6,50,50
-44,760,Salvador Minguijón N.º 10,3-5,3,3,1.7,4.2,33,67
+44,760,Salvador Minguijón N.º 10,11-20,1,-0.5,-0.5,-0.5,100,0
+44,760,Salvador Minguijón N.º 10,6-10,6,1.8,1.1,3.1,67,33
+44,760,Salvador Minguijón N.º 10,3-5,4,1.7,0.2,3.6,50,50
 44,760,Salvador Minguijón N.º 10,0-2,2,0.7,0.6,0.8,100,0
 44,1003,Av. De Cataluña / Plaza Mozart,11-20,5,-1,-2,0,80,0
 44,1003,Av. De Cataluña / Plaza Mozart,6-10,6,1,-0.3,2.5,50,33
 44,1003,Av. De Cataluña / Plaza Mozart,3-5,13,1.5,0.5,2.5,69,31
 44,1003,Av. De Cataluña / Plaza Mozart,0-2,6,1.5,1.1,1.9,83,17
-44,3020,Salvador Minguijón / Amistad,6-10,4,1.8,1.5,2.3,75,25
-44,3020,Salvador Minguijón / Amistad,3-5,5,0.5,0.1,1,100,0
-44,3020,Salvador Minguijón / Amistad,0-2,1,0,0,0,100,0
+44,1075,María Zambrano N.º 60,11-20,2,-3.8,-3.9,-3.6,0,0
+44,1075,María Zambrano N.º 60,6-10,1,-3.5,-3.5,-3.5,0,0
+44,1075,María Zambrano N.º 60,3-5,2,-0.8,-1.1,-0.4,100,0
+44,3020,Salvador Minguijón / Amistad,11-20,1,0,0,0,100,0
+44,3020,Salvador Minguijón / Amistad,6-10,6,1.5,0.8,1.9,83,17
+44,3020,Salvador Minguijón / Amistad,3-5,6,0.3,0,0.9,100,0
+44,3020,Salvador Minguijón / Amistad,0-2,2,0,0,0,100,0
 44,3514,Av. De Cataluña N.º 152 / Cme Grande Covián,6-10,2,-2.3,-2.4,-2.1,50,0
 44,3514,Av. De Cataluña N.º 152 / Cme Grande Covián,3-5,1,-1,-1,-1,100,0
 50,54,Av. De Cataluña N.º 17,21+,4,-23,-26,-20.5,0,0
@@ -2363,9 +2425,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 50,508,Ignacio Zapata / Ruste,21+,5,-20.1,-21,-19.5,0,0
 50,508,Ignacio Zapata / Ruste,11-20,1,-2,-2,-2,100,0
 50,508,Ignacio Zapata / Ruste,3-5,3,1,1,1.8,67,33
-50,561,María Zambrano N.º 16 / Pablo Neruda,6-10,2,-1,-1.5,-0.5,100,0
+50,561,María Zambrano N.º 16 / Pablo Neruda,11-20,1,-3,-3,-3,0,0
+50,561,María Zambrano N.º 16 / Pablo Neruda,6-10,3,-1,-1.5,-0.5,100,0
+50,561,María Zambrano N.º 16 / Pablo Neruda,3-5,3,-0.5,-0.5,0,100,0
 50,561,María Zambrano N.º 16 / Pablo Neruda,0-2,1,0.6,0.6,0.6,100,0
-50,561,María Zambrano N.º 16 / Pablo Neruda,3-5,2,0,-0.3,0.3,100,0
 50,611,Pablo Ruiz Picasso N.º 2,11-20,3,0.5,0.3,0.8,100,0
 50,611,Pablo Ruiz Picasso N.º 2,6-10,2,1.5,1.5,1.5,100,0
 50,611,Pablo Ruiz Picasso N.º 2,3-5,1,1,1,1,100,0
@@ -2390,20 +2453,20 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 50,1099,Arquitecto La Figuera / Zalmedina,6-10,3,1.5,-0.8,1.8,67,0
 50,1099,Arquitecto La Figuera / Zalmedina,3-5,5,2.5,1.5,2.5,40,60
 50,1099,Arquitecto La Figuera / Zalmedina,0-2,1,1,1,1,100,0
+50,3003,Av. José Atarés / Tv Aragón,0-2,4,1.3,0.3,2.1,75,25
 50,3003,Av. José Atarés / Tv Aragón,3-5,4,2.3,1.9,2.9,50,50
-50,3003,Av. José Atarés / Tv Aragón,0-2,3,2,1.3,2.3,67,33
 50,3003,Av. José Atarés / Tv Aragón,6-10,1,2,2,2,100,0
 50,3056,Pablo Ruiz Picasso N.º 9,11-20,1,-1,-1,-1,100,0
 50,3056,Pablo Ruiz Picasso N.º 9,6-10,2,-0.5,-0.5,-0.5,100,0
 50,3056,Pablo Ruiz Picasso N.º 9,3-5,1,0,0,0,100,0
 50,3056,Pablo Ruiz Picasso N.º 9,0-2,1,0,0,0,100,0
-50,3060,María Zambrano / León Felipe,6-10,2,-0.5,-1.3,0.3,100,0
-50,3060,María Zambrano / León Felipe,3-5,2,-0.1,-0.3,0.2,100,0
+50,3060,María Zambrano / León Felipe,6-10,4,-1.5,-2.3,-0.5,75,0
+50,3060,María Zambrano / León Felipe,3-5,3,-0.5,-0.6,0,100,0
 50,3063,G. Gómez Avellaneda / Rosalía De Castro,6-10,6,0.7,-0.3,1.7,83,17
 50,3063,G. Gómez Avellaneda / Rosalía De Castro,3-5,6,0.3,0,0.9,100,0
 50,3063,G. Gómez Avellaneda / Rosalía De Castro,0-2,1,2.5,2.5,2.5,0,100
-50,3076,María Zambrano N.º 32 / Centro Comercial,6-10,8,0,-1.1,0.3,88,0
-50,3076,María Zambrano N.º 32 / Centro Comercial,3-5,3,0,-0.8,1.3,67,33
+50,3076,María Zambrano N.º 32 / Centro Comercial,6-10,10,0,-1.4,0,90,0
+50,3076,María Zambrano N.º 32 / Centro Comercial,3-5,4,-0.3,-0.8,0.6,75,25
 50,3076,María Zambrano N.º 32 / Centro Comercial,0-2,2,0.8,0.1,1.4,100,0
 50,3076,María Zambrano N.º 32 / Centro Comercial,11-20,1,-1.9,-1.9,-1.9,100,0
 50,3513,Av. De Cataluña N.º 98,11-20,1,-6.5,-6.5,-6.5,0,0
@@ -2460,8 +2523,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 51,191,Av. De Navarra / C.M.E. Inocencio Jiménez,6-10,2,1.5,1.3,1.8,100,0
 51,191,Av. De Navarra / C.M.E. Inocencio Jiménez,3-5,1,0,0,0,100,0
 51,191,Av. De Navarra / C.M.E. Inocencio Jiménez,0-2,1,0.5,0.5,0.5,100,0
-51,355,Estación Delicias / Acceso Salidas,6-10,3,-2.5,-2.8,-1,33,0
-51,355,Estación Delicias / Acceso Salidas,3-5,2,-0.5,-0.8,-0.3,100,0
+51,355,Estación Delicias / Acceso Salidas,6-10,6,-2.5,-2.9,-1.8,33,0
+51,355,Estación Delicias / Acceso Salidas,21+,1,-16,-16,-16,0,0
+51,355,Estación Delicias / Acceso Salidas,3-5,4,-0.8,-1.1,-0.4,100,0
 51,355,Estación Delicias / Acceso Salidas,11-20,1,-5,-5,-5,0,0
 51,355,Estación Delicias / Acceso Salidas,0-2,1,-0.5,-0.5,-0.5,100,0
 51,632,P. De La Constitución N.º 11 / Plaza Aragón,11-20,2,-1.8,-1.9,-1.6,100,0
@@ -2486,10 +2550,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 51,679,P. María Agustín N.º 67,6-10,6,0.8,-2.6,2.3,33,33
 51,679,P. María Agustín N.º 67,3-5,10,1,0.1,2.4,70,30
 51,679,P. María Agustín N.º 67,0-2,2,2.3,2.1,2.4,50,50
-51,682,P. Pamplona / Puerta Del Carmen,6-10,6,1,0.3,2.1,50,33
-51,682,P. Pamplona / Puerta Del Carmen,3-5,4,2.3,0,4,25,50
-51,682,P. Pamplona / Puerta Del Carmen,0-2,4,2.8,2.5,3.5,0,100
-51,682,P. Pamplona / Puerta Del Carmen,11-20,2,-0.8,-1.4,-0.1,100,0
+51,682,P. Pamplona / Puerta Del Carmen,6-10,7,1,0.5,3,43,43
+51,682,P. Pamplona / Puerta Del Carmen,3-5,5,3.5,1,4,20,60
+51,682,P. Pamplona / Puerta Del Carmen,0-2,5,3,2.5,3,0,100
+51,682,P. Pamplona / Puerta Del Carmen,11-20,3,-2,-7,-0.8,67,0
 51,712,Plaza Del Portillo,3-5,5,0,-0.4,1,80,20
 51,712,Plaza Del Portillo,11-20,3,-1.5,-3.3,-1.5,67,0
 51,712,Plaza Del Portillo,6-10,6,2.5,0,5,33,50
@@ -2497,6 +2561,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 51,1097,Estación Delicias / Acceso Estación Autobuses,11-20,2,-0.5,-1,0,100,0
 51,1097,Estación Delicias / Acceso Estación Autobuses,6-10,2,1.3,1.1,1.4,100,0
 51,1097,Estación Delicias / Acceso Estación Autobuses,3-5,2,0.3,0.1,0.4,100,0
+51,1106,Av. Expo 2008 / Av. Pablo Gargallo,21+,1,-16.5,-16.5,-16.5,0,0
+51,1106,Av. Expo 2008 / Av. Pablo Gargallo,6-10,2,-2.5,-2.8,-2.3,50,0
+51,1106,Av. Expo 2008 / Av. Pablo Gargallo,0-2,1,-1,-1,-1,100,0
 51,1228,P. De La Constitución / Patio De La Infanta,6-10,4,-0.1,-0.8,0.5,100,0
 51,1228,P. De La Constitución / Patio De La Infanta,3-5,3,1.5,0.8,2,67,33
 51,1228,P. De La Constitución / Patio De La Infanta,0-2,3,1.5,1.5,1.8,100,0
@@ -2517,10 +2584,10 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 52,82,Av. César Augusto N.º 4 / Puerta Del Carmen,0-2,1,2.4,2.4,2.4,0,100
 52,82,Av. César Augusto N.º 4 / Puerta Del Carmen,3-5,6,0.6,0.3,0.9,100,0
 52,82,Av. César Augusto N.º 4 / Puerta Del Carmen,11-20,2,0.3,0.1,0.4,100,0
-52,93,Av. César Augusto / Morería,11-20,4,1.3,1,1.6,100,0
-52,93,Av. César Augusto / Morería,6-10,6,0.5,0.4,0.9,100,0
-52,93,Av. César Augusto / Morería,3-5,6,0.3,-0.1,1.2,100,0
-52,93,Av. César Augusto / Morería,0-2,1,0.2,0.2,0.2,100,0
+52,93,Av. César Augusto / Morería,11-20,5,1,1,1.5,100,0
+52,93,Av. César Augusto / Morería,6-10,8,0.5,0.3,1.1,100,0
+52,93,Av. César Augusto / Morería,0-2,3,0.2,-0.2,1.8,67,33
+52,93,Av. César Augusto / Morería,3-5,8,0.3,-0.2,0.7,100,0
 52,182,Av. De Navarra N.º 1,6-10,20,0.3,-1,0.6,80,5
 52,182,Av. De Navarra N.º 1,3-5,16,0.3,-0.1,1.4,88,6
 52,182,Av. De Navarra N.º 1,11-20,11,-2.1,-8,-0.5,45,0
@@ -2585,21 +2652,24 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 52,305,Ismael Hipólito Lor Vicente,3-5,4,2.3,1.3,3.1,50,50
 52,305,Ismael Hipólito Lor Vicente,11-20,1,2,2,2,100,0
 52,305,Ismael Hipólito Lor Vicente,0-2,1,1.5,1.5,1.5,100,0
-52,315,Conde De Aranda N.º 2  / Colegio,0-2,1,1,1,1,100,0
-52,315,Conde De Aranda N.º 2  / Colegio,6-10,2,1.4,1.3,1.4,100,0
-52,315,Conde De Aranda N.º 2  / Colegio,3-5,1,0.9,0.9,0.9,100,0
+52,315,Conde De Aranda N.º 2  / Colegio,11-20,2,-1,-1,-1,100,0
+52,315,Conde De Aranda N.º 2  / Colegio,6-10,5,1.4,1.3,1.5,100,0
+52,315,Conde De Aranda N.º 2  / Colegio,3-5,3,1,0.9,1.8,67,33
+52,315,Conde De Aranda N.º 2  / Colegio,0-2,3,1,0.3,1.5,100,0
 52,317,Conde De Aranda N.º 3  / Colegio,6-10,2,-1.3,-1.6,-0.9,100,0
 52,317,Conde De Aranda N.º 3  / Colegio,3-5,3,1,0.3,1.3,100,0
 52,320,Conde De Aranda N.º 41,6-10,8,0.5,-1.5,2.3,75,25
 52,320,Conde De Aranda N.º 41,3-5,5,0.5,-0.5,1.5,80,20
 52,320,Conde De Aranda N.º 41,11-20,1,-1.4,-1.4,-1.4,100,0
 52,320,Conde De Aranda N.º 41,0-2,1,-0.4,-0.4,-0.4,100,0
-52,321,Conde De Aranda N.º 62,3-5,3,0.5,0.3,1.9,67,33
-52,321,Conde De Aranda N.º 62,6-10,1,1.3,1.3,1.3,100,0
-52,321,Conde De Aranda N.º 62,0-2,1,0.6,0.6,0.6,100,0
-52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,2,0.3,0.1,0.4,100,0
-52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,0-2,3,0.5,-0.3,0.8,100,0
-52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,3,0.1,0,1.1,67,33
+52,321,Conde De Aranda N.º 62,6-10,5,1,0.5,1.3,100,0
+52,321,Conde De Aranda N.º 62,3-5,6,1.5,0.8,2.8,67,33
+52,321,Conde De Aranda N.º 62,0-2,2,0.8,0.7,0.9,100,0
+52,321,Conde De Aranda N.º 62,11-20,1,-0.5,-0.5,-0.5,100,0
+52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,0-2,6,0.3,0,0.9,100,0
+52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,6,1.3,0.2,2.1,67,33
+52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,6,1.3,0.6,1.9,83,17
+52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,11-20,2,-0.5,-1,0,100,0
 52,714,Conde De Aranda / Plaza Del Portillo,6-10,5,-1.5,-2,2,60,20
 52,714,Conde De Aranda / Plaza Del Portillo,3-5,8,0.5,-1.6,2.5,75,25
 52,714,Conde De Aranda / Plaza Del Portillo,0-2,2,0.5,0.5,0.5,100,0
@@ -2800,14 +2870,59 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 56,1290,Los Siete Samuráis / Colegio,6-10,3,1,0.5,1.7,67,33
 56,1290,Los Siete Samuráis / Colegio,3-5,1,0.5,0.5,0.5,100,0
 56,1290,Los Siete Samuráis / Colegio,0-2,1,1,1,1,100,0
-57,841,Vía Ibérica N.º 20 / Colegio,6-10,2,-1,-1.3,-0.8,100,0
-57,841,Vía Ibérica N.º 20 / Colegio,3-5,2,-1.5,-2,-1,50,0
+57,841,Vía Ibérica N.º 20 / Colegio,11-20,2,-0.5,-1,0,100,0
+57,841,Vía Ibérica N.º 20 / Colegio,6-10,4,-0.3,-0.8,0.3,100,0
+57,841,Vía Ibérica N.º 20 / Colegio,3-5,3,-0.5,-1.5,-0.3,67,0
+57,844,Vía Ibérica N.º 38 / Argualas,0-2,2,0.3,0.1,0.4,100,0
+57,844,Vía Ibérica N.º 38 / Argualas,11-20,2,-1.5,-2,-1,50,0
+57,844,Vía Ibérica N.º 38 / Argualas,6-10,2,1,0.8,1.3,100,0
+57,844,Vía Ibérica N.º 38 / Argualas,3-5,1,-1,-1,-1,100,0
+57,901,Martínez Soria,6-10,3,0,-2.3,1,67,0
+57,901,Martínez Soria,3-5,4,0.3,-0.9,1,100,0
+57,901,Martínez Soria,11-20,2,0.5,0.5,0.5,100,0
+57,902,María Montessori,6-10,3,-4.5,-4.5,-1.8,33,0
+57,902,María Montessori,3-5,4,-1.3,-2,-0.3,100,0
+57,902,María Montessori,11-20,1,-7,-7,-7,0,0
+57,903,Gastón De Bearne N.º 17,6-10,3,0.5,-0.3,0.8,100,0
+57,903,Gastón De Bearne N.º 17,0-2,2,1.5,1.3,1.8,100,0
+57,904,Embarcadero N.º 28,6-10,3,1,0.3,1,100,0
+57,904,Embarcadero N.º 28,3-5,2,1.3,0.9,1.6,100,0
+57,904,Embarcadero N.º 28,0-2,2,0,-0.3,0.3,100,0
+57,905,Vía Ibérica / Hospital Militar,6-10,3,1,0.8,1,100,0
+57,905,Vía Ibérica / Hospital Militar,3-5,3,1,0.5,1,100,0
+57,905,Vía Ibérica / Hospital Militar,0-2,1,0,0,0,100,0
+57,906,Vía Ibérica N.º 2,11-20,2,-0.5,-1,0,100,0
+57,906,Vía Ibérica N.º 2,6-10,4,1.3,0.6,1.8,75,25
+57,906,Vía Ibérica N.º 2,3-5,3,1.5,0.8,1.8,100,0
+57,906,Vía Ibérica N.º 2,0-2,1,1,1,1,100,0
+57,907,Argualas N.º 18,0-2,1,-1.1,-1.1,-1.1,100,0
+57,907,Argualas N.º 18,3-5,3,-0.5,-1,0,100,0
+57,907,Argualas N.º 18,11-20,1,-2.5,-2.5,-2.5,0,0
+57,907,Argualas N.º 18,6-10,1,0.5,0.5,0.5,100,0
+57,908,Marcelino álvarez N.º 55,3-5,4,0,-0.3,0.3,100,0
+57,908,Marcelino álvarez N.º 55,6-10,1,-2.5,-2.5,-2.5,0,0
+57,909,Fanlo / Encinacorba,3-5,1,-1,-1,-1,100,0
+57,909,Fanlo / Encinacorba,0-2,2,0.3,-0.1,0.6,100,0
+57,909,Fanlo / Encinacorba,6-10,2,-2,-2.5,-1.5,50,0
+57,1152,Marcelino álvarez / Residencia,3-5,4,-1.5,-1.6,-1.1,75,0
+57,1152,Marcelino álvarez / Residencia,0-2,2,-1,-1,-1,100,0
+57,1152,Marcelino álvarez / Residencia,11-20,3,-3.5,-4.5,-2.8,33,0
+57,1152,Marcelino álvarez / Residencia,6-10,4,-1.3,-2.1,-0.8,75,0
+57,1198,Embarcadero / Vía Ibérica,6-10,3,0.5,0.3,1,100,0
+57,1198,Embarcadero / Vía Ibérica,0-2,2,1.3,0.9,1.6,100,0
+57,1198,Embarcadero / Vía Ibérica,3-5,2,1.5,1.5,1.5,100,0
 58,670,P. Infantes De  España N.º 1 / Vía Ibérica,6-10,1,-4,-4,-4,0,0
 58,670,P. Infantes De  España N.º 1 / Vía Ibérica,3-5,1,-1.5,-1.5,-1.5,100,0
 58,672,P. Infantes De España / Ies V. Del Pilar,6-10,2,-3.8,-4.1,-3.4,0,0
 58,687,P. Reyes De Aragon N.º 18 / Ies V. Del Pilar,3-5,3,7.5,6.3,8.5,0,100
 58,687,P. Reyes De Aragon N.º 18 / Ies V. Del Pilar,0-2,2,2.5,2,3,50,50
 58,688,P. Reyes De Aragón N.º 24,3-5,5,4.5,3,7,20,80
+58,905,Vía Ibérica / Hospital Militar,21+,2,1.3,1.1,1.4,100,0
+58,905,Vía Ibérica / Hospital Militar,11-20,4,1.8,1.5,2.3,75,25
+58,905,Vía Ibérica / Hospital Militar,6-10,2,2,2,2,100,0
+58,905,Vía Ibérica / Hospital Militar,3-5,1,1.5,1.5,1.5,100,0
+58,905,Vía Ibérica / Hospital Militar,0-2,2,1,0.5,1.5,100,0
+58,906,Vía Ibérica N.º 2,3-5,1,-1.1,-1.1,-1.1,100,0
 59,121,Av. De La Ilustración / Centro Comercial,6-10,4,0.3,-0.5,1,75,25
 59,121,Av. De La Ilustración / Centro Comercial,0-2,1,2,2,2,100,0
 59,121,Av. De La Ilustración / Centro Comercial,3-5,2,1,0.8,1.3,100,0
@@ -3010,15 +3125,15 @@ CI1,3501,Valle De Broto N.º 9,6-10,12,0.5,-2.1,1.7,50,25
 CI1,3501,Valle De Broto N.º 9,3-5,15,1,0,2,80,20
 CI1,3501,Valle De Broto N.º 9,0-2,9,0.5,0,0.5,89,11
 CI1,3501,Valle De Broto N.º 9,11-20,3,1,-1.5,1.8,33,33
-CI2,355,Estación Delicias / Acceso Salidas,3-5,7,2,0.5,2,86,14
-CI2,355,Estación Delicias / Acceso Salidas,6-10,5,-2,-3,1,60,0
-CI2,355,Estación Delicias / Acceso Salidas,0-2,4,0.7,0.3,0.9,100,0
+CI2,355,Estación Delicias / Acceso Salidas,6-10,7,-1,-2.5,0.3,71,0
+CI2,355,Estación Delicias / Acceso Salidas,3-5,8,1.3,0.3,2,88,13
+CI2,355,Estación Delicias / Acceso Salidas,0-2,5,0.5,-0.5,0.9,100,0
 CI2,560,Manuel Lasala N.º 44,3-5,4,0.8,0.4,2,75,25
 CI2,560,Manuel Lasala N.º 44,0-2,3,1,0.8,2.3,67,33
-CI2,561,María Zambrano N.º 16 / Pablo Neruda,3-5,7,1,0.3,1.9,86,14
+CI2,561,María Zambrano N.º 16 / Pablo Neruda,3-5,9,0.6,0.5,1.9,89,11
+CI2,561,María Zambrano N.º 16 / Pablo Neruda,0-2,4,0,-0.1,0.9,75,25
+CI2,561,María Zambrano N.º 16 / Pablo Neruda,6-10,11,0.8,-0.2,1.5,82,0
 CI2,561,María Zambrano N.º 16 / Pablo Neruda,11-20,4,0,-2.9,0.3,75,0
-CI2,561,María Zambrano N.º 16 / Pablo Neruda,6-10,8,0.9,0.3,1.5,88,0
-CI2,561,María Zambrano N.º 16 / Pablo Neruda,0-2,2,1.8,0.9,2.6,50,50
 CI2,695,P. De Sagasta N.º 51 / Cno. De Las Torres,6-10,6,-0.8,-1,0.2,67,17
 CI2,695,P. De Sagasta N.º 51 / Cno. De Las Torres,3-5,13,-0.5,-1,0.4,85,15
 CI2,695,P. De Sagasta N.º 51 / Cno. De Las Torres,0-2,5,1,0.1,1.5,100,0
@@ -3027,21 +3142,23 @@ CI2,861,Violante De Hungría N.º 5,6-10,19,0,-1.6,1.5,79,16
 CI2,861,Violante De Hungría N.º 5,3-5,25,1,0,2,76,24
 CI2,861,Violante De Hungría N.º 5,0-2,7,1,0.5,1,100,0
 CI2,861,Violante De Hungría N.º 5,11-20,4,-1.4,-1.9,-1,75,0
-CI2,1106,Av. Expo 2008 / Av. Pablo Gargallo,0-2,5,0.5,0,2.9,60,40
-CI2,1106,Av. Expo 2008 / Av. Pablo Gargallo,6-10,6,2.5,0.5,3,50,50
-CI2,1106,Av. Expo 2008 / Av. Pablo Gargallo,3-5,3,2.5,2,4,33,67
+CI2,1106,Av. Expo 2008 / Av. Pablo Gargallo,6-10,8,1.3,-0.1,3,63,38
+CI2,1106,Av. Expo 2008 / Av. Pablo Gargallo,3-5,4,2,1.3,3.3,50,50
+CI2,1106,Av. Expo 2008 / Av. Pablo Gargallo,0-2,6,0.3,0,2.3,67,33
 CI2,3022,Marqués De La Cadena N.º 40,6-10,1,-2.5,-2.5,-2.5,0,0
 CI2,3022,Marqués De La Cadena N.º 40,0-2,1,0,0,0,100,0
+CI2,3042,Rioja / Parque Castillo Palomar,11-20,1,-1,-1,-1,100,0
+CI2,3042,Rioja / Parque Castillo Palomar,6-10,6,0.8,-0.3,1.1,67,17
+CI2,3042,Rioja / Parque Castillo Palomar,3-5,9,1,0.5,2,78,22
+CI2,3042,Rioja / Parque Castillo Palomar,21+,1,-22.5,-22.5,-22.5,0,0
 CI2,3042,Rioja / Parque Castillo Palomar,0-2,6,0.3,-0.6,1.4,100,0
-CI2,3042,Rioja / Parque Castillo Palomar,6-10,5,1,0.5,1.1,60,20
-CI2,3042,Rioja / Parque Castillo Palomar,3-5,7,1,0.8,2,71,29
+CI2,3060,María Zambrano / León Felipe,6-10,12,0.5,-0.4,1.2,100,0
+CI2,3060,María Zambrano / León Felipe,0-2,7,1,0.5,1.6,71,29
+CI2,3060,María Zambrano / León Felipe,3-5,9,1.9,1.5,2.5,56,44
 CI2,3060,María Zambrano / León Felipe,11-20,4,-4,-8.9,0.6,50,0
-CI2,3060,María Zambrano / León Felipe,6-10,7,1.1,0.8,1.8,100,0
-CI2,3060,María Zambrano / León Felipe,3-5,8,2.2,1.5,3.1,50,50
-CI2,3060,María Zambrano / León Felipe,0-2,4,1.6,0.9,2.3,50,50
+CI2,3076,María Zambrano N.º 32 / Centro Comercial,3-5,17,1.5,0.6,2.5,65,35
+CI2,3076,María Zambrano N.º 32 / Centro Comercial,6-10,12,0.5,-0.2,1,83,17
 CI2,3076,María Zambrano N.º 32 / Centro Comercial,11-20,8,-0.7,-3.8,0.5,75,0
-CI2,3076,María Zambrano N.º 32 / Centro Comercial,6-10,10,0.5,-0.3,0.5,100,0
-CI2,3076,María Zambrano N.º 32 / Centro Comercial,3-5,14,1.8,0.6,2.5,57,43
 CI2,3076,María Zambrano N.º 32 / Centro Comercial,0-2,8,1.3,1,2.1,75,25
 CI2,3512,Valle De Broto / Av. San Juan De La Peña,0-2,1,0.2,0.2,0.2,100,0
 CI3,160,Av. De Madrid N.º 108,0-2,3,1.5,1.4,2,67,33
@@ -3053,18 +3170,21 @@ CI3,163,Av. De Madrid N.º 134 / Rioja,11-20,1,-13.3,-13.3,-13.3,0,0
 CI3,191,Av. De Navarra / C.M.E. Inocencio Jiménez,6-10,3,-1.5,-1.8,1.5,67,33
 CI3,191,Av. De Navarra / C.M.E. Inocencio Jiménez,3-5,4,1.8,-0.8,4.4,50,50
 CI3,191,Av. De Navarra / C.M.E. Inocencio Jiménez,0-2,1,3,3,3,0,100
-CI3,194,Av. Pablo Gargallo N.º 71,6-10,3,1.5,1,2.5,67,33
-CI3,194,Av. Pablo Gargallo N.º 71,3-5,2,3.5,2.8,4.3,50,50
+CI3,194,Av. Pablo Gargallo N.º 71,6-10,7,0.5,0,1,86,14
+CI3,194,Av. Pablo Gargallo N.º 71,3-5,4,1,0,2.8,75,25
+CI3,194,Av. Pablo Gargallo N.º 71,11-20,1,-2,-2,-2,100,0
 CI3,194,Av. Pablo Gargallo N.º 71,0-2,2,1.8,1.6,1.9,100,0
 CI3,195,Av. Pablo Gargallo N.º 95,6-10,2,-0.5,-1,0,100,0
 CI3,195,Av. Pablo Gargallo N.º 95,3-5,5,0.5,0,0.5,80,20
 CI3,195,Av. Pablo Gargallo N.º 95,0-2,1,1,1,1,100,0
-CI3,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,0-2,2,0.8,0.6,0.9,100,0
-CI3,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,6-10,3,1.5,1.5,2,67,33
-CI3,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,3-5,3,2.5,2.3,3.3,33,67
-CI3,200,Av. Pablo Gargallo / Plaza Europa,0-2,3,1,1,2.5,67,33
-CI3,200,Av. Pablo Gargallo / Plaza Europa,6-10,2,1.8,0.6,2.9,50,50
-CI3,200,Av. Pablo Gargallo / Plaza Europa,3-5,2,3,2,4,50,50
+CI3,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,6-10,6,1.3,0.6,1.5,83,17
+CI3,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,3-5,5,2,0.5,2.5,60,40
+CI3,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,0-2,3,0.5,-0.3,0.8,100,0
+CI3,199,Av. Pablo Gargallo / Monasterio Sta. Lucía,11-20,2,-2,-2.5,-1.5,50,0
+CI3,200,Av. Pablo Gargallo / Plaza Europa,0-2,7,1,0.5,1.8,86,14
+CI3,200,Av. Pablo Gargallo / Plaza Europa,6-10,5,0.5,0,1,80,20
+CI3,200,Av. Pablo Gargallo / Plaza Europa,3-5,3,1,0.8,3,67,33
+CI3,200,Av. Pablo Gargallo / Plaza Europa,11-20,1,-2.5,-2.5,-2.5,0,0
 CI3,221,Av. De San José N.º 10,3-5,19,1,0.3,1.5,84,16
 CI3,221,Av. De San José N.º 10,6-10,2,1.3,0.6,1.9,50,50
 CI3,221,Av. De San José N.º 10,0-2,7,1,0.3,1.8,86,14
@@ -3127,130 +3247,240 @@ CI3,3047,Rioja N.º 22,0-2,5,1,0.5,1,100,0
 CI3,3077,Avenida Pablo Gargallo / Berna,6-10,2,0.3,-2.6,3.1,0,50
 CI3,3077,Avenida Pablo Gargallo / Berna,3-5,4,3.3,-0.3,6.9,50,50
 CI3,3077,Avenida Pablo Gargallo / Berna,0-2,2,2.8,2.1,3.4,50,50
-CI4,42,Av. De La Almozara N.º 22,3-5,5,0.5,0,1.1,100,0
-CI4,42,Av. De La Almozara N.º 22,0-2,1,0.5,0.5,0.5,100,0
-CI4,43,Av. De La Almozara N.º 50,3-5,5,0.5,0,0.5,80,20
-CI4,43,Av. De La Almozara N.º 50,0-2,3,0.5,0.3,0.5,100,0
-CI4,78,Av. De Cataluña / Balcón De San Lázaro,11-20,11,1,-0.3,1.5,82,9
-CI4,78,Av. De Cataluña / Balcón De San Lázaro,6-10,32,0,-0.8,1.5,75,9
-CI4,78,Av. De Cataluña / Balcón De San Lázaro,3-5,28,1,-0.1,1.6,89,11
+CI4,42,Av. De La Almozara N.º 22,3-5,8,0.3,-0.6,1.2,100,0
+CI4,42,Av. De La Almozara N.º 22,0-2,4,0.1,-0.5,0.8,100,0
+CI4,42,Av. De La Almozara N.º 22,21+,3,-13.5,-14.5,-13.3,0,0
+CI4,42,Av. De La Almozara N.º 22,11-20,6,-8.5,-13,-3.6,17,0
+CI4,42,Av. De La Almozara N.º 22,6-10,7,-1.5,-2.3,0,71,0
+CI4,43,Av. De La Almozara N.º 50,6-10,7,-1.5,-1.8,-1.1,86,0
+CI4,43,Av. De La Almozara N.º 50,3-5,9,0.5,0,1.5,89,11
+CI4,43,Av. De La Almozara N.º 50,21+,3,-15.5,-15.8,-15.5,0,0
+CI4,43,Av. De La Almozara N.º 50,11-20,5,-4.5,-15,-3.5,20,0
+CI4,43,Av. De La Almozara N.º 50,0-2,4,0.5,0.4,0.5,100,0
+CI4,78,Av. De Cataluña / Balcón De San Lázaro,11-20,16,0.3,-0.1,1.1,88,6
+CI4,78,Av. De Cataluña / Balcón De San Lázaro,6-10,34,0,-0.5,1.4,76,9
+CI4,78,Av. De Cataluña / Balcón De San Lázaro,3-5,29,1,-0.5,1.5,90,10
 CI4,78,Av. De Cataluña / Balcón De San Lázaro,0-2,7,1,1,1.3,86,14
 CI4,78,Av. De Cataluña / Balcón De San Lázaro,21+,1,-5.6,-5.6,-5.6,0,0
-CI4,171,Av. De Madrid N.º 183,6-10,2,1.5,1,2,50,50
-CI4,171,Av. De Madrid N.º 183,3-5,4,0.8,0.4,1.4,75,25
+CI4,171,Av. De Madrid N.º 183,6-10,6,1.5,1,2.4,67,33
+CI4,171,Av. De Madrid N.º 183,3-5,9,1.5,0.5,2,78,22
 CI4,171,Av. De Madrid N.º 183,0-2,1,1,1,1,100,0
-CI4,173,Av. De Madrid N.º 215,6-10,1,4.5,4.5,4.5,0,100
-CI4,173,Av. De Madrid N.º 215,3-5,1,4.5,4.5,4.5,0,100
-CI4,173,Av. De Madrid N.º 215,0-2,1,4,4,4,0,100
-CI4,198,Av. Pablo Gargallo / Bonn,6-10,2,-1.7,-3.1,-0.3,50,0
-CI4,198,Av. Pablo Gargallo / Bonn,3-5,4,0,-0.6,0.5,100,0
-CI4,198,Av. Pablo Gargallo / Bonn,0-2,3,0.1,-0.2,0.6,100,0
-CI4,206,Av. Puerta De Sancho N.º 23,3-5,6,-0.3,-0.9,0.4,83,17
-CI4,206,Av. Puerta De Sancho N.º 23,0-2,2,-0.3,-0.4,-0.2,100,0
-CI4,206,Av. Puerta De Sancho N.º 23,6-10,1,-5,-5,-5,0,0
-CI4,223,Av. De San José N.º 45,6-10,9,2,-0.5,3,44,44
-CI4,223,Av. De San José N.º 45,3-5,11,0.5,-0.5,1.3,91,9
-CI4,223,Av. De San José N.º 45,11-20,3,3.5,-0.8,4.5,0,67
-CI4,223,Av. De San José N.º 45,0-2,7,0.5,0,1,86,14
-CI4,252,Av. Tenor Fleta N.º 34,0-2,10,1,0.3,1.5,80,20
-CI4,252,Av. Tenor Fleta N.º 34,6-10,14,1.6,-1,5.9,36,43
-CI4,252,Av. Tenor Fleta N.º 34,3-5,11,1.5,-0.3,2.5,64,36
-CI4,252,Av. Tenor Fleta N.º 34,11-20,2,7.5,7.3,7.8,0,100
-CI4,254,Av. Tenor Fleta N.º 62,6-10,12,3,0.4,4.5,42,58
-CI4,254,Av. Tenor Fleta N.º 62,3-5,14,0.8,0,2.5,64,36
+CI4,173,Av. De Madrid N.º 215,3-5,5,1,1,2,80,20
+CI4,173,Av. De Madrid N.º 215,0-2,3,1.5,1,2.8,67,33
+CI4,173,Av. De Madrid N.º 215,6-10,3,-0.5,-0.5,2,67,33
+CI4,173,Av. De Madrid N.º 215,11-20,1,-11,-11,-11,0,0
+CI4,198,Av. Pablo Gargallo / Bonn,3-5,7,0,-0.7,0.3,100,0
+CI4,198,Av. Pablo Gargallo / Bonn,0-2,4,0.3,-0.1,0.6,100,0
+CI4,198,Av. Pablo Gargallo / Bonn,21+,3,-16.5,-16.8,-15.5,0,0
+CI4,198,Av. Pablo Gargallo / Bonn,11-20,3,-3,-9.8,-3,0,0
+CI4,198,Av. Pablo Gargallo / Bonn,6-10,4,-1.8,-3,-0.5,50,0
+CI4,206,Av. Puerta De Sancho N.º 23,3-5,12,0,-1,0.5,92,8
+CI4,206,Av. Puerta De Sancho N.º 23,0-2,4,-0.3,-0.7,0,100,0
+CI4,206,Av. Puerta De Sancho N.º 23,21+,3,-16,-16.3,-15.8,0,0
+CI4,206,Av. Puerta De Sancho N.º 23,11-20,5,-3.5,-5.5,-3.5,20,0
+CI4,206,Av. Puerta De Sancho N.º 23,6-10,6,-1,-1.8,-0.6,83,0
+CI4,223,Av. De San José N.º 45,11-20,5,-3.5,-4.5,3.5,0,40
+CI4,223,Av. De San José N.º 45,6-10,12,-0.3,-2,3,50,33
+CI4,223,Av. De San José N.º 45,0-2,10,0.5,0,0.5,90,10
+CI4,223,Av. De San José N.º 45,3-5,12,0.5,-0.3,1.1,92,8
+CI4,252,Av. Tenor Fleta N.º 34,3-5,14,1,-0.4,2.3,71,29
+CI4,252,Av. Tenor Fleta N.º 34,6-10,18,1,-2.1,3.8,39,33
+CI4,252,Av. Tenor Fleta N.º 34,11-20,4,2,-3.1,7.3,0,50
+CI4,252,Av. Tenor Fleta N.º 34,0-2,12,0.8,0,1.1,83,17
+CI4,254,Av. Tenor Fleta N.º 62,6-10,16,1.1,-0.5,3.6,44,44
+CI4,254,Av. Tenor Fleta N.º 62,3-5,15,0.5,0,2.5,67,33
+CI4,254,Av. Tenor Fleta N.º 62,11-20,5,7,-4.5,8,0,60
 CI4,254,Av. Tenor Fleta N.º 62,0-2,9,1,0.5,2,78,22
-CI4,254,Av. Tenor Fleta N.º 62,11-20,3,8,7.5,8,0,100
-CI4,255,Av. Tenor Fleta N.º 82,6-10,14,3,0.6,5.9,43,57
-CI4,255,Av. Tenor Fleta N.º 82,3-5,12,0.5,-0.1,1.3,92,8
-CI4,255,Av. Tenor Fleta N.º 82,0-2,8,0.8,0.2,2.9,75,25
+CI4,255,Av. Tenor Fleta N.º 82,6-10,16,2,0.5,5.6,50,50
+CI4,255,Av. Tenor Fleta N.º 82,0-2,9,0.5,0,2,78,22
+CI4,255,Av. Tenor Fleta N.º 82,3-5,14,0.5,0,1,93,7
 CI4,255,Av. Tenor Fleta N.º 82,11-20,1,8,8,8,0,100
-CI4,257,Av. Tenor Fleta N.º 124,6-10,8,2.8,2,3,38,63
-CI4,257,Av. Tenor Fleta N.º 124,3-5,7,2.5,1.8,3.7,43,57
-CI4,257,Av. Tenor Fleta N.º 124,0-2,5,1,1,1.4,80,20
-CI4,291,Camino De Las Torres N.º 105,6-10,3,1,0.8,2,67,33
-CI4,291,Camino De Las Torres N.º 105,3-5,4,0.3,0.1,0.8,100,0
-CI4,291,Camino De Las Torres N.º 105,0-2,1,0.9,0.9,0.9,100,0
-CI4,313,Av. Compromiso De Caspe N.º 48,0-2,3,1.5,1,2,67,33
-CI4,313,Av. Compromiso De Caspe N.º 48,6-10,3,1,0.3,2.5,67,33
-CI4,313,Av. Compromiso De Caspe N.º 48,3-5,3,1,0.9,1.3,100,0
+CI4,257,Av. Tenor Fleta N.º 124,11-20,1,-4,-4,-4,0,0
+CI4,257,Av. Tenor Fleta N.º 124,6-10,10,2.3,1.3,3,40,50
+CI4,257,Av. Tenor Fleta N.º 124,0-2,6,1,1,1.3,83,17
+CI4,257,Av. Tenor Fleta N.º 124,3-5,8,2.3,1.4,3.3,50,50
+CI4,291,Camino De Las Torres N.º 105,6-10,6,1,1,1.8,83,17
+CI4,291,Camino De Las Torres N.º 105,3-5,9,1,0.5,1.5,100,0
+CI4,291,Camino De Las Torres N.º 105,11-20,2,2.5,2.5,2.5,0,100
+CI4,291,Camino De Las Torres N.º 105,0-2,3,0.9,0.2,0.9,100,0
+CI4,313,Av. Compromiso De Caspe N.º 48,3-5,5,1,0.9,1.5,80,20
+CI4,313,Av. Compromiso De Caspe N.º 48,6-10,4,1,0.6,1.8,75,25
+CI4,313,Av. Compromiso De Caspe N.º 48,0-2,4,2,1.3,2.5,50,50
 CI4,313,Av. Compromiso De Caspe N.º 48,11-20,1,2,2,2,100,0
-CI4,328,Corona De Aragón N.º 33,3-5,3,0.5,0.2,1.1,100,0
-CI4,328,Corona De Aragón N.º 33,0-2,1,1.1,1.1,1.1,100,0
-CI4,328,Corona De Aragón N.º 33,6-10,2,-0.3,-0.4,-0.1,100,0
+CI4,328,Corona De Aragón N.º 33,0-2,3,1,0.8,1.1,100,0
+CI4,328,Corona De Aragón N.º 33,6-10,5,2,0,2,100,0
+CI4,328,Corona De Aragón N.º 33,3-5,6,1,0.1,1.6,83,17
+CI4,329,Corona De Aragón N.º 51,11-20,2,2,1.8,2.3,50,50
+CI4,329,Corona De Aragón N.º 51,6-10,4,-0.3,-1,0.8,50,25
+CI4,329,Corona De Aragón N.º 51,3-5,6,0.5,-0.4,2.1,67,33
 CI4,329,Corona De Aragón N.º 51,0-2,2,1.3,0.9,1.6,100,0
-CI4,329,Corona De Aragón N.º 51,6-10,2,-0.3,-0.4,-0.1,100,0
-CI4,329,Corona De Aragón N.º 51,3-5,2,-0.3,-0.4,-0.1,100,0
+CI4,355,Estación Delicias / Acceso Salidas,3-5,12,0.6,0.5,1.2,83,17
+CI4,355,Estación Delicias / Acceso Salidas,0-2,4,1.3,0.9,2.8,75,25
+CI4,355,Estación Delicias / Acceso Salidas,21+,2,-16.3,-16.4,-16.1,0,0
 CI4,355,Estación Delicias / Acceso Salidas,6-10,4,0.3,-0.5,1.8,75,25
-CI4,355,Estación Delicias / Acceso Salidas,3-5,7,0.6,0.5,1,86,14
-CI4,355,Estación Delicias / Acceso Salidas,0-2,2,4,2.8,5.3,50,50
-CI4,463,Franco Y López N.º 57,6-10,1,2,2,2,100,0
-CI4,463,Franco Y López N.º 57,3-5,1,0.5,0.5,0.5,100,0
-CI4,463,Franco Y López N.º 57,0-2,1,1.5,1.5,1.5,100,0
-CI4,542,Juan Pablo Bonet N.º 23,6-10,3,0.5,-0.4,1.3,67,33
-CI4,542,Juan Pablo Bonet N.º 23,3-5,2,1.8,1.6,2,50,50
-CI4,542,Juan Pablo Bonet N.º 23,0-2,3,0,-0.3,1.3,67,33
-CI4,628,P. Calanda N.º 20,3-5,1,2,2,2,100,0
-CI4,628,P. Calanda N.º 20,0-2,1,0,0,0,100,0
-CI4,705,Camino Puente Virrey / P. Remacha,3-5,4,0.5,0,1.1,100,0
-CI4,705,Camino Puente Virrey / P. Remacha,6-10,2,0.5,0,1,100,0
-CI4,705,Camino Puente Virrey / P. Remacha,0-2,1,-0.5,-0.5,-0.5,100,0
-CI4,729,Plaza Europa,3-5,7,0.5,-0.3,0.8,100,0
-CI4,729,Plaza Europa,6-10,3,0.5,-0.4,2.3,67,33
-CI4,729,Plaza Europa,0-2,1,-0.5,-0.5,-0.5,100,0
-CI4,760,Salvador Minguijón N.º 10,3-5,4,1.2,0.5,1.4,100,0
-CI4,760,Salvador Minguijón N.º 10,6-10,1,0.4,0.4,0.4,100,0
-CI4,760,Salvador Minguijón N.º 10,0-2,1,-1,-1,-1,100,0
-CI4,768,San Juan De La Cruz N.º 2,6-10,3,1,1,1.5,100,0
-CI4,768,San Juan De La Cruz N.º 2,3-5,8,1.3,0.5,1.5,100,0
-CI4,768,San Juan De La Cruz N.º 2,0-2,2,1.3,1.1,1.4,100,0
-CI4,769,San Juan De La Cruz N.º 26,6-10,5,1,0,1.5,60,20
-CI4,769,San Juan De La Cruz N.º 26,3-5,6,1,0.6,1.4,100,0
-CI4,769,San Juan De La Cruz N.º 26,0-2,5,1.5,0.5,1.5,100,0
-CI4,1099,Arquitecto La Figuera / Zalmedina,0-2,10,0.6,-0.3,1.4,90,10
-CI4,1099,Arquitecto La Figuera / Zalmedina,6-10,4,2,1,2.6,75,25
-CI4,1099,Arquitecto La Figuera / Zalmedina,3-5,4,1.8,0.9,2.5,50,50
-CI4,1099,Arquitecto La Figuera / Zalmedina,11-20,1,-6.5,-6.5,-6.5,0,0
+CI4,463,Franco Y López N.º 57,11-20,2,2.1,1.8,2.4,50,50
+CI4,463,Franco Y López N.º 57,6-10,3,2,2,2.3,67,33
+CI4,463,Franco Y López N.º 57,3-5,5,0.5,0,2,100,0
+CI4,463,Franco Y López N.º 57,0-2,2,0,-0.8,0.8,100,0
+CI4,542,Juan Pablo Bonet N.º 23,3-5,6,1.6,0.8,1.9,83,17
+CI4,542,Juan Pablo Bonet N.º 23,0-2,6,0.5,0.1,1.6,83,17
+CI4,542,Juan Pablo Bonet N.º 23,6-10,5,0.5,0.5,2.1,60,40
+CI4,628,P. Calanda N.º 20,6-10,2,0.3,-0.1,0.6,100,0
+CI4,628,P. Calanda N.º 20,3-5,6,2,1.3,2,83,17
+CI4,628,P. Calanda N.º 20,0-2,4,0.3,-0.1,1,75,25
+CI4,705,Camino Puente Virrey / P. Remacha,11-20,1,-5.5,-5.5,-5.5,0,0
+CI4,705,Camino Puente Virrey / P. Remacha,6-10,3,-0.5,-1.8,0.5,67,0
+CI4,705,Camino Puente Virrey / P. Remacha,3-5,5,1,0,1.4,100,0
+CI4,705,Camino Puente Virrey / P. Remacha,0-2,2,1,0.3,1.8,50,50
+CI4,729,Plaza Europa,3-5,10,0.3,-0.4,0.9,100,0
+CI4,729,Plaza Europa,21+,3,-2,-2.5,-1.5,67,0
+CI4,729,Plaza Europa,11-20,6,-2.8,-3,-1.8,33,0
+CI4,729,Plaza Europa,6-10,8,-0.5,-1.5,0.5,75,13
+CI4,729,Plaza Europa,0-2,3,-0.5,-1,-0.5,100,0
+CI4,760,Salvador Minguijón N.º 10,3-5,8,1.2,-0.3,1.9,75,25
+CI4,760,Salvador Minguijón N.º 10,11-20,2,-6.5,-7,-6,0,0
+CI4,760,Salvador Minguijón N.º 10,6-10,4,1,-0.6,1.6,75,0
+CI4,760,Salvador Minguijón N.º 10,0-2,2,0.5,-0.3,1.3,100,0
+CI4,768,San Juan De La Cruz N.º 2,6-10,7,1.5,1,2,100,0
+CI4,768,San Juan De La Cruz N.º 2,3-5,12,1.3,0.4,1.6,92,8
+CI4,768,San Juan De La Cruz N.º 2,0-2,4,1.3,0.9,1.6,100,0
+CI4,769,San Juan De La Cruz N.º 26,3-5,10,1,1,1.1,100,0
+CI4,769,San Juan De La Cruz N.º 26,6-10,7,0.5,0.3,1.3,71,14
+CI4,769,San Juan De La Cruz N.º 26,0-2,7,1,0.5,1.5,100,0
+CI4,1099,Arquitecto La Figuera / Zalmedina,21+,1,-1.3,-1.3,-1.3,100,0
+CI4,1099,Arquitecto La Figuera / Zalmedina,11-20,7,-0.5,-2.3,0,71,0
+CI4,1099,Arquitecto La Figuera / Zalmedina,6-10,8,-0.5,-2.3,2,63,13
+CI4,1099,Arquitecto La Figuera / Zalmedina,3-5,6,0.8,0.1,2.1,67,33
+CI4,1099,Arquitecto La Figuera / Zalmedina,0-2,11,0.5,-0.3,1.3,91,9
+CI4,1106,Av. Expo 2008 / Av. Pablo Gargallo,3-5,11,0.5,0,0.9,100,0
+CI4,1106,Av. Expo 2008 / Av. Pablo Gargallo,21+,3,-14.5,-15.5,-14.3,0,0
+CI4,1106,Av. Expo 2008 / Av. Pablo Gargallo,0-2,4,1,0.3,1.8,75,25
 CI4,1106,Av. Expo 2008 / Av. Pablo Gargallo,6-10,5,0,-0.5,1,80,0
-CI4,1106,Av. Expo 2008 / Av. Pablo Gargallo,3-5,7,0.5,0,0.8,100,0
-CI4,1106,Av. Expo 2008 / Av. Pablo Gargallo,0-2,3,1.5,0.5,2,67,33
+CI4,1140,Av. Pablo Gargallo N.º 116,0-2,3,0.3,-0.1,0.6,100,0
+CI4,1140,Av. Pablo Gargallo N.º 116,3-5,5,0.1,-0.6,0.5,100,0
+CI4,1140,Av. Pablo Gargallo N.º 116,21+,4,-16.5,-17.1,-15.8,0,0
+CI4,1140,Av. Pablo Gargallo N.º 116,11-20,1,-14,-14,-14,0,0
 CI4,1140,Av. Pablo Gargallo N.º 116,6-10,3,-2.5,-3.8,-2.3,33,0
-CI4,1140,Av. Pablo Gargallo N.º 116,3-5,3,0.1,-0.3,0.6,100,0
-CI4,1140,Av. Pablo Gargallo N.º 116,0-2,1,-0.4,-0.4,-0.4,100,0
-CI4,1310,Paseo De La Ribera / Azud Del Ebro,6-10,3,0.5,0.5,0.8,100,0
-CI4,1310,Paseo De La Ribera / Azud Del Ebro,0-2,3,2.5,2.3,2.8,33,67
-CI4,1310,Paseo De La Ribera / Azud Del Ebro,3-5,1,1,1,1,100,0
-CI4,1311,Paseo De La Ribera / Balbino Orensanz,3-5,6,0.8,0,1.9,83,17
-CI4,1311,Paseo De La Ribera / Balbino Orensanz,0-2,3,1.5,1.5,1.8,100,0
-CI4,1311,Paseo De La Ribera / Balbino Orensanz,6-10,3,1.5,0.5,1.6,100,0
-CI4,1312,Paseo De La Ribera / Cosuenda,3-5,5,1,0.6,1,100,0
-CI4,1312,Paseo De La Ribera / Cosuenda,0-2,3,0.5,0,0.8,100,0
-CI4,1312,Paseo De La Ribera / Cosuenda,6-10,3,0.5,-0.3,0.6,100,0
-CI4,1313,Paseo De La Ribera / Puente Del Pilar,3-5,6,0.8,0.5,1.8,83,17
-CI4,1313,Paseo De La Ribera / Puente Del Pilar,6-10,3,0.5,-3,1.3,67,0
+CI4,1310,Paseo De La Ribera / Azud Del Ebro,6-10,5,1,0.5,1,80,20
+CI4,1310,Paseo De La Ribera / Azud Del Ebro,3-5,2,2,1.5,2.5,50,50
+CI4,1310,Paseo De La Ribera / Azud Del Ebro,11-20,1,0,0,0,100,0
+CI4,1310,Paseo De La Ribera / Azud Del Ebro,0-2,4,2.8,2.4,3.4,25,75
+CI4,1311,Paseo De La Ribera / Balbino Orensanz,11-20,3,0.7,0.1,1.1,100,0
+CI4,1311,Paseo De La Ribera / Balbino Orensanz,6-10,8,1,0.4,1.5,100,0
+CI4,1311,Paseo De La Ribera / Balbino Orensanz,3-5,8,0.3,0,1.6,88,13
+CI4,1311,Paseo De La Ribera / Balbino Orensanz,0-2,4,1.5,1,1.6,100,0
+CI4,1312,Paseo De La Ribera / Cosuenda,11-20,5,0.2,0,1,100,0
+CI4,1312,Paseo De La Ribera / Cosuenda,6-10,7,-0.5,-1,0,100,0
+CI4,1312,Paseo De La Ribera / Cosuenda,3-5,8,0.6,-0.4,1,100,0
+CI4,1312,Paseo De La Ribera / Cosuenda,0-2,4,0.5,0.3,0.6,100,0
+CI4,1313,Paseo De La Ribera / Puente Del Pilar,11-20,3,-1.5,-1.8,-0.8,100,0
+CI4,1313,Paseo De La Ribera / Puente Del Pilar,6-10,9,-1.5,-2,-1,89,0
+CI4,1313,Paseo De La Ribera / Puente Del Pilar,3-5,8,0.5,-0.8,1.3,88,13
 CI4,1313,Paseo De La Ribera / Puente Del Pilar,0-2,1,0.5,0.5,0.5,100,0
+CI4,1314,Av. José Atarés / V. Broto,3-5,7,1,0.2,2.3,71,29
 CI4,1314,Av. José Atarés / V. Broto,0-2,3,0.5,0.5,1,100,0
-CI4,1314,Av. José Atarés / V. Broto,3-5,6,1.5,0.6,2.4,67,33
 CI4,1314,Av. José Atarés / V. Broto,11-20,1,-4.5,-4.5,-4.5,0,0
-CI4,3003,Av. José Atarés / Tv Aragón,3-5,11,1.6,0.3,2.5,55,45
-CI4,3003,Av. José Atarés / Tv Aragón,6-10,2,6.8,6.6,6.9,0,100
+CI4,3003,Av. José Atarés / Tv Aragón,21+,2,-0.4,-0.6,-0.2,100,0
+CI4,3003,Av. José Atarés / Tv Aragón,11-20,6,-1,-1.4,-0.6,83,0
+CI4,3003,Av. José Atarés / Tv Aragón,6-10,4,3,-0.9,6.6,50,50
+CI4,3003,Av. José Atarés / Tv Aragón,3-5,12,1.3,0.1,2.5,58,42
 CI4,3003,Av. José Atarés / Tv Aragón,0-2,4,2,1.3,3.3,50,50
-CI4,3003,Av. José Atarés / Tv Aragón,11-20,1,-5.4,-5.4,-5.4,0,0
-CI4,3015,Av. Compromiso De Caspe N.º 26,6-10,4,-0.1,-0.2,0.1,100,0
-CI4,3015,Av. Compromiso De Caspe N.º 26,0-2,2,0.8,0.4,1.1,100,0
-CI4,3015,Av. Compromiso De Caspe N.º 26,3-5,2,1,0.8,1.3,100,0
-CI4,3020,Salvador Minguijón / Amistad,0-2,1,1.5,1.5,1.5,100,0
-CI4,3020,Salvador Minguijón / Amistad,6-10,2,0.3,0.1,0.4,100,0
-CI4,3020,Salvador Minguijón / Amistad,3-5,3,0.9,-0.3,0.9,100,0
-CI4,3029,Av. De San José N.º 69,3-5,13,1,0.5,1,85,15
-CI4,3029,Av. De San José N.º 69,6-10,3,1,0.8,1.3,100,0
-CI4,3029,Av. De San José N.º 69,0-2,3,1.1,0.8,2.3,67,33
-CI4,3030,Av. De San José N.º 7,6-10,7,3,1,4,43,57
-CI4,3030,Av. De San José N.º 7,3-5,9,0.5,0,1.1,78,22
+CI4,3015,Av. Compromiso De Caspe N.º 26,0-2,4,0.6,0.4,0.9,100,0
+CI4,3015,Av. Compromiso De Caspe N.º 26,6-10,7,-0.1,-1.4,0.3,71,0
+CI4,3015,Av. Compromiso De Caspe N.º 26,3-5,3,1.5,1,1.8,100,0
+CI4,3020,Salvador Minguijón / Amistad,3-5,7,0.5,-0.3,0.9,86,14
+CI4,3020,Salvador Minguijón / Amistad,0-2,3,1.5,0.3,1.5,100,0
+CI4,3020,Salvador Minguijón / Amistad,6-10,4,-0.5,-1.4,0.1,75,0
+CI4,3029,Av. De San José N.º 69,6-10,4,1,0.9,1.1,100,0
+CI4,3029,Av. De San José N.º 69,3-5,14,1,0.5,1,86,14
+CI4,3029,Av. De San José N.º 69,0-2,4,0.8,0.5,1.7,75,25
+CI4,3030,Av. De San José N.º 7,11-20,1,-4,-4,-4,0,0
+CI4,3030,Av. De San José N.º 7,6-10,8,2.3,0.5,4,50,50
+CI4,3030,Av. De San José N.º 7,3-5,12,0.5,0,1.2,83,17
 CI4,3030,Av. De San José N.º 7,0-2,5,1.1,1,1.4,80,20
-CI4,3038,P. Calanda N.º 50,3-5,2,1.8,1.4,2.1,50,50
-CI4,3042,Rioja / Parque Castillo Palomar,3-5,7,0.5,-0.5,1.5,86,14
-CI4,3042,Rioja / Parque Castillo Palomar,6-10,3,2,0.3,2,100,0
-CI4,3042,Rioja / Parque Castillo Palomar,0-2,4,0,-0.6,1.5,75,25
+CI4,3038,P. Calanda N.º 50,6-10,1,0.5,0.5,0.5,100,0
+CI4,3038,P. Calanda N.º 50,3-5,6,2,1.1,2.5,50,50
+CI4,3038,P. Calanda N.º 50,0-2,2,0.5,0.3,0.8,100,0
+CI4,3042,Rioja / Parque Castillo Palomar,6-10,6,0.5,-0.8,1.8,100,0
+CI4,3042,Rioja / Parque Castillo Palomar,3-5,11,1,-0.5,1.5,91,9
+CI4,3042,Rioja / Parque Castillo Palomar,0-2,5,0.5,-0.5,1,80,20
+CI4,3042,Rioja / Parque Castillo Palomar,21+,1,-17.5,-17.5,-17.5,0,0
 EM3,3035,Plaza Europa,3-5,4,0,-0.3,0.1,100,0
 EM3,3035,Plaza Europa,0-2,2,-0.3,-0.4,-0.1,100,0
 EM3,3035,Plaza Europa,6-10,2,-3.5,-4,-3,0,0
+N03,669,P. Pamplona N.º 4 / Plaza Paraiso,21+,3,3.1,3,3.3,0,100
+N03,669,P. Pamplona N.º 4 / Plaza Paraiso,11-20,5,3.5,3,4.5,0,100
+N03,669,P. Pamplona N.º 4 / Plaza Paraiso,6-10,2,3.5,3.5,3.5,0,100
+N03,669,P. Pamplona N.º 4 / Plaza Paraiso,3-5,2,3.5,3.5,3.5,0,100
+N04,111,Av. De La Ilustración N.º 28,0-2,1,2.6,2.6,2.6,0,100
+N04,112,Av. De La Ilustración N.º 32 / Ibón,3-5,1,2.6,2.6,2.6,0,100
+N04,112,Av. De La Ilustración N.º 32 / Ibón,0-2,1,1,1,1,100,0
+N04,121,Av. De La Ilustración / Centro Comercial,0-2,1,1.5,1.5,1.5,100,0
+N04,133,Av. Gómez Laguna N.º 6,21+,1,-29,-29,-29,0,0
+N04,133,Av. Gómez Laguna N.º 6,3-5,2,1.5,1.5,1.5,100,0
+N04,133,Av. Gómez Laguna N.º 6,0-2,1,0.5,0.5,0.5,100,0
+N04,326,Condes De Aragón / Av. Juan Pablo Ii,21+,1,-27.5,-27.5,-27.5,0,0
+N04,326,Condes De Aragón / Av. Juan Pablo Ii,6-10,2,2.5,2.3,2.8,50,50
+N04,326,Condes De Aragón / Av. Juan Pablo Ii,3-5,2,2.3,1.9,2.6,50,50
+N04,327,Condes De Aragón / Vía Hispanidad,21+,1,-27.5,-27.5,-27.5,0,0
+N04,327,Condes De Aragón / Vía Hispanidad,6-10,2,2.5,2.3,2.8,50,50
+N04,327,Condes De Aragón / Vía Hispanidad,3-5,2,2.8,2.6,2.9,0,100
+N04,348,Martín Díez De Aux N.º 4,6-10,1,-1.5,-1.5,-1.5,100,0
+N04,348,Martín Díez De Aux N.º 4,3-5,1,0,0,0,100,0
+N04,543,Av. Juan Pablo Ii N.º 60,21+,1,-28,-28,-28,0,0
+N04,543,Av. Juan Pablo Ii N.º 60,6-10,1,2.5,2.5,2.5,0,100
+N04,543,Av. Juan Pablo Ii N.º 60,3-5,2,2.5,2,3,50,50
+N04,543,Av. Juan Pablo Ii N.º 60,0-2,1,2,2,2,100,0
+N04,544,Av. Juan Pablo Ii / Centro Comercial,21+,1,-28.5,-28.5,-28.5,0,0
+N04,544,Av. Juan Pablo Ii / Centro Comercial,6-10,1,3,3,3,0,100
+N04,544,Av. Juan Pablo Ii / Centro Comercial,3-5,2,2,1.5,2.5,50,50
+N04,669,P. Pamplona N.º 4 / Plaza Paraiso,11-20,1,-4.4,-4.4,-4.4,0,0
+N04,669,P. Pamplona N.º 4 / Plaza Paraiso,6-10,1,-2.5,-2.5,-2.5,0,0
+N04,669,P. Pamplona N.º 4 / Plaza Paraiso,3-5,1,-2,-2,-2,100,0
+N04,669,P. Pamplona N.º 4 / Plaza Paraiso,21+,2,-29.8,-29.9,-29.6,0,0
+N04,698,P. De Teruel N.º 24,21+,1,-29,-29,-29,0,0
+N04,841,Vía Ibérica N.º 20 / Colegio,11-20,1,2.5,2.5,2.5,0,100
+N04,841,Vía Ibérica N.º 20 / Colegio,6-10,3,2.5,2.3,3,33,67
+N04,841,Vía Ibérica N.º 20 / Colegio,3-5,2,1,0.8,1.3,100,0
+N04,906,Vía Ibérica N.º 2,6-10,1,1.5,1.5,1.5,100,0
+N04,906,Vía Ibérica N.º 2,3-5,1,1.5,1.5,1.5,100,0
+N04,995,P.I Tchaikovsky / J. Strauss,3-5,2,2,1.8,2.3,50,50
+N04,1033,L.V Beethoven N.º 20 / Supermercado,3-5,2,2.5,2.5,2.6,0,100
+N04,1034,L.V Beethoven / J.Turina,3-5,2,3.5,3.5,3.6,0,100
+N04,1035,L.V Beethoven / F. Chopin,6-10,1,3.1,3.1,3.1,0,100
+N04,1035,L.V Beethoven / F. Chopin,3-5,1,3,3,3,0,100
+N04,1035,L.V Beethoven / F. Chopin,0-2,1,1.5,1.5,1.5,100,0
+N04,1036,Johan Sebastian Bach / Clínica Montecanal,6-10,1,-1.9,-1.9,-1.9,100,0
+N04,1036,Johan Sebastian Bach / Clínica Montecanal,3-5,2,-0.3,-1.1,0.6,100,0
+N04,1037,Johan Sebastian Bach N.º 65,6-10,1,3.6,3.6,3.6,0,100
+N04,1037,Johan Sebastian Bach N.º 65,3-5,2,3.3,3.1,3.4,0,100
+N04,1037,Johan Sebastian Bach N.º 65,0-2,1,1,1,1,100,0
+N04,1038,Johan Sebastian Bach N.º 53,6-10,2,3,3,3.1,0,100
+N04,1038,Johan Sebastian Bach N.º 53,3-5,1,2.5,2.5,2.5,0,100
+N04,1038,Johan Sebastian Bach N.º 53,0-2,1,1.5,1.5,1.5,100,0
+N04,1039,Johan Sebastian Bach N.º 25 / Supermercado,6-10,2,3,2.8,3.3,0,100
+N04,1039,Johan Sebastian Bach N.º 25 / Supermercado,3-5,1,3,3,3,0,100
+N04,1039,Johan Sebastian Bach N.º 25 / Supermercado,0-2,1,1.5,1.5,1.5,100,0
+N04,1093,Los Pájaros,6-10,2,-3.5,-4,-3,0,0
+N04,1093,Los Pájaros,0-2,1,-0.5,-0.5,-0.5,100,0
+N04,1139,La Diligencia,11-20,1,-3,-3,-3,0,0
+N04,1139,La Diligencia,6-10,3,-2.5,-2.5,-1.8,33,0
+N04,1139,La Diligencia,0-2,1,-0.5,-0.5,-0.5,100,0
+N04,1177,Un Américano En París N.º 47,6-10,2,-1.5,-1.8,-1.3,100,0
+N04,1177,Un Américano En París N.º 47,3-5,1,0,0,0,100,0
+N04,1182,P. De Los Olvidados / Atraco A Las Tres,6-10,1,-3.5,-3.5,-3.5,0,0
+N04,1182,P. De Los Olvidados / Atraco A Las Tres,3-5,1,-1.5,-1.5,-1.5,100,0
+N04,1219,Refugio De Góriz / Mesa De Los Tres Reyes,6-10,1,0,0,0,100,0
+N04,1219,Refugio De Góriz / Mesa De Los Tres Reyes,3-5,1,0.5,0.5,0.5,100,0
+N04,1219,Refugio De Góriz / Mesa De Los Tres Reyes,0-2,1,0,0,0,100,0
+N04,1220,Patio De Los Naranjos / Bosque De La Trapa,6-10,2,-0.5,-0.5,-0.5,100,0
+N04,1220,Patio De Los Naranjos / Bosque De La Trapa,3-5,1,0,0,0,100,0
+N04,1223,Av. Los Cañones De Zaragoza,6-10,1,0.5,0.5,0.5,100,0
+N04,1223,Av. Los Cañones De Zaragoza,3-5,1,0.5,0.5,0.5,100,0
+N04,1223,Av. Los Cañones De Zaragoza,0-2,1,-0.5,-0.5,-0.5,100,0
+N04,1273,Av. 21 De Junio De 2009 / Av Patio De Los Naranjos,6-10,1,0.5,0.5,0.5,100,0
+N04,1273,Av. 21 De Junio De 2009 / Av Patio De Los Naranjos,3-5,2,0.5,0.3,0.8,100,0
+N04,1274,Hernán Cortés N.º 10,6-10,1,0.5,0.5,0.5,100,0
+N04,1274,Hernán Cortés N.º 10,3-5,2,0.5,0.5,0.5,100,0
+N04,1274,Hernán Cortés N.º 10,0-2,1,-0.5,-0.5,-0.5,100,0
+N04,1274,Hernán Cortés N.º 10,21+,1,-29,-29,-29,0,0
