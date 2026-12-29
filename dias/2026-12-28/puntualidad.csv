@@ -1,0 +1,8 @@
+linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_min,pct_a_tiempo_2min,pct_mas_tarde
+22,139,Av. Gómez Laguna N.º 49,6-10,5,0.5,0,1,100,0
+22,139,Av. Gómez Laguna N.º 49,3-5,3,0.5,0,0.5,100,0
+41,139,Av. Gómez Laguna N.º 49,6-10,1,-1.5,-1.5,-1.5,100,0
+41,139,Av. Gómez Laguna N.º 49,3-5,1,0,0,0,100,0
+53,139,Av. Gómez Laguna N.º 49,6-10,3,0,-2,0,67,0
+53,139,Av. Gómez Laguna N.º 49,3-5,3,0,0,1,100,0
+53,139,Av. Gómez Laguna N.º 49,0-2,2,-0.8,-0.9,-0.6,100,0

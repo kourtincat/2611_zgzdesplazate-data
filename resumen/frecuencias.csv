@@ -34,6 +34,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 22,domingo,18,3,9.5,6.7,12.2
 22,domingo,21,2,12,9.2,14.8
 22,domingo,23,1,13.5,13.5,13.5
+22,laborable,7,2,9.8,9.4,10.1
 22,laborable,8,1,8,8,8
 22,laborable,9,1,20.5,20.5,20.5
 22,laborable,15,1,10.5,10.5,10.5
@@ -345,7 +346,8 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 53,domingo,13,23,33,20,35.7
 53,domingo,14,1,18,18,18
 53,laborable,6,3,11,9.3,11.6
-53,laborable,7,4,8.1,7,9
+53,laborable,7,6,8.5,7.9,9.8
+53,laborable,8,1,10,10,10
 53,laborable,16,6,17,16.3,17.8
 53,laborable,17,2,17,17,17
 53,laborable,19,3,15.4,12,17.4

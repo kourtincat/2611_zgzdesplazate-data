@@ -172,6 +172,8 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 22,137,Av. Gómez Laguna N.º 48,3-5,3,-1.4,-1.9,-0.2,67,0
 22,137,Av. Gómez Laguna N.º 48,21+,1,-17,-17,-17,0,0
 22,137,Av. Gómez Laguna N.º 48,0-2,2,1.3,0.9,1.6,100,0
+22,139,Av. Gómez Laguna N.º 49,6-10,5,0.5,0,1,100,0
+22,139,Av. Gómez Laguna N.º 49,3-5,3,0.5,0,0.5,100,0
 22,236,Av. San Juan Bosco N.º 7,3-5,24,0.5,0.2,1,96,4
 22,236,Av. San Juan Bosco N.º 7,11-20,17,0,-1.5,2,65,18
 22,236,Av. San Juan Bosco N.º 7,6-10,21,0,-1,0.5,90,10
@@ -2134,6 +2136,8 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 41,137,Av. Gómez Laguna N.º 48,0-2,2,3.5,3,4,0,100
 41,137,Av. Gómez Laguna N.º 48,11-20,2,-2,-2,-2,100,0
 41,137,Av. Gómez Laguna N.º 48,6-10,3,-1,-1.3,-1,100,0
+41,139,Av. Gómez Laguna N.º 49,6-10,1,-1.5,-1.5,-1.5,100,0
+41,139,Av. Gómez Laguna N.º 49,3-5,1,0,0,0,100,0
 41,239,Av. San Juan Bosco / Hospital Clínico,6-10,10,-0.8,-2.3,-0.1,70,0
 41,239,Av. San Juan Bosco / Hospital Clínico,3-5,9,0,-0.5,1,89,11
 41,239,Av. San Juan Bosco / Hospital Clínico,21+,3,-8,-15.5,-7.5,0,0
@@ -2722,6 +2726,9 @@ linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_mi
 53,137,Av. Gómez Laguna N.º 48,3-5,5,1,0.1,1.5,80,20
 53,137,Av. Gómez Laguna N.º 48,0-2,1,1.1,1.1,1.1,100,0
 53,137,Av. Gómez Laguna N.º 48,6-10,8,1,-0.3,1.8,75,25
+53,139,Av. Gómez Laguna N.º 49,6-10,3,0,-2,0,67,0
+53,139,Av. Gómez Laguna N.º 49,3-5,3,0,0,1,100,0
+53,139,Av. Gómez Laguna N.º 49,0-2,2,-0.8,-0.9,-0.6,100,0
 53,297,Camino Del Pilón N.º 86 / Ibón De Plan,0-2,1,0,0,0,100,0
 53,297,Camino Del Pilón N.º 86 / Ibón De Plan,11-20,1,-16.4,-16.4,-16.4,0,0
 53,297,Camino Del Pilón N.º 86 / Ibón De Plan,6-10,1,-3.5,-3.5,-3.5,0,0

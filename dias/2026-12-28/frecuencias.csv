@@ -1,0 +1,4 @@
+linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
+22,laborable,7,2,9.8,9.4,10.1
+53,laborable,7,2,9.4,8.9,9.8
+53,laborable,8,1,10,10,10
