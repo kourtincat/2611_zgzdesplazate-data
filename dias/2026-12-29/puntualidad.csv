@@ -1,0 +1,889 @@
+linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_min,pct_a_tiempo_2min,pct_mas_tarde
+21,167,Av. De Madrid N.º 158,11-20,2,-6,-8.8,-3.3,50,0
+21,167,Av. De Madrid N.º 158,6-10,2,0.5,-0.5,1.5,50,50
+21,167,Av. De Madrid N.º 158,3-5,4,1,0.5,1.5,100,0
+21,167,Av. De Madrid N.º 158,0-2,1,-0.5,-0.5,-0.5,100,0
+21,169,Av. De Madrid N.º 170,11-20,1,-11,-11,-11,0,0
+21,169,Av. De Madrid N.º 170,6-10,3,3,1,3.3,33,67
+21,169,Av. De Madrid N.º 170,3-5,2,1.5,0.3,2.8,50,50
+21,169,Av. De Madrid N.º 170,0-2,1,0,0,0,100,0
+21,175,Av. De Madrid N.º 220 / Los Enlaces,0-2,3,2,1.1,2.3,67,33
+21,175,Av. De Madrid N.º 220 / Los Enlaces,11-20,1,-9.5,-9.5,-9.5,0,0
+21,175,Av. De Madrid N.º 220 / Los Enlaces,6-10,2,-0.8,-0.9,-0.6,100,0
+21,175,Av. De Madrid N.º 220 / Los Enlaces,3-5,3,-0.5,-0.8,1,67,33
+21,180,Av. De Madrid N.º 285 / Los Enlaces,6-10,1,-0.5,-0.5,-0.5,100,0
+21,180,Av. De Madrid N.º 285 / Los Enlaces,3-5,3,0.5,-0.3,0.8,100,0
+21,180,Av. De Madrid N.º 285 / Los Enlaces,0-2,2,1.3,1.1,1.4,100,0
+21,180,Av. De Madrid N.º 285 / Los Enlaces,11-20,1,-7,-7,-7,0,0
+21,632,P. De La Constitución N.º 11 / Plaza Aragón,6-10,4,1.2,0.5,1.5,100,0
+21,632,P. De La Constitución N.º 11 / Plaza Aragón,3-5,6,1.6,0,1.9,100,0
+21,632,P. De La Constitución N.º 11 / Plaza Aragón,0-2,2,0.5,0.3,0.8,100,0
+21,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,6-10,4,0.9,0.7,1.1,100,0
+21,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,3,2,1.8,2.3,67,33
+21,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,0-2,4,1.5,1.1,1.8,75,25
+21,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,11-20,1,0,0,0,100,0
+22,135,Av. Gómez Laguna N.º 25,3-5,3,-0.5,-0.8,-0.5,100,0
+22,135,Av. Gómez Laguna N.º 25,11-20,1,-3.5,-3.5,-3.5,0,0
+22,135,Av. Gómez Laguna N.º 25,6-10,3,-2.5,-3,-1.5,33,0
+22,135,Av. Gómez Laguna N.º 25,0-2,2,0.5,0,1,100,0
+22,139,Av. Gómez Laguna N.º 49,11-20,1,1,1,1,100,0
+22,139,Av. Gómez Laguna N.º 49,6-10,2,0.5,0,1,100,0
+22,139,Av. Gómez Laguna N.º 49,3-5,5,0,-1,1,100,0
+22,239,Av. San Juan Bosco / Hospital Clínico,6-10,3,-1,-1.1,-0.8,100,0
+22,239,Av. San Juan Bosco / Hospital Clínico,0-2,4,0.8,0.5,1.4,75,25
+22,239,Av. San Juan Bosco / Hospital Clínico,3-5,2,1.5,1,2,50,50
+22,632,P. De La Constitución N.º 11 / Plaza Aragón,0-2,3,0.5,0,0.5,100,0
+22,632,P. De La Constitución N.º 11 / Plaza Aragón,3-5,3,0.5,0.3,0.8,100,0
+22,632,P. De La Constitución N.º 11 / Plaza Aragón,11-20,2,-6.3,-9.4,-3.1,50,0
+22,632,P. De La Constitución N.º 11 / Plaza Aragón,6-10,2,1,1,1,100,0
+22,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,1,0.9,0.9,0.9,100,0
+22,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,11-20,1,-11.5,-11.5,-11.5,0,0
+22,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,6-10,3,1,0.5,1.5,100,0
+22,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,0-2,1,2.5,2.5,2.5,0,100
+23,743,P. Pamplona N.º 12,6-10,2,0,-0.3,0.2,100,0
+23,743,P. Pamplona N.º 12,3-5,6,1.3,1,1.9,83,17
+23,743,P. Pamplona N.º 12,0-2,3,1,0.3,1.5,100,0
+23,3035,Plaza Europa,0-2,4,2.5,1.5,3.3,50,50
+23,3035,Plaza Europa,3-5,3,7,3.5,7.8,33,67
+23,3035,Plaza Europa,6-10,1,7.5,7.5,7.5,0,100
+25,26,Autonomía De Aragón / Campo De Fútbol,6-10,3,0,-0.1,0.3,100,0
+25,26,Autonomía De Aragón / Campo De Fútbol,0-2,3,0.5,0.5,1,100,0
+25,26,Autonomía De Aragón / Campo De Fútbol,21+,1,-21,-21,-21,0,0
+25,26,Autonomía De Aragón / Campo De Fútbol,3-5,1,0,0,0,100,0
+25,96,Av. Cesáreo Alierta N.º 11,0-2,2,2,1.4,2.5,50,50
+25,96,Av. Cesáreo Alierta N.º 11,11-20,1,-7.5,-7.5,-7.5,0,0
+25,96,Av. Cesáreo Alierta N.º 11,3-5,2,2.3,1.4,3.1,50,50
+25,96,Av. Cesáreo Alierta N.º 11,6-10,2,2.5,2.3,2.8,50,50
+25,97,Av. Cesáreo Alierta N.º 27,11-20,1,-7.5,-7.5,-7.5,0,0
+25,97,Av. Cesáreo Alierta N.º 27,6-10,4,0.3,0,1,75,25
+25,97,Av. Cesáreo Alierta N.º 27,3-5,4,1.3,0.9,1.5,100,0
+25,98,Av. Cesáreo Alierta N.º 55,6-10,7,1,-0.8,1.5,71,14
+25,98,Av. Cesáreo Alierta N.º 55,3-5,3,-1,-1,0.3,100,0
+25,98,Av. Cesáreo Alierta N.º 55,0-2,2,0.5,0.5,0.5,100,0
+25,100,Av. Cesáreo Alierta N.º 117,3-5,3,0.4,0.2,0.7,100,0
+25,100,Av. Cesáreo Alierta N.º 117,0-2,1,1,1,1,100,0
+25,100,Av. Cesáreo Alierta N.º 117,6-10,5,0,0,2,80,20
+25,278,Catorce De Septiembre N.º 29,3-5,4,0.7,0.5,1.3,75,25
+25,278,Catorce De Septiembre N.º 29,0-2,2,0.8,0.6,0.9,100,0
+25,278,Catorce De Septiembre N.º 29,21+,1,-20.5,-20.5,-20.5,0,0
+25,278,Catorce De Septiembre N.º 29,6-10,1,0.5,0.5,0.5,100,0
+25,349,Ctra. Castellón / Cementerio,6-10,4,2,1.8,2.3,75,25
+25,349,Ctra. Castellón / Cementerio,3-5,3,1,0.5,1,100,0
+25,350,Ctra. Castellón P.K. 231,6-10,3,1.5,1,1.7,100,0
+25,350,Ctra. Castellón P.K. 231,3-5,3,1.5,1.3,2,67,33
+25,350,Ctra. Castellón P.K. 231,0-2,3,1,1,1.8,67,33
+25,350,Ctra. Castellón P.K. 231,21+,1,-19.5,-19.5,-19.5,0,0
+25,352,José Ramírez N.º 82,6-10,3,0,0,0.2,100,0
+25,352,José Ramírez N.º 82,0-2,2,1.8,1.1,2.4,50,50
+25,352,José Ramírez N.º 82,21+,1,-19.5,-19.5,-19.5,0,0
+25,352,José Ramírez N.º 82,3-5,2,0.8,0.4,1.1,100,0
+25,356,Ctra. Castellón / Pol. Ind. San Valero,6-10,3,0.5,-1.3,0.5,67,0
+25,356,Ctra. Castellón / Pol. Ind. San Valero,3-5,7,0.5,-0.3,0.8,86,14
+25,356,Ctra. Castellón / Pol. Ind. San Valero,21+,1,-20.5,-20.5,-20.5,0,0
+25,356,Ctra. Castellón / Pol. Ind. San Valero,0-2,1,-0.5,-0.5,-0.5,100,0
+25,599,Miguel Servet N.º 199,0-2,2,1.5,1.2,1.7,100,0
+25,599,Miguel Servet N.º 199,6-10,4,0.4,0,0.7,100,0
+25,599,Miguel Servet N.º 199,3-5,1,0.7,0.7,0.7,100,0
+25,632,P. De La Constitución N.º 11 / Plaza Aragón,3-5,3,-0.3,-1.1,1,67,33
+25,632,P. De La Constitución N.º 11 / Plaza Aragón,0-2,1,2,2,2,100,0
+25,632,P. De La Constitución N.º 11 / Plaza Aragón,6-10,3,-3,-5.8,-2,33,0
+25,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,0-2,1,1.4,1.4,1.4,100,0
+25,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,11-20,1,-7.5,-7.5,-7.5,0,0
+25,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,3,1,0.5,1.3,100,0
+25,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,6-10,1,-0.5,-0.5,-0.5,100,0
+25,743,P. Pamplona N.º 12,6-10,2,-0.3,-0.4,-0.2,100,0
+25,743,P. Pamplona N.º 12,3-5,2,-0.5,-0.5,-0.5,100,0
+25,743,P. Pamplona N.º 12,11-20,1,-9.5,-9.5,-9.5,0,0
+25,743,P. Pamplona N.º 12,0-2,1,1.5,1.5,1.5,100,0
+25,1249,P. Pamplona N.º 15 / Puerta Del Carmen,11-20,2,-3.8,-6.2,-1.4,50,0
+25,1249,P. Pamplona N.º 15 / Puerta Del Carmen,6-10,3,1.5,1,1.5,100,0
+25,1249,P. Pamplona N.º 15 / Puerta Del Carmen,0-2,1,3.5,3.5,3.5,0,100
+25,1249,P. Pamplona N.º 15 / Puerta Del Carmen,3-5,2,0.5,0.5,0.5,100,0
+25,1292,Cesáreo Alierta Nº. 83,6-10,5,1,-0.6,1,80,0
+25,1292,Cesáreo Alierta Nº. 83,3-5,5,2,1,2,80,20
+25,1292,Cesáreo Alierta Nº. 83,0-2,2,0.3,-0.4,0.9,100,0
+25,3018,Av. Cesáreo Alierta / 3er Cinturón,3-5,4,0,-0.8,0.4,100,0
+25,3018,Av. Cesáreo Alierta / 3er Cinturón,6-10,5,-0.5,-1.5,-0.5,80,0
+29,33,Av. Academia General Militar N.º 37,3-5,8,0.8,-0.4,1.3,88,13
+29,33,Av. Academia General Militar N.º 37,11-20,4,-2.5,-3.4,-2.5,0,0
+29,33,Av. Academia General Militar N.º 37,6-10,5,-3,-3,2,40,0
+29,36,Av. Academia General Militar / Maz (Dir. Centro),0-2,3,2,1.3,2.3,67,33
+29,36,Av. Academia General Militar / Maz (Dir. Centro),11-20,6,1.5,-0.5,2,83,17
+29,36,Av. Academia General Militar / Maz (Dir. Centro),6-10,6,2,2,2,83,17
+29,36,Av. Academia General Militar / Maz (Dir. Centro),3-5,11,1,0.3,1.5,91,9
+29,124,Av. De Los Pirineos / Colegio,6-10,4,1.5,0.8,1.6,100,0
+29,124,Av. De Los Pirineos / Colegio,3-5,2,1,0.5,1.5,100,0
+29,124,Av. De Los Pirineos / Colegio,0-2,1,0.5,0.5,0.5,100,0
+29,131,Av. De Los Pirineos / Valle Broto,3-5,2,1.5,0.5,2.5,50,50
+29,131,Av. De Los Pirineos / Valle Broto,0-2,2,1.3,0.6,1.9,50,50
+29,131,Av. De Los Pirineos / Valle Broto,11-20,1,1,1,1,100,0
+29,131,Av. De Los Pirineos / Valle Broto,6-10,1,4,4,4,0,100
+29,210,Av. Salvador Allende N.º 5,3-5,6,0,-0.4,0.8,100,0
+29,210,Av. Salvador Allende N.º 5,6-10,4,0.5,0.4,0.6,100,0
+29,212,Av. Salvador Allende N.º 67,6-10,3,0.5,0,1.3,100,0
+29,212,Av. Salvador Allende N.º 67,3-5,2,0.5,0,1,100,0
+29,212,Av. Salvador Allende N.º 67,0-2,3,0,-0.3,0.8,100,0
+29,215,Av. Salvador Allende N.º 85,3-5,3,1.5,0.5,1.5,100,0
+29,215,Av. Salvador Allende N.º 85,11-20,3,1,0.8,1.3,100,0
+29,215,Av. Salvador Allende N.º 85,6-10,3,0,-0.3,0.5,100,0
+29,216,Av. Salvador Allende N.º 107,3-5,6,0,-0.4,1.1,83,17
+29,216,Av. Salvador Allende N.º 107,11-20,2,-3.8,-3.9,-3.6,0,0
+29,216,Av. Salvador Allende N.º 107,6-10,2,-3.3,-3.6,-2.9,0,0
+29,219,Hospital Royo Villanova,11-20,1,1,1,1,100,0
+29,219,Hospital Royo Villanova,6-10,4,1,0.8,1.5,75,25
+29,219,Hospital Royo Villanova,3-5,2,1,1,1,100,0
+29,219,Hospital Royo Villanova,0-2,1,2,2,2,100,0
+29,284,Camino De Las Torres N.º 10,3-5,4,1.8,1,2.8,50,50
+29,284,Camino De Las Torres N.º 10,0-2,3,1,0.5,1.5,100,0
+29,284,Camino De Las Torres N.º 10,6-10,2,1.5,1.5,1.5,100,0
+29,346,Cristo Rey N.º 23,6-10,5,-0.5,-1,0.5,80,0
+29,346,Cristo Rey N.º 23,3-5,3,-0.5,-1,0.8,100,0
+29,346,Cristo Rey N.º 23,0-2,2,1.3,0.9,1.6,100,0
+29,347,Cristo Rey N.º 77,6-10,4,-1.5,-2.9,0.1,50,0
+29,347,Cristo Rey N.º 77,3-5,3,2,0.3,2,100,0
+29,365,Bernardo Ramazzini N.º 5,0-2,2,0.8,0.1,1.4,100,0
+29,365,Bernardo Ramazzini N.º 5,11-20,1,1,1,1,100,0
+29,365,Bernardo Ramazzini N.º 5,6-10,2,1.8,1.4,2.1,50,50
+29,365,Bernardo Ramazzini N.º 5,3-5,1,1,1,1,100,0
+29,528,Jesús Y María N.º 61,6-10,3,0.5,0.5,0.5,100,0
+29,528,Jesús Y María N.º 61,3-5,3,1.5,1.3,2.3,67,33
+29,528,Jesús Y María N.º 61,0-2,2,1,1,1,100,0
+29,528,Jesús Y María N.º 61,11-20,1,0,0,0,100,0
+29,529,Jesús Y María N.º 89,6-10,2,-1,-1.5,-0.5,100,0
+29,529,Jesús Y María N.º 89,3-5,2,0.5,0.5,0.5,100,0
+29,529,Jesús Y María N.º 89,0-2,1,0.5,0.5,0.5,100,0
+29,585,Miguel Servet N.º 28,0-2,1,4,4,4,0,100
+29,585,Miguel Servet N.º 28,6-10,3,0.5,0.5,0.8,100,0
+29,585,Miguel Servet N.º 28,3-5,4,1.5,1.4,1.6,100,0
+29,585,Miguel Servet N.º 28,11-20,1,-3,-3,-3,0,0
+29,659,P. Echegaray Y Caballero / Plaza Del Pilar,6-10,3,0,-0.5,0.8,100,0
+29,659,P. Echegaray Y Caballero / Plaza Del Pilar,0-2,1,1.5,1.5,1.5,100,0
+29,659,P. Echegaray Y Caballero / Plaza Del Pilar,3-5,1,-0.5,-0.5,-0.5,100,0
+29,745,Plaza San Miguel,6-10,4,0.3,-0.5,1,75,25
+29,745,Plaza San Miguel,3-5,3,1,1,1.3,100,0
+29,745,Plaza San Miguel,0-2,1,2,2,2,100,0
+29,811,Valle De Broto N.º 18 / Av. Salvador Allende,3-5,3,0,-0.5,0.5,100,0
+29,811,Valle De Broto N.º 18 / Av. Salvador Allende,6-10,2,1.3,1.1,1.4,100,0
+29,883,Camino De Los Molinos N.º 150,11-20,1,1.5,1.5,1.5,100,0
+29,883,Camino De Los Molinos N.º 150,6-10,2,2.5,2.5,2.5,0,100
+29,883,Camino De Los Molinos N.º 150,3-5,1,2.5,2.5,2.5,0,100
+29,883,Camino De Los Molinos N.º 150,0-2,1,1.5,1.5,1.5,100,0
+29,898,Camino De Los Molinos N.º 165,11-20,3,3.5,3,4,0,100
+29,898,Camino De Los Molinos N.º 165,6-10,3,2,1.8,2.5,67,33
+29,898,Camino De Los Molinos N.º 165,3-5,1,1.5,1.5,1.5,100,0
+29,898,Camino De Los Molinos N.º 165,0-2,1,1.5,1.5,1.5,100,0
+29,1203,Bernardo Ramazzini / Maz,0-2,1,0.5,0.5,0.5,100,0
+29,1203,Bernardo Ramazzini / Maz,11-20,1,1.5,1.5,1.5,100,0
+29,1203,Bernardo Ramazzini / Maz,6-10,2,1.8,1.6,1.9,100,0
+29,1203,Bernardo Ramazzini / Maz,3-5,2,1,0.8,1.3,100,0
+29,1247,Pso. Echegaray Y Caballero / Puente De Santiago,6-10,4,0.5,0.1,0.8,100,0
+29,1247,Pso. Echegaray Y Caballero / Puente De Santiago,3-5,2,0.8,0.4,1.1,100,0
+29,1247,Pso. Echegaray Y Caballero / Puente De Santiago,0-2,2,0.3,0.1,0.4,100,0
+29,1247,Pso. Echegaray Y Caballero / Puente De Santiago,11-20,2,-1,-1.3,-0.8,100,0
+29,3012,Av. Salvador Allende N.º 33,6-10,4,1,0.9,1.1,100,0
+29,3012,Av. Salvador Allende N.º 33,3-5,3,1.5,1,1.5,100,0
+29,3012,Av. Salvador Allende N.º 33,0-2,1,1,1,1,100,0
+29,3508,Av. Academia General Militar N.º 7,0-2,7,-0.5,-0.8,0.5,86,14
+29,3508,Av. Academia General Militar N.º 7,11-20,5,0,-4.5,0.5,60,0
+29,3508,Av. Academia General Militar N.º 7,6-10,6,1,0.3,1.8,83,0
+29,3508,Av. Academia General Militar N.º 7,3-5,5,0.5,-0.5,0.5,80,20
+30,632,P. De La Constitución N.º 11 / Plaza Aragón,6-10,2,3.3,2.1,4.4,50,50
+30,632,P. De La Constitución N.º 11 / Plaza Aragón,3-5,5,1,0.5,2,60,20
+30,632,P. De La Constitución N.º 11 / Plaza Aragón,0-2,1,5,5,5,0,100
+30,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,6-10,2,5.7,4,7.3,0,100
+30,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,3,3,1.3,6.3,33,67
+30,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,0-2,3,4,3,6,33,67
+32,152,Av. De Madrid N.º 29 / Aljafería,6-10,3,2,1.8,2.3,67,33
+32,152,Av. De Madrid N.º 29 / Aljafería,3-5,5,1.5,1.5,2,80,20
+32,152,Av. De Madrid N.º 29 / Aljafería,0-2,3,0.5,0.3,0.8,100,0
+32,632,P. De La Constitución N.º 11 / Plaza Aragón,3-5,3,0,-0.8,0.2,100,0
+32,632,P. De La Constitución N.º 11 / Plaza Aragón,6-10,2,-0.5,-1,0,100,0
+32,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,3,0,-0.1,1.3,67,33
+32,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,11-20,2,1.5,1.3,1.8,100,0
+32,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,6-10,3,2,1.3,2.5,67,33
+33,152,Av. De Madrid N.º 29 / Aljafería,0-2,4,0.5,-0.1,1,100,0
+33,152,Av. De Madrid N.º 29 / Aljafería,3-5,5,1,1,1,100,0
+33,152,Av. De Madrid N.º 29 / Aljafería,6-10,1,0.5,0.5,0.5,100,0
+33,167,Av. De Madrid N.º 158,6-10,1,-5.4,-5.4,-5.4,0,0
+33,167,Av. De Madrid N.º 158,3-5,4,0.3,-0.4,0.8,100,0
+33,167,Av. De Madrid N.º 158,0-2,1,2,2,2,100,0
+33,169,Av. De Madrid N.º 170,6-10,1,-4.4,-4.4,-4.4,0,0
+33,169,Av. De Madrid N.º 170,3-5,3,4,2.8,4.5,33,67
+33,169,Av. De Madrid N.º 170,0-2,2,1.8,1.6,1.9,100,0
+35,33,Av. Academia General Militar N.º 37,3-5,2,0.8,0.1,1.4,100,0
+35,33,Av. Academia General Militar N.º 37,6-10,5,1.5,0,2.5,40,40
+35,33,Av. Academia General Militar N.º 37,0-2,3,1,0.5,1.5,100,0
+35,33,Av. Academia General Militar N.º 37,11-20,1,-9,-9,-9,0,0
+35,36,Av. Academia General Militar / Maz (Dir. Centro),3-5,6,1.1,-0.5,1.8,83,17
+35,36,Av. Academia General Militar / Maz (Dir. Centro),6-10,6,0.8,-0.3,1,83,0
+35,36,Av. Academia General Militar / Maz (Dir. Centro),11-20,3,-8.5,-8.8,-3.8,33,0
+35,36,Av. Academia General Militar / Maz (Dir. Centro),0-2,1,-1,-1,-1,100,0
+35,209,Av. Ramón Sainz De Varanda / Colegio,3-5,3,0.5,0.5,0.8,100,0
+35,209,Av. Ramón Sainz De Varanda / Colegio,6-10,4,-1.5,-3.5,0.5,50,0
+35,209,Av. Ramón Sainz De Varanda / Colegio,21+,2,-10.3,-10.9,-9.6,0,0
+35,209,Av. Ramón Sainz De Varanda / Colegio,11-20,2,-7.3,-7.4,-7.1,0,0
+35,239,Av. San Juan Bosco / Hospital Clínico,3-5,4,3.8,0.5,6.6,50,50
+35,239,Av. San Juan Bosco / Hospital Clínico,6-10,1,2.5,2.5,2.5,0,100
+35,239,Av. San Juan Bosco / Hospital Clínico,0-2,1,4,4,4,0,100
+35,325,Condes De Aragón N.º 16,11-20,5,1,-3,2,40,20
+35,325,Condes De Aragón N.º 16,6-10,6,-2.9,-2.9,-0.4,33,0
+35,325,Condes De Aragón N.º 16,3-5,5,1,0.5,1,100,0
+35,325,Condes De Aragón N.º 16,21+,1,-7.5,-7.5,-7.5,0,0
+35,326,Condes De Aragón / Av. Juan Pablo Ii,11-20,4,-1.3,-4,1,50,0
+35,326,Condes De Aragón / Av. Juan Pablo Ii,6-10,4,1.5,0.9,1.5,100,0
+35,326,Condes De Aragón / Av. Juan Pablo Ii,3-5,4,1,0.3,1.6,100,0
+35,326,Condes De Aragón / Av. Juan Pablo Ii,0-2,3,1,0.3,1.8,67,33
+35,327,Condes De Aragón / Vía Hispanidad,11-20,6,-1,-4.4,2.4,17,33
+35,327,Condes De Aragón / Vía Hispanidad,6-10,5,0.5,-1.5,1.5,80,20
+35,327,Condes De Aragón / Vía Hispanidad,3-5,2,1.3,0.6,1.9,50,50
+35,327,Condes De Aragón / Vía Hispanidad,0-2,2,1.3,0.9,1.6,100,0
+35,327,Condes De Aragón / Vía Hispanidad,21+,1,-8.5,-8.5,-8.5,0,0
+35,505,Hernán Cortés N.º 6,0-2,4,1.3,1,1.5,100,0
+35,505,Hernán Cortés N.º 6,6-10,6,1.8,1.5,2.8,67,33
+35,505,Hernán Cortés N.º 6,3-5,5,2,0,2.5,60,40
+35,505,Hernán Cortés N.º 6,11-20,4,0,-1.2,1.1,100,0
+35,632,P. De La Constitución N.º 11 / Plaza Aragón,6-10,3,-2.5,-2.5,-1.3,33,0
+35,632,P. De La Constitución N.º 11 / Plaza Aragón,3-5,5,0.5,-0.5,0.5,100,0
+35,632,P. De La Constitución N.º 11 / Plaza Aragón,11-20,1,-4.5,-4.5,-4.5,0,0
+35,632,P. De La Constitución N.º 11 / Plaza Aragón,0-2,1,-0.5,-0.5,-0.5,100,0
+35,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,6-10,3,1,0.9,1.3,100,0
+35,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,4,1.3,0.9,1.9,75,25
+35,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,11-20,1,-0.5,-0.5,-0.5,100,0
+35,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,0-2,2,1,0.8,1.3,100,0
+35,698,P. De Teruel N.º 24,3-5,5,1.5,0.5,2.5,60,40
+35,698,P. De Teruel N.º 24,6-10,2,1.8,1.6,1.9,100,0
+35,698,P. De Teruel N.º 24,11-20,1,-1,-1,-1,100,0
+35,698,P. De Teruel N.º 24,0-2,1,0.5,0.5,0.5,100,0
+35,771,Av. San Juan De La Peña N.º 29,6-10,5,0.5,-1.5,1.5,80,0
+35,771,Av. San Juan De La Peña N.º 29,3-5,6,1.6,0.7,2,83,17
+35,771,Av. San Juan De La Peña N.º 29,0-2,2,0.8,0.4,1.1,100,0
+35,775,Av. San Juan De La Peña N.º 123,3-5,7,1.5,0.3,4.3,57,43
+35,775,Av. San Juan De La Peña N.º 123,0-2,5,1.5,1,1.5,80,20
+35,775,Av. San Juan De La Peña N.º 123,6-10,6,1,0.1,1.5,67,17
+35,777,Av. San Juan De La Peña N.º 167 / Del Somport,0-2,9,1.1,1,1.5,89,11
+35,777,Av. San Juan De La Peña N.º 167 / Del Somport,6-10,9,1,0.5,2,100,0
+35,777,Av. San Juan De La Peña N.º 167 / Del Somport,3-5,17,1.5,0.5,2,88,12
+35,777,Av. San Juan De La Peña N.º 167 / Del Somport,11-20,2,-2.5,-4.3,-0.8,50,0
+35,798,Sobrarbe N.º 3,6-10,4,-0.8,-3,3.4,25,25
+35,798,Sobrarbe N.º 3,3-5,3,5,1.5,7.5,33,67
+35,798,Sobrarbe N.º 3,0-2,3,4,3,5.3,33,67
+35,800,Sobrarbe N.º 55,3-5,3,2.5,1.5,4.3,33,67
+35,800,Sobrarbe N.º 55,0-2,2,1.3,1.1,1.4,100,0
+35,800,Sobrarbe N.º 55,6-10,1,1.5,1.5,1.5,100,0
+35,832,Edif. Seminario / Conservatorio,3-5,5,0.5,-1.5,1,100,0
+35,832,Edif. Seminario / Conservatorio,6-10,3,-1.5,-2.8,-1.3,67,0
+35,832,Edif. Seminario / Conservatorio,0-2,1,0.5,0.5,0.5,100,0
+35,832,Edif. Seminario / Conservatorio,21+,1,-10.5,-10.5,-10.5,0,0
+35,832,Edif. Seminario / Conservatorio,11-20,3,-6.5,-7.3,-6.3,0,0
+35,986,La Fragua N.º 15,3-5,7,1,0,1,100,0
+35,986,La Fragua N.º 15,6-10,4,0,-2,1.1,75,0
+35,986,La Fragua N.º 15,0-2,2,0.5,0.3,0.8,100,0
+35,986,La Fragua N.º 15,11-20,3,0.5,0.5,1,100,0
+35,993,La Fragua / Parque Tapices De Goya,6-10,5,1,-3.5,1.5,40,20
+35,993,La Fragua / Parque Tapices De Goya,3-5,5,-1,-1.5,-0.5,80,20
+35,993,La Fragua / Parque Tapices De Goya,21+,1,-9,-9,-9,0,0
+35,993,La Fragua / Parque Tapices De Goya,11-20,4,2.5,2,3,50,50
+35,3023,Av. San Juan De La Peña N.º 37,6-10,8,-0.2,-1.3,1.1,63,25
+35,3023,Av. San Juan De La Peña N.º 37,3-5,8,1.3,0.9,4.5,63,38
+35,3023,Av. San Juan De La Peña N.º 37,0-2,3,-0.5,-0.5,0.3,100,0
+35,3023,Av. San Juan De La Peña N.º 37,11-20,2,-4,-4.5,-3.5,0,0
+35,3502,Av. San Juan De La Peña N.º 94,6-10,2,-1,-1.8,-0.3,50,0
+35,3502,Av. San Juan De La Peña N.º 94,0-2,1,-0.5,-0.5,-0.5,100,0
+35,3502,Av. San Juan De La Peña N.º 94,3-5,1,1,1,1,100,0
+35,3507,Av.  Las Majas De Goya N.º 15,3-5,5,1,0.5,2,100,0
+35,3507,Av.  Las Majas De Goya N.º 15,6-10,3,2.5,-1.3,2.5,0,67
+35,3507,Av.  Las Majas De Goya N.º 15,11-20,4,3.5,2.8,4,25,75
+35,3508,Av. Academia General Militar N.º 7,3-5,6,0.5,0.5,0.5,83,17
+35,3508,Av. Academia General Militar N.º 7,0-2,3,1.5,1,1.5,100,0
+35,3508,Av. Academia General Militar N.º 7,11-20,3,-1,-3.5,0,67,0
+35,3508,Av. Academia General Militar N.º 7,6-10,1,2,2,2,100,0
+35,3509,Av. San Juan De La Peña N.º 181,3-5,5,1,1,1.5,100,0
+35,3509,Av. San Juan De La Peña N.º 181,0-2,3,1,0.5,1.3,100,0
+35,3509,Av. San Juan De La Peña N.º 181,11-20,1,-5,-5,-5,0,0
+35,3510,Av. San Juan De La Peña / J.L. Lacruz Berdejo,3-5,11,1.5,1.3,3.5,55,45
+35,3510,Av. San Juan De La Peña / J.L. Lacruz Berdejo,6-10,2,4,2.8,5.3,50,50
+35,3510,Av. San Juan De La Peña / J.L. Lacruz Berdejo,11-20,1,-6.5,-6.5,-6.5,0,0
+35,3511,Av. San Juan De La Peña / C.S. Picarral,3-5,6,1.8,0.8,2.4,67,33
+35,3511,Av. San Juan De La Peña / C.S. Picarral,6-10,6,1.8,1,4,50,50
+35,3511,Av. San Juan De La Peña / C.S. Picarral,0-2,4,2.5,0.4,4.6,50,50
+36,8,Miguel ángel Blanco N.º 53,3-5,4,0.5,0.5,1,75,25
+36,8,Miguel ángel Blanco N.º 53,6-10,3,1,0.8,1.8,67,33
+36,8,Miguel ángel Blanco N.º 53,0-2,5,0,0,1,100,0
+36,15,Camino De Juslibol,3-5,6,1.4,1.1,2.3,67,33
+36,15,Camino De Juslibol,6-10,8,0.8,0.5,1.3,100,0
+36,15,Camino De Juslibol,11-20,1,1,1,1,100,0
+36,15,Camino De Juslibol,0-2,4,1.3,0.8,1.9,75,25
+36,130,Avda. De Los Pirineos (Macanaz),6-10,4,-2.8,-5,-0.3,50,0
+36,130,Avda. De Los Pirineos (Macanaz),0-2,2,1.5,0.8,2.3,50,50
+36,130,Avda. De Los Pirineos (Macanaz),3-5,2,1.8,1.4,2.1,50,50
+36,152,Av. De Madrid N.º 29 / Aljafería,6-10,3,1,0.5,1.5,100,0
+36,152,Av. De Madrid N.º 29 / Aljafería,3-5,5,0.5,0.5,2,100,0
+36,152,Av. De Madrid N.º 29 / Aljafería,11-20,1,-1.5,-1.5,-1.5,100,0
+36,152,Av. De Madrid N.º 29 / Aljafería,0-2,2,1.5,1.5,1.5,100,0
+36,167,Av. De Madrid N.º 158,3-5,5,1.5,0.6,2,80,20
+36,167,Av. De Madrid N.º 158,0-2,1,1.5,1.5,1.5,100,0
+36,167,Av. De Madrid N.º 158,6-10,2,0.8,0.6,0.9,100,0
+36,169,Av. De Madrid N.º 170,6-10,4,0.8,0.1,1.8,75,25
+36,169,Av. De Madrid N.º 170,3-5,4,0.5,0,1.1,100,0
+36,169,Av. De Madrid N.º 170,0-2,2,0.8,0.1,1.4,100,0
+36,175,Av. De Madrid N.º 220 / Los Enlaces,6-10,4,1.1,0.2,2.3,75,25
+36,175,Av. De Madrid N.º 220 / Los Enlaces,3-5,5,1,1,2.5,60,40
+36,175,Av. De Madrid N.º 220 / Los Enlaces,0-2,1,1.2,1.2,1.2,100,0
+36,180,Av. De Madrid N.º 285 / Los Enlaces,6-10,4,0.3,-0.1,0.6,100,0
+36,180,Av. De Madrid N.º 285 / Los Enlaces,3-5,4,1.8,1.5,2.1,75,25
+36,180,Av. De Madrid N.º 285 / Los Enlaces,0-2,3,1,0.8,1.3,100,0
+36,182,Av. De Navarra N.º 1,3-5,6,0.5,-0.3,0.9,83,17
+36,182,Av. De Navarra N.º 1,11-20,1,-3.5,-3.5,-3.5,0,0
+36,182,Av. De Navarra N.º 1,6-10,5,-1.5,-2,0.5,100,0
+36,182,Av. De Navarra N.º 1,0-2,1,-0.5,-0.5,-0.5,100,0
+36,183,Av. De Navarra N.º 12,6-10,2,0,-0.3,0.3,100,0
+36,183,Av. De Navarra N.º 12,3-5,4,1,0.3,1.5,100,0
+36,183,Av. De Navarra N.º 12,0-2,4,0.3,-0.1,0.9,100,0
+36,184,Av. De Navarra N.º 30,6-10,2,0.8,0.4,1.1,100,0
+36,184,Av. De Navarra N.º 30,3-5,7,0.5,0,1.5,100,0
+36,185,Av. De Navarra N.º 33,3-5,4,0.8,0.5,1.3,100,0
+36,185,Av. De Navarra N.º 33,0-2,2,0,-0.5,0.5,100,0
+36,185,Av. De Navarra N.º 33,11-20,1,-2.5,-2.5,-2.5,0,0
+36,185,Av. De Navarra N.º 33,6-10,3,-0.5,-1.5,0.5,67,0
+36,186,Av. De Navarra N.º 71,11-20,1,-1.5,-1.5,-1.5,100,0
+36,186,Av. De Navarra N.º 71,6-10,2,0,-1,1,100,0
+36,186,Av. De Navarra N.º 71,3-5,4,1,0.9,1.1,100,0
+36,189,Av. De Navarra / Centro Cívico,11-20,1,1,1,1,100,0
+36,189,Av. De Navarra / Centro Cívico,6-10,2,0.8,0.4,1.1,100,0
+36,189,Av. De Navarra / Centro Cívico,3-5,2,1,0.3,1.8,50,50
+36,258,Av. Valdefierro N.º 1,3-5,7,1,0.5,1.5,86,14
+36,258,Av. Valdefierro N.º 1,6-10,3,1,0.5,1.8,67,33
+36,260,Av. Valdefierro N.º 43,3-5,6,0.5,0,1,83,17
+36,260,Av. Valdefierro N.º 43,6-10,2,1.5,1,2,50,50
+36,260,Av. Valdefierro N.º 43,0-2,2,2,1.5,2.5,50,50
+36,261,Av. Valdefierro N.º 27,3-5,7,0,0,1,86,14
+36,261,Av. Valdefierro N.º 27,0-2,2,1,1,1,100,0
+36,261,Av. Valdefierro N.º 27,6-10,3,0,0,1.3,67,33
+36,361,Av. M.Rodriguez Ayuso N.º 11,6-10,3,1,0.5,2,67,33
+36,361,Av. M.Rodriguez Ayuso N.º 11,3-5,5,1.5,0,2,80,20
+36,361,Av. M.Rodriguez Ayuso N.º 11,0-2,2,0.3,0.1,0.4,100,0
+36,362,Av. M.Rodriguez Ayuso N.º 44,0-2,3,0.5,0,1.5,67,33
+36,362,Av. M.Rodriguez Ayuso N.º 44,6-10,2,1.3,1.1,1.4,100,0
+36,362,Av. M.Rodriguez Ayuso N.º 44,3-5,2,2,2,2,100,0
+36,363,Av. M.Rodriguez Ayuso / Anillo Verde,3-5,3,-0.4,-0.7,1,67,33
+36,363,Av. M.Rodriguez Ayuso / Anillo Verde,6-10,2,-0.3,-1.6,1.1,0,50
+36,363,Av. M.Rodriguez Ayuso / Anillo Verde,0-2,2,1.3,0.6,1.9,50,50
+36,575,Mariano Baselga N.º 11,3-5,3,1,0.3,2.3,67,33
+36,575,Mariano Baselga N.º 11,11-20,2,-4.8,-6.1,-3.4,50,0
+36,575,Mariano Baselga N.º 11,6-10,3,0,-1,0.5,100,0
+36,575,Mariano Baselga N.º 11,0-2,2,-0.3,-0.9,0.4,100,0
+36,606,Monte Perdido / María Domínguez Remón,3-5,5,1.1,1,1.5,100,0
+36,606,Monte Perdido / María Domínguez Remón,0-2,3,0.5,0.3,0.8,100,0
+36,606,Monte Perdido / María Domínguez Remón,6-10,3,0.5,0.5,0.8,100,0
+36,607,Monte Perdido N.º 38 /J.L Lacruz,6-10,4,2.8,1,3.8,50,50
+36,607,Monte Perdido N.º 38 /J.L Lacruz,0-2,4,2.3,0.8,3.5,50,50
+36,607,Monte Perdido N.º 38 /J.L Lacruz,11-20,1,2.5,2.5,2.5,0,100
+36,607,Monte Perdido N.º 38 /J.L Lacruz,3-5,1,4,4,4,0,100
+36,627,Las Pleyades / Berenice,3-5,3,0.1,-0.2,0.6,100,0
+36,627,Las Pleyades / Berenice,0-2,1,-1,-1,-1,100,0
+36,627,Las Pleyades / Berenice,6-10,2,-1,-1.5,-0.5,100,0
+36,652,P. Echegaray Y Caballero N.º 12,6-10,4,0.8,0.4,1.3,100,0
+36,652,P. Echegaray Y Caballero N.º 12,3-5,4,0.5,-1,2.3,75,25
+36,652,P. Echegaray Y Caballero N.º 12,11-20,1,0.5,0.5,0.5,100,0
+36,653,P. Echegaray Y Caballero / Colegio,6-10,4,0.3,-0.5,1.3,100,0
+36,653,P. Echegaray Y Caballero / Colegio,3-5,2,1.5,1.3,1.8,100,0
+36,653,P. Echegaray Y Caballero / Colegio,0-2,2,1.5,1.3,1.8,100,0
+36,702,Pablo Neruda,0-2,1,2.1,2.1,2.1,0,100
+36,702,Pablo Neruda,6-10,2,1,1,1,100,0
+36,702,Pablo Neruda,3-5,4,0.8,0.3,1.3,100,0
+36,703,P. Echegaray Y Caballero Fte. R. Celma,3-5,5,0,-0.5,0.5,60,20
+36,703,P. Echegaray Y Caballero Fte. R. Celma,0-2,2,0.8,0.6,0.9,100,0
+36,703,P. Echegaray Y Caballero Fte. R. Celma,6-10,3,-1,-1.8,-0.3,67,0
+36,748,Francisca Millán Serrano / M.A Blanco,6-10,6,-1,-1,0.9,83,17
+36,748,Francisca Millán Serrano / M.A Blanco,0-2,1,0.5,0.5,0.5,100,0
+36,748,Francisca Millán Serrano / M.A Blanco,11-20,1,2,2,2,100,0
+36,748,Francisca Millán Serrano / M.A Blanco,3-5,2,1.5,0.5,2.5,50,50
+36,771,Av. San Juan De La Peña N.º 29,3-5,9,0.5,0,0.5,100,0
+36,771,Av. San Juan De La Peña N.º 29,0-2,3,0.5,0,0.5,100,0
+36,771,Av. San Juan De La Peña N.º 29,11-20,1,-6,-6,-6,0,0
+36,771,Av. San Juan De La Peña N.º 29,6-10,7,0,-0.4,0.3,100,0
+36,775,Av. San Juan De La Peña N.º 123,6-10,7,-0.3,-0.5,0,71,14
+36,775,Av. San Juan De La Peña N.º 123,3-5,9,1,0,1,100,0
+36,775,Av. San Juan De La Peña N.º 123,0-2,3,0.5,0,1.3,100,0
+36,796,Sixto Celorrio N.º 58,3-5,4,0.5,0.3,1.4,75,25
+36,796,Sixto Celorrio N.º 58,0-2,2,1.3,0.6,1.9,50,50
+36,796,Sixto Celorrio N.º 58,11-20,2,-4,-5.3,-2.8,50,0
+36,796,Sixto Celorrio N.º 58,6-10,2,0.5,0.3,0.8,100,0
+36,798,Sobrarbe N.º 3,6-10,6,0,-0.8,0.4,100,0
+36,798,Sobrarbe N.º 3,3-5,10,0.3,-0.4,1.4,80,20
+36,798,Sobrarbe N.º 3,0-2,5,2,1,2,80,20
+36,798,Sobrarbe N.º 3,11-20,2,-1.1,-1.5,-0.8,100,0
+36,800,Sobrarbe N.º 55,3-5,12,1,-0.3,1.5,92,8
+36,800,Sobrarbe N.º 55,6-10,5,-1.3,-1.5,-0.5,100,0
+36,800,Sobrarbe N.º 55,0-2,3,-0.5,-0.8,0,100,0
+36,800,Sobrarbe N.º 55,11-20,1,-1,-1,-1,100,0
+36,884,Monte Perdido N.º 4,3-5,4,3,2.1,3.3,25,75
+36,884,Monte Perdido N.º 4,0-2,2,2,1.8,2.3,50,50
+36,884,Monte Perdido N.º 4,6-10,3,3.5,0.8,3.8,33,67
+36,884,Monte Perdido N.º 4,11-20,1,2,2,2,100,0
+36,1147,Julián Sanz Ibáñez N.º 41,6-10,4,0.8,0.3,1.1,100,0
+36,1147,Julián Sanz Ibáñez N.º 41,3-5,4,1.3,0.6,1.8,75,25
+36,1148,Julián Sanz Ibáñez N.º 13,6-10,2,-0.3,-0.6,0.1,100,0
+36,1148,Julián Sanz Ibáñez N.º 13,0-2,2,1,1,1,100,0
+36,1148,Julián Sanz Ibáñez N.º 13,3-5,1,1.5,1.5,1.5,100,0
+36,1236,Plaza Europa,6-10,5,0.5,0.5,3,60,40
+36,1236,Plaza Europa,3-5,5,1.5,0.5,2,80,20
+36,1236,Plaza Europa,0-2,2,-0.3,-0.4,-0.1,100,0
+36,1236,Plaza Europa,11-20,1,0,0,0,100,0
+36,1245,P. Echegaray Y Caballero N.º 80 / Once,11-20,1,2,2,2,100,0
+36,1245,P. Echegaray Y Caballero N.º 80 / Once,6-10,6,0.8,-0.6,1,100,0
+36,1245,P. Echegaray Y Caballero N.º 80 / Once,3-5,2,0.3,-0.4,0.9,100,0
+36,1245,P. Echegaray Y Caballero N.º 80 / Once,0-2,2,-0.3,-0.4,-0.1,100,0
+36,1247,Pso. Echegaray Y Caballero / Puente De Santiago,6-10,2,1.5,1.3,1.8,100,0
+36,1247,Pso. Echegaray Y Caballero / Puente De Santiago,3-5,4,0.8,0.5,1.1,100,0
+36,1247,Pso. Echegaray Y Caballero / Puente De Santiago,0-2,1,0.5,0.5,0.5,100,0
+36,1276,Diputados / Aljafería,6-10,2,3.3,1.6,4.9,50,50
+36,1276,Diputados / Aljafería,0-2,4,1.8,1,3.3,75,25
+36,1276,Diputados / Aljafería,3-5,1,6,6,6,0,100
+36,1286,Av. Manuel Rodríguez Ayuso / Supermercado,6-10,4,1,-0.1,2.5,75,25
+36,1286,Av. Manuel Rodríguez Ayuso / Supermercado,3-5,6,0.3,0,0.9,100,0
+36,1288,Valle De Oza 2,3-5,3,0.5,-0.3,0.8,100,0
+36,1288,Valle De Oza 2,0-2,2,0.3,-0.4,0.9,100,0
+36,1288,Valle De Oza 2,11-20,1,-2,-2,-2,100,0
+36,1288,Valle De Oza 2,6-10,2,-2.8,-4.1,-1.4,50,0
+36,1306,Orquídea,3-5,4,1.3,0.7,1.9,75,25
+36,1306,Orquídea,0-2,3,0,0,0,100,0
+36,1306,Orquídea,6-10,3,2.5,1,3,33,67
+36,1306,Orquídea,11-20,1,1.5,1.5,1.5,100,0
+36,3023,Av. San Juan De La Peña N.º 37,3-5,8,0.3,-0.1,0.6,100,0
+36,3023,Av. San Juan De La Peña N.º 37,11-20,2,-3,-4.8,-1.3,50,0
+36,3023,Av. San Juan De La Peña N.º 37,0-2,4,0,0,0.5,100,0
+36,3023,Av. San Juan De La Peña N.º 37,6-10,8,0,-0.7,0.5,100,0
+36,3035,Plaza Europa,3-5,5,0.5,0.5,0.5,80,20
+36,3035,Plaza Europa,6-10,2,1,0.8,1.3,100,0
+36,3035,Plaza Europa,0-2,2,2.5,2,3,50,50
+36,3042,Rioja / Parque Castillo Palomar,0-2,3,1.6,0.3,2,67,33
+36,3042,Rioja / Parque Castillo Palomar,11-20,1,1.5,1.5,1.5,100,0
+36,3042,Rioja / Parque Castillo Palomar,6-10,5,1.5,-0.5,2.5,60,40
+36,3042,Rioja / Parque Castillo Palomar,3-5,1,0.5,0.5,0.5,100,0
+36,3047,Rioja N.º 22,6-10,2,0,-1,1,100,0
+36,3047,Rioja N.º 22,3-5,2,1,0.5,1.5,100,0
+36,3047,Rioja N.º 22,0-2,2,0.8,0.4,1.1,100,0
+36,3501,Valle De Broto N.º 9,0-2,4,1.3,1,2.5,75,25
+36,3501,Valle De Broto N.º 9,3-5,4,3.5,0.8,5.9,50,50
+36,3501,Valle De Broto N.º 9,11-20,1,3.5,3.5,3.5,0,100
+36,3502,Av. San Juan De La Peña N.º 94,3-5,5,0,0,0.5,80,20
+36,3502,Av. San Juan De La Peña N.º 94,11-20,1,-0.5,-0.5,-0.5,100,0
+36,3502,Av. San Juan De La Peña N.º 94,6-10,1,1,1,1,100,0
+36,3502,Av. San Juan De La Peña N.º 94,0-2,1,1,1,1,100,0
+36,3510,Av. San Juan De La Peña / J.L. Lacruz Berdejo,6-10,7,0.5,-0.5,0.8,71,14
+36,3510,Av. San Juan De La Peña / J.L. Lacruz Berdejo,3-5,7,0.2,0,0.8,100,0
+36,3510,Av. San Juan De La Peña / J.L. Lacruz Berdejo,0-2,3,0,-0.3,1,100,0
+36,3511,Av. San Juan De La Peña / C.S. Picarral,6-10,6,-0.4,-0.5,-0.1,83,0
+36,3511,Av. San Juan De La Peña / C.S. Picarral,3-5,9,0,0,1.5,89,11
+36,3511,Av. San Juan De La Peña / C.S. Picarral,0-2,4,0.8,0.4,1.4,75,25
+36,3535,Tulipán N.º 79,6-10,6,1,0.6,1.4,100,0
+36,3535,Tulipán N.º 79,3-5,6,1.3,1,1.5,100,0
+36,3535,Tulipán N.º 79,0-2,1,1,1,1,100,0
+36,3537,Aldebarán N.º 60,6-10,6,-0.5,-0.9,1,83,17
+36,3537,Aldebarán N.º 60,0-2,2,0.8,0.6,0.9,100,0
+36,3537,Aldebarán N.º 60,3-5,1,1.5,1.5,1.5,100,0
+36,3537,Aldebarán N.º 60,11-20,1,1.5,1.5,1.5,100,0
+36,3539,Vía Láctea / Torre Pajaritos,0-2,4,2,1.5,2.1,75,25
+36,3539,Vía Láctea / Torre Pajaritos,6-10,3,2,1.8,2.3,67,33
+36,3539,Vía Láctea / Torre Pajaritos,3-5,3,3,2.3,3,33,67
+38,8,Miguel ángel Blanco N.º 53,3-5,4,0.5,0.5,1,75,25
+38,8,Miguel ángel Blanco N.º 53,6-10,2,1.3,0.6,1.9,50,50
+38,8,Miguel ángel Blanco N.º 53,0-2,2,0.5,0,1,100,0
+38,258,Av. Valdefierro N.º 1,6-10,3,0.5,0,1.3,100,0
+38,258,Av. Valdefierro N.º 1,3-5,4,-0.5,-0.8,0.3,75,25
+38,258,Av. Valdefierro N.º 1,0-2,3,-0.5,-0.5,-0.3,100,0
+38,260,Av. Valdefierro N.º 43,6-10,2,1.5,1,2,50,50
+38,260,Av. Valdefierro N.º 43,3-5,4,0.5,0.5,1,75,25
+38,260,Av. Valdefierro N.º 43,0-2,3,0,-0.3,1,100,0
+38,261,Av. Valdefierro N.º 27,6-10,2,1.3,1.1,1.4,100,0
+38,261,Av. Valdefierro N.º 27,3-5,5,1.5,0,1.5,100,0
+38,261,Av. Valdefierro N.º 27,0-2,2,0.5,0.5,0.5,100,0
+38,505,Hernán Cortés N.º 6,3-5,11,0.5,-1,3.8,55,36
+38,505,Hernán Cortés N.º 6,6-10,4,0.5,0,1.8,75,25
+38,505,Hernán Cortés N.º 6,0-2,3,1.5,1.1,2.3,67,33
+38,585,Miguel Servet N.º 28,3-5,5,2,-1,2.5,60,40
+38,585,Miguel Servet N.º 28,0-2,2,1,0.3,1.8,50,50
+38,585,Miguel Servet N.º 28,6-10,1,-1.5,-1.5,-1.5,100,0
+38,599,Miguel Servet N.º 199,6-10,3,1,0.8,1.3,100,0
+38,599,Miguel Servet N.º 199,3-5,5,1,1,1,100,0
+38,599,Miguel Servet N.º 199,0-2,3,0.5,0.3,0.5,100,0
+38,627,Las Pleyades / Berenice,3-5,5,2.5,1.5,5,40,60
+38,627,Las Pleyades / Berenice,0-2,1,0.5,0.5,0.5,100,0
+38,632,P. De La Constitución N.º 11 / Plaza Aragón,6-10,3,-0.5,-3.5,0.5,67,0
+38,632,P. De La Constitución N.º 11 / Plaza Aragón,3-5,5,0,0,1,100,0
+38,632,P. De La Constitución N.º 11 / Plaza Aragón,0-2,1,0,0,0,100,0
+38,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,6-10,4,-0.7,-2.3,0,75,0
+38,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,4,0.6,-0.3,1.7,75,25
+38,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,0-2,1,0.5,0.5,0.5,100,0
+38,698,P. De Teruel N.º 24,3-5,11,0.5,-1,2.5,64,27
+38,698,P. De Teruel N.º 24,6-10,4,1.8,-2,5,25,50
+38,698,P. De Teruel N.º 24,0-2,2,1.6,1.3,1.9,50,50
+38,1079,Hernán Cortés N.º 9,11-20,1,-3.5,-3.5,-3.5,0,0
+38,1079,Hernán Cortés N.º 9,3-5,4,1.3,0.9,1.6,100,0
+38,1079,Hernán Cortés N.º 9,6-10,1,0,0,0,100,0
+38,3018,Av. Cesáreo Alierta / 3er Cinturón,0-2,5,1,-0.5,1,100,0
+38,3018,Av. Cesáreo Alierta / 3er Cinturón,3-5,4,1.5,0.9,2,100,0
+38,3018,Av. Cesáreo Alierta / 3er Cinturón,6-10,3,0,-3.5,0.5,67,0
+38,3539,Vía Láctea / Torre Pajaritos,3-5,5,1.5,1,2.5,60,40
+38,3539,Vía Láctea / Torre Pajaritos,0-2,1,0.5,0.5,0.5,100,0
+39,585,Miguel Servet N.º 28,0-2,4,0.3,-0.8,1,100,0
+39,585,Miguel Servet N.º 28,3-5,5,0,0,1.5,80,20
+39,585,Miguel Servet N.º 28,6-10,1,1.5,1.5,1.5,100,0
+39,745,Plaza San Miguel,3-5,5,1,-0.5,2,80,20
+39,745,Plaza San Miguel,0-2,2,1.8,1.6,1.9,100,0
+40,585,Miguel Servet N.º 28,3-5,7,1,-1.5,1.3,86,14
+40,585,Miguel Servet N.º 28,6-10,2,0.5,-0.3,1.3,100,0
+40,585,Miguel Servet N.º 28,0-2,2,-0.8,-0.9,-0.6,100,0
+40,632,P. De La Constitución N.º 11 / Plaza Aragón,3-5,4,0.8,0.3,1,100,0
+40,632,P. De La Constitución N.º 11 / Plaza Aragón,6-10,3,-0.5,-0.5,-0.3,100,0
+40,632,P. De La Constitución N.º 11 / Plaza Aragón,0-2,2,0.8,0.4,1.1,100,0
+40,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,0-2,2,0.7,0.6,0.8,100,0
+40,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,6-10,2,0,-0.3,0.3,100,0
+40,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,5,0.5,0.5,0.5,100,0
+41,113,Av. De La Ilustración N.º 21,11-20,1,0.5,0.5,0.5,100,0
+41,113,Av. De La Ilustración N.º 21,6-10,2,0.5,0.3,0.8,100,0
+41,113,Av. De La Ilustración N.º 21,3-5,1,1,1,1,100,0
+41,113,Av. De La Ilustración N.º 21,0-2,1,0.5,0.5,0.5,100,0
+41,114,Av. De La Ilustración / Depósito,11-20,1,2,2,2,100,0
+41,114,Av. De La Ilustración / Depósito,6-10,2,3,2.8,3.3,0,100
+41,114,Av. De La Ilustración / Depósito,3-5,1,3.5,3.5,3.5,0,100
+41,114,Av. De La Ilustración / Depósito,0-2,2,3.3,2.6,3.9,50,50
+41,116,Av. De La Ilustración / De La Mesta,11-20,2,0.8,0.1,1.4,100,0
+41,116,Av. De La Ilustración / De La Mesta,6-10,2,1,0.8,1.3,100,0
+41,116,Av. De La Ilustración / De La Mesta,3-5,2,1,0.8,1.3,100,0
+41,117,Av. De La Ilustración / Ibón,6-10,2,0.3,0.1,0.4,100,0
+41,117,Av. De La Ilustración / Ibón,3-5,1,1.5,1.5,1.5,100,0
+41,117,Av. De La Ilustración / Ibón,0-2,1,1,1,1,100,0
+41,118,Av. De La Ilustración / Iglesia,6-10,2,1.4,1,1.7,50,50
+41,118,Av. De La Ilustración / Iglesia,3-5,1,3.1,3.1,3.1,0,100
+41,118,Av. De La Ilustración / Iglesia,0-2,1,2.1,2.1,2.1,0,100
+41,119,Av. De La Ilustración / Supermercado,11-20,1,1.5,1.5,1.5,100,0
+41,119,Av. De La Ilustración / Supermercado,6-10,2,2,1.5,2.5,50,50
+41,119,Av. De La Ilustración / Supermercado,3-5,1,2.5,2.5,2.5,0,100
+41,119,Av. De La Ilustración / Supermercado,0-2,1,2,2,2,100,0
+41,135,Av. Gómez Laguna N.º 25,6-10,1,-1.1,-1.1,-1.1,100,0
+41,135,Av. Gómez Laguna N.º 25,3-5,1,1.5,1.5,1.5,100,0
+41,135,Av. Gómez Laguna N.º 25,0-2,1,1.5,1.5,1.5,100,0
+41,135,Av. Gómez Laguna N.º 25,21+,2,-16.5,-16.5,-16.5,0,0
+41,135,Av. Gómez Laguna N.º 25,11-20,1,-14.5,-14.5,-14.5,0,0
+41,139,Av. Gómez Laguna N.º 49,3-5,1,-1,-1,-1,100,0
+41,139,Av. Gómez Laguna N.º 49,21+,1,-16.5,-16.5,-16.5,0,0
+41,139,Av. Gómez Laguna N.º 49,11-20,2,-15.5,-16,-15,0,0
+41,239,Av. San Juan Bosco / Hospital Clínico,6-10,2,1.1,1.1,1.2,100,0
+41,239,Av. San Juan Bosco / Hospital Clínico,3-5,1,1.5,1.5,1.5,100,0
+41,239,Av. San Juan Bosco / Hospital Clínico,0-2,1,-1,-1,-1,100,0
+41,239,Av. San Juan Bosco / Hospital Clínico,21+,2,-17,-17,-17,0,0
+41,239,Av. San Juan Bosco / Hospital Clínico,11-20,1,-15,-15,-15,0,0
+41,348,Martín Díez De Aux N.º 4,11-20,1,-0.5,-0.5,-0.5,100,0
+41,348,Martín Díez De Aux N.º 4,6-10,4,1,0.3,1.6,100,0
+41,348,Martín Díez De Aux N.º 4,3-5,1,0.5,0.5,0.5,100,0
+41,466,Av. De La Ilustración N.º 37,21+,1,-0.5,-0.5,-0.5,100,0
+41,466,Av. De La Ilustración N.º 37,11-20,4,0.5,-0.1,1.1,100,0
+41,466,Av. De La Ilustración N.º 37,6-10,2,1.8,1.4,2.1,50,50
+41,466,Av. De La Ilustración N.º 37,3-5,1,0,0,0,100,0
+41,466,Av. De La Ilustración N.º 37,0-2,1,0.5,0.5,0.5,100,0
+41,892,De La Mesta / Martín Díez De Aux,11-20,2,0,-0.3,0.3,100,0
+41,892,De La Mesta / Martín Díez De Aux,6-10,3,-0.5,-0.8,-0.5,100,0
+41,892,De La Mesta / Martín Díez De Aux,3-5,1,0,0,0,100,0
+41,996,P.I Tchaikovsky / G.F.Haendel,11-20,4,0,0,0.5,100,0
+41,996,P.I Tchaikovsky / G.F.Haendel,6-10,1,1,1,1,100,0
+41,996,P.I Tchaikovsky / G.F.Haendel,3-5,2,1.5,1,2,50,50
+41,996,P.I Tchaikovsky / G.F.Haendel,0-2,1,0.5,0.5,0.5,100,0
+41,997,De La Mesta / Avenida De La Ilustración,11-20,4,0,-0.5,1,75,25
+41,997,De La Mesta / Avenida De La Ilustración,6-10,2,1.8,1.6,1.9,100,0
+41,997,De La Mesta / Avenida De La Ilustración,3-5,3,0.5,-0.5,0.5,100,0
+41,1036,Johan Sebastian Bach / Clínica Montecanal,11-20,3,-3,-4,-1.1,33,0
+41,1036,Johan Sebastian Bach / Clínica Montecanal,6-10,3,-3.5,-3.8,-1,33,0
+41,1036,Johan Sebastian Bach / Clínica Montecanal,3-5,4,0.3,-0.4,1.4,75,25
+41,1037,Johan Sebastian Bach N.º 65,11-20,4,-2.8,-5.8,0,50,0
+41,1037,Johan Sebastian Bach N.º 65,6-10,4,-1.5,-3.3,0.5,50,0
+41,1037,Johan Sebastian Bach N.º 65,3-5,2,-0.3,-0.4,-0.1,100,0
+41,1038,Johan Sebastian Bach N.º 53,11-20,2,1,1,1,100,0
+41,1038,Johan Sebastian Bach N.º 53,6-10,3,1,1,2,67,33
+41,1038,Johan Sebastian Bach N.º 53,3-5,1,2,2,2,100,0
+41,1038,Johan Sebastian Bach N.º 53,0-2,1,1,1,1,100,0
+41,1039,Johan Sebastian Bach N.º 25 / Supermercado,11-20,2,1,1,1,100,0
+41,1039,Johan Sebastian Bach N.º 25 / Supermercado,6-10,3,1.5,1,2.3,67,33
+41,1039,Johan Sebastian Bach N.º 25 / Supermercado,3-5,1,2,2,2,100,0
+41,1039,Johan Sebastian Bach N.º 25 / Supermercado,0-2,1,0,0,0,100,0
+41,1069,Av. Gómez Laguna / Hospital,0-2,1,-0.2,-0.2,-0.2,100,0
+41,1070,Av. Gómez Laguna / Depósitos,3-5,2,-0.8,-0.9,-0.8,100,0
+41,1079,Hernán Cortés N.º 9,3-5,3,1,0.8,1.5,100,0
+41,1079,Hernán Cortés N.º 9,11-20,1,-3,-3,-3,0,0
+41,1079,Hernán Cortés N.º 9,6-10,1,-1,-1,-1,100,0
+41,1157,Av. Gómez Laguna / Cooperativa Taxi,3-5,1,0.8,0.8,0.8,100,0
+41,1191,Av. De La Ilustración / Glorieta Santiago Loren,11-20,3,-3.5,-3.5,-2.5,33,0
+41,1191,Av. De La Ilustración / Glorieta Santiago Loren,6-10,2,-2.5,-3,-2,50,0
+41,1191,Av. De La Ilustración / Glorieta Santiago Loren,3-5,2,0,-1,1,100,0
+41,1191,Av. De La Ilustración / Glorieta Santiago Loren,0-2,1,2,2,2,100,0
+41,1274,Hernán Cortés N.º 10,6-10,5,1,0,1.5,100,0
+41,1274,Hernán Cortés N.º 10,11-20,1,0.5,0.5,0.5,100,0
+41,1274,Hernán Cortés N.º 10,3-5,1,0.5,0.5,0.5,100,0
+42,182,Av. De Navarra N.º 1,3-5,5,1.5,1.5,4,60,40
+42,182,Av. De Navarra N.º 1,6-10,2,2.5,1.5,3.5,50,50
+42,182,Av. De Navarra N.º 1,0-2,2,2.8,2.1,3.4,50,50
+42,185,Av. De Navarra N.º 33,6-10,3,0,-0.8,0.3,100,0
+42,185,Av. De Navarra N.º 33,3-5,5,-1,-1.5,1,80,20
+42,185,Av. De Navarra N.º 33,0-2,3,0,0,1,100,0
+42,186,Av. De Navarra N.º 71,6-10,2,0,-0.5,0.5,100,0
+42,186,Av. De Navarra N.º 71,3-5,6,0.8,-0.3,1.4,83,0
+42,186,Av. De Navarra N.º 71,0-2,1,0.5,0.5,0.5,100,0
+42,189,Av. De Navarra / Centro Cívico,0-2,2,1.1,1,1.1,100,0
+42,189,Av. De Navarra / Centro Cívico,3-5,4,1,0.9,1,100,0
+42,189,Av. De Navarra / Centro Cívico,6-10,2,-1,-1,-1,100,0
+42,209,Av. Ramón Sainz De Varanda / Colegio,6-10,3,0.5,0,1.3,100,0
+42,209,Av. Ramón Sainz De Varanda / Colegio,3-5,5,0.5,0.5,0.5,100,0
+42,209,Av. Ramón Sainz De Varanda / Colegio,0-2,2,0.5,0.3,0.8,100,0
+42,325,Condes De Aragón N.º 16,6-10,3,1.5,1.5,1.8,100,0
+42,325,Condes De Aragón N.º 16,3-5,3,2,1.3,2.8,67,33
+42,325,Condes De Aragón N.º 16,11-20,1,0.5,0.5,0.5,100,0
+42,325,Condes De Aragón N.º 16,0-2,1,0,0,0,100,0
+42,326,Condes De Aragón / Av. Juan Pablo Ii,0-2,1,1.5,1.5,1.5,100,0
+42,326,Condes De Aragón / Av. Juan Pablo Ii,11-20,1,0,0,0,100,0
+42,326,Condes De Aragón / Av. Juan Pablo Ii,6-10,2,0,-0.8,0.8,100,0
+42,326,Condes De Aragón / Av. Juan Pablo Ii,3-5,2,0.8,-0.4,1.9,50,50
+42,327,Condes De Aragón / Vía Hispanidad,3-5,3,1,0,1.8,67,33
+42,327,Condes De Aragón / Vía Hispanidad,11-20,2,-7,-9.8,-4.3,50,0
+42,327,Condes De Aragón / Vía Hispanidad,6-10,4,-0.3,-0.8,0.1,100,0
+42,327,Condes De Aragón / Vía Hispanidad,0-2,1,-1,-1,-1,100,0
+42,832,Edif. Seminario / Conservatorio,6-10,3,1,0.5,1.3,100,0
+42,832,Edif. Seminario / Conservatorio,3-5,5,1,1,1.1,100,0
+42,832,Edif. Seminario / Conservatorio,0-2,2,-0.3,-0.4,-0.1,100,0
+42,3042,Rioja / Parque Castillo Palomar,3-5,5,1.5,1.5,1.5,100,0
+42,3042,Rioja / Parque Castillo Palomar,0-2,3,0.5,0,1.3,100,0
+42,3042,Rioja / Parque Castillo Palomar,6-10,2,0,-0.3,0.3,100,0
+42,3047,Rioja N.º 22,6-10,4,1.5,-0.9,2,75,0
+42,3047,Rioja N.º 22,3-5,3,1.5,0.8,2.8,67,33
+42,3047,Rioja N.º 22,0-2,2,1.5,1,2,50,50
+43,3076,María Zambrano N.º 32 / Centro Comercial,6-10,7,2,1.5,2.3,71,29
+43,3076,María Zambrano N.º 32 / Centro Comercial,3-5,8,1.5,1.3,1.8,100,0
+43,3076,María Zambrano N.º 32 / Centro Comercial,0-2,3,1,0.8,1.3,100,0
+43,3076,María Zambrano N.º 32 / Centro Comercial,11-20,5,0.5,-0.5,0.5,100,0
+44,212,Av. Salvador Allende N.º 67,6-10,3,3,1.3,3.3,33,67
+44,212,Av. Salvador Allende N.º 67,3-5,3,2,1.3,2.8,67,33
+44,212,Av. Salvador Allende N.º 67,0-2,2,3.3,2.6,3.9,50,50
+44,215,Av. Salvador Allende N.º 85,6-10,4,1,0.8,1.5,75,25
+44,215,Av. Salvador Allende N.º 85,3-5,3,0.5,0.3,1,100,0
+44,215,Av. Salvador Allende N.º 85,0-2,1,2,2,2,100,0
+44,216,Av. Salvador Allende N.º 107,6-10,3,0.5,0.5,1.5,67,33
+44,216,Av. Salvador Allende N.º 107,3-5,2,3,3,3,0,100
+44,216,Av. Salvador Allende N.º 107,0-2,1,0.5,0.5,0.5,100,0
+44,616,Pablo Ruiz Picasso N.º 35,6-10,3,1.5,1.5,2.1,67,33
+44,616,Pablo Ruiz Picasso N.º 35,3-5,1,1.5,1.5,1.5,100,0
+44,616,Pablo Ruiz Picasso N.º 35,0-2,1,1.5,1.5,1.5,100,0
+44,616,Pablo Ruiz Picasso N.º 35,11-20,1,-13,-13,-13,0,0
+50,212,Av. Salvador Allende N.º 67,21+,1,0,0,0,100,0
+50,212,Av. Salvador Allende N.º 67,11-20,4,0.8,0.5,1.4,75,25
+50,212,Av. Salvador Allende N.º 67,6-10,2,0,-0.3,0.3,100,0
+50,212,Av. Salvador Allende N.º 67,3-5,1,0,0,0,100,0
+50,212,Av. Salvador Allende N.º 67,0-2,1,1,1,1,100,0
+50,215,Av. Salvador Allende N.º 85,11-20,2,0.5,0.3,0.8,100,0
+50,215,Av. Salvador Allende N.º 85,6-10,2,-0.3,-0.4,-0.1,100,0
+50,215,Av. Salvador Allende N.º 85,3-5,2,-0.3,-0.4,-0.1,100,0
+50,216,Av. Salvador Allende N.º 107,11-20,4,0.8,0.5,1.5,75,25
+50,216,Av. Salvador Allende N.º 107,6-10,2,0,0,0,100,0
+50,216,Av. Salvador Allende N.º 107,3-5,2,-0.3,-0.4,-0.1,100,0
+50,346,Cristo Rey N.º 23,11-20,1,2,2,2,100,0
+50,346,Cristo Rey N.º 23,6-10,3,1.5,1.3,1.5,100,0
+50,346,Cristo Rey N.º 23,3-5,1,1.5,1.5,1.5,100,0
+50,347,Cristo Rey N.º 77,11-20,2,1.3,1.1,1.4,100,0
+50,347,Cristo Rey N.º 77,6-10,2,1.8,1.6,1.9,100,0
+50,347,Cristo Rey N.º 77,3-5,1,1,1,1,100,0
+50,347,Cristo Rey N.º 77,0-2,1,1,1,1,100,0
+50,528,Jesús Y María N.º 61,11-20,1,1,1,1,100,0
+50,528,Jesús Y María N.º 61,6-10,2,1,0.8,1.3,100,0
+50,528,Jesús Y María N.º 61,3-5,2,0.8,0.6,0.9,100,0
+50,529,Jesús Y María N.º 89,11-20,1,0.5,0.5,0.5,100,0
+50,529,Jesús Y María N.º 89,6-10,2,1,1,1,100,0
+50,529,Jesús Y María N.º 89,3-5,1,0.5,0.5,0.5,100,0
+50,529,Jesús Y María N.º 89,0-2,1,1,1,1,100,0
+50,616,Pablo Ruiz Picasso N.º 35,6-10,1,-1.5,-1.5,-1.5,100,0
+50,616,Pablo Ruiz Picasso N.º 35,0-2,2,0.5,0,1,100,0
+50,883,Camino De Los Molinos N.º 150,11-20,2,1.8,1.6,1.9,100,0
+50,883,Camino De Los Molinos N.º 150,6-10,2,1.3,1.1,1.4,100,0
+50,883,Camino De Los Molinos N.º 150,3-5,2,1,1,1,100,0
+50,898,Camino De Los Molinos N.º 165,11-20,2,1.8,1.6,1.9,100,0
+50,898,Camino De Los Molinos N.º 165,6-10,2,1.3,1.1,1.4,100,0
+50,898,Camino De Los Molinos N.º 165,3-5,2,1.5,1.5,1.5,100,0
+50,898,Camino De Los Molinos N.º 165,0-2,1,0.5,0.5,0.5,100,0
+50,3076,María Zambrano N.º 32 / Centro Comercial,0-2,6,0.3,0.1,0.9,83,17
+50,3076,María Zambrano N.º 32 / Centro Comercial,6-10,5,-1,-1.5,1,80,0
+50,3076,María Zambrano N.º 32 / Centro Comercial,3-5,5,1,0,1,100,0
+50,3076,María Zambrano N.º 32 / Centro Comercial,11-20,2,-3.3,-4.1,-2.4,50,0
+51,96,Av. Cesáreo Alierta N.º 11,0-2,2,0.9,0.9,1,100,0
+51,96,Av. Cesáreo Alierta N.º 11,21+,1,-10.5,-10.5,-10.5,0,0
+51,96,Av. Cesáreo Alierta N.º 11,6-10,5,0.5,0,1.5,100,0
+51,96,Av. Cesáreo Alierta N.º 11,3-5,2,0.3,0.1,0.4,100,0
+51,97,Av. Cesáreo Alierta N.º 27,21+,1,-10.5,-10.5,-10.5,0,0
+51,97,Av. Cesáreo Alierta N.º 27,11-20,2,-5.8,-8.1,-3.4,50,0
+51,97,Av. Cesáreo Alierta N.º 27,6-10,3,-0.5,-0.8,0.5,100,0
+51,97,Av. Cesáreo Alierta N.º 27,3-5,3,-1,-1.3,0.3,100,0
+51,97,Av. Cesáreo Alierta N.º 27,0-2,1,-1,-1,-1,100,0
+51,98,Av. Cesáreo Alierta N.º 55,21+,1,-9.5,-9.5,-9.5,0,0
+51,98,Av. Cesáreo Alierta N.º 55,11-20,2,-8.5,-8.5,-8.5,0,0
+51,98,Av. Cesáreo Alierta N.º 55,3-5,4,0.5,0.4,1,75,25
+51,98,Av. Cesáreo Alierta N.º 55,6-10,2,0,0,0,100,0
+51,98,Av. Cesáreo Alierta N.º 55,0-2,1,-0.5,-0.5,-0.5,100,0
+51,100,Av. Cesáreo Alierta N.º 117,11-20,3,-9.5,-9.8,-9.5,0,0
+51,100,Av. Cesáreo Alierta N.º 117,6-10,2,1.8,1.6,1.9,100,0
+51,100,Av. Cesáreo Alierta N.º 117,3-5,2,1.5,1.3,1.8,100,0
+51,100,Av. Cesáreo Alierta N.º 117,0-2,1,-0.5,-0.5,-0.5,100,0
+51,152,Av. De Madrid N.º 29 / Aljafería,6-10,4,-1.3,-2.1,0.5,50,25
+51,152,Av. De Madrid N.º 29 / Aljafería,3-5,2,2,1.8,2.3,50,50
+51,152,Av. De Madrid N.º 29 / Aljafería,0-2,4,1.5,0.4,2.6,50,50
+51,152,Av. De Madrid N.º 29 / Aljafería,11-20,1,-3,-3,-3,0,0
+51,182,Av. De Navarra N.º 1,6-10,3,-1,-1.5,0.3,100,0
+51,182,Av. De Navarra N.º 1,3-5,2,0.3,-0.9,1.4,50,50
+51,182,Av. De Navarra N.º 1,0-2,2,0.6,0.5,0.6,100,0
+51,182,Av. De Navarra N.º 1,11-20,3,-12,-13.8,-7.5,0,0
+51,183,Av. De Navarra N.º 12,6-10,2,-1.3,-1.6,-0.9,100,0
+51,183,Av. De Navarra N.º 12,3-5,3,0,-0.3,0.5,100,0
+51,183,Av. De Navarra N.º 12,0-2,2,0.3,0.1,0.4,100,0
+51,183,Av. De Navarra N.º 12,11-20,1,-9,-9,-9,0,0
+51,184,Av. De Navarra N.º 30,6-10,3,-0.5,-1,-0.5,100,0
+51,184,Av. De Navarra N.º 30,3-5,3,-0.5,-1.3,0.5,100,0
+51,184,Av. De Navarra N.º 30,0-2,1,2,2,2,100,0
+51,184,Av. De Navarra N.º 30,11-20,1,-9.5,-9.5,-9.5,0,0
+51,185,Av. De Navarra N.º 33,3-5,3,0.5,-0.3,0.8,100,0
+51,185,Av. De Navarra N.º 33,0-2,1,2,2,2,100,0
+51,185,Av. De Navarra N.º 33,6-10,4,-0.5,-1.1,0,100,0
+51,185,Av. De Navarra N.º 33,11-20,1,-2,-2,-2,100,0
+51,186,Av. De Navarra N.º 71,3-5,4,-0.5,-1.1,0.3,100,0
+51,186,Av. De Navarra N.º 71,6-10,4,-0.3,-0.8,0,100,0
+51,186,Av. De Navarra N.º 71,11-20,1,-1.5,-1.5,-1.5,100,0
+51,189,Av. De Navarra / Centro Cívico,0-2,3,0,0,0,100,0
+51,189,Av. De Navarra / Centro Cívico,6-10,3,0,-1.8,0.5,67,0
+51,189,Av. De Navarra / Centro Cívico,3-5,2,-0.3,-0.4,-0.1,100,0
+51,189,Av. De Navarra / Centro Cívico,11-20,1,-9,-9,-9,0,0
+51,632,P. De La Constitución N.º 11 / Plaza Aragón,3-5,3,1,0.8,1.2,100,0
+51,632,P. De La Constitución N.º 11 / Plaza Aragón,0-2,2,1.3,0.9,1.6,100,0
+51,632,P. De La Constitución N.º 11 / Plaza Aragón,6-10,5,0,-1,1,100,0
+51,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,3-5,3,1,1,1.4,100,0
+51,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,6-10,5,0,-0.5,1,100,0
+51,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,0-2,1,0,0,0,100,0
+51,634,P. De La Constitución N.º 33 / Plaza De Los Sitios,11-20,1,-0.5,-0.5,-0.5,100,0
+51,1292,Cesáreo Alierta Nº. 83,21+,1,-10.1,-10.1,-10.1,0,0
+51,1292,Cesáreo Alierta Nº. 83,11-20,2,-10.5,-10.5,-10.5,0,0
+51,1292,Cesáreo Alierta Nº. 83,3-5,2,1,0.8,1.3,100,0
+51,1292,Cesáreo Alierta Nº. 83,0-2,2,-0.8,-0.9,-0.6,100,0
+51,1292,Cesáreo Alierta Nº. 83,6-10,3,0,0,0,100,0
+52,182,Av. De Navarra N.º 1,6-10,2,-2.5,-3,-1.9,50,0
+52,182,Av. De Navarra N.º 1,3-5,5,0.5,-0.5,2,80,20
+52,182,Av. De Navarra N.º 1,11-20,1,-5,-5,-5,0,0
+52,182,Av. De Navarra N.º 1,0-2,1,1,1,1,100,0
+52,183,Av. De Navarra N.º 12,6-10,4,1,0.9,1.3,100,0
+52,183,Av. De Navarra N.º 12,3-5,2,1.8,1.6,1.9,100,0
+52,183,Av. De Navarra N.º 12,0-2,4,0.8,0.1,1.4,75,25
+52,184,Av. De Navarra N.º 30,6-10,4,1,0.5,1.5,100,0
+52,184,Av. De Navarra N.º 30,3-5,3,1,0.5,1.3,100,0
+52,184,Av. De Navarra N.º 30,0-2,1,2,2,2,100,0
+52,185,Av. De Navarra N.º 33,3-5,4,0,-0.5,1.1,75,25
+52,185,Av. De Navarra N.º 33,11-20,1,-5,-5,-5,0,0
+52,185,Av. De Navarra N.º 33,6-10,2,-3,-3,-3,0,0
+52,185,Av. De Navarra N.º 33,0-2,3,0.5,-0.3,1.8,67,33
+52,186,Av. De Navarra N.º 71,3-5,4,2,0.5,3.6,50,50
+52,186,Av. De Navarra N.º 71,11-20,1,2.5,2.5,2.5,0,100
+52,186,Av. De Navarra N.º 71,6-10,1,2.5,2.5,2.5,0,100
+52,189,Av. De Navarra / Centro Cívico,6-10,3,2,1,2.5,67,33
+52,189,Av. De Navarra / Centro Cívico,3-5,3,0.5,0.5,2,67,33
+52,189,Av. De Navarra / Centro Cívico,0-2,2,2.5,2,3,50,50
+53,139,Av. Gómez Laguna N.º 49,3-5,4,2.8,0.8,5,50,50
+53,139,Av. Gómez Laguna N.º 49,6-10,3,6.5,3.3,7,33,67
+53,139,Av. Gómez Laguna N.º 49,0-2,2,2.5,1.5,3.5,50,50
+53,325,Condes De Aragón N.º 16,6-10,4,-4,-7.8,0,50,0
+53,325,Condes De Aragón N.º 16,3-5,5,1,-0.5,1,100,0
+53,325,Condes De Aragón N.º 16,0-2,3,0,0,1.1,67,33
+54,116,Av. De La Ilustración / De La Mesta,11-20,2,-5.5,-6.2,-4.7,0,0
+54,116,Av. De La Ilustración / De La Mesta,6-10,4,-2,-3.3,-0.8,50,0
+54,116,Av. De La Ilustración / De La Mesta,0-2,1,-0.5,-0.5,-0.5,100,0
+54,116,Av. De La Ilustración / De La Mesta,3-5,3,1,0,1,100,0
+54,116,Av. De La Ilustración / De La Mesta,21+,1,-12,-12,-12,0,0
+54,466,Av. De La Ilustración N.º 37,11-20,3,-0.7,-6.1,0.7,67,0
+54,466,Av. De La Ilustración N.º 37,6-10,2,2.5,2,3,50,50
+54,466,Av. De La Ilustración N.º 37,3-5,4,1.5,0.6,2.3,75,25
+54,466,Av. De La Ilustración N.º 37,0-2,2,-0.8,-0.9,-0.6,100,0
+54,996,P.I Tchaikovsky / G.F.Haendel,3-5,5,1,-1.7,1.5,80,20
+54,996,P.I Tchaikovsky / G.F.Haendel,11-20,1,-5,-5,-5,0,0
+54,996,P.I Tchaikovsky / G.F.Haendel,6-10,1,-4,-4,-4,0,0
+54,996,P.I Tchaikovsky / G.F.Haendel,0-2,1,1.5,1.5,1.5,100,0
+54,1036,Johan Sebastian Bach / Clínica Montecanal,11-20,2,-6.5,-6.5,-6.5,0,0
+54,1036,Johan Sebastian Bach / Clínica Montecanal,6-10,3,-2.5,-3.5,0.3,0,33
+54,1036,Johan Sebastian Bach / Clínica Montecanal,0-2,1,-0.5,-0.5,-0.5,100,0
+54,1036,Johan Sebastian Bach / Clínica Montecanal,3-5,2,3,3,3,0,100
+54,1037,Johan Sebastian Bach N.º 65,0-2,2,1.4,1.4,1.4,100,0
+54,1037,Johan Sebastian Bach N.º 65,6-10,2,2.5,2.5,2.5,0,100
+54,1037,Johan Sebastian Bach N.º 65,3-5,1,2.5,2.5,2.5,0,100
+54,1038,Johan Sebastian Bach N.º 53,3-5,4,1.6,1.2,2.5,75,25
+54,1038,Johan Sebastian Bach N.º 53,6-10,2,2,2,2,100,0
+54,1039,Johan Sebastian Bach N.º 25 / Supermercado,3-5,3,3,1.7,3.5,33,67
+54,1039,Johan Sebastian Bach N.º 25 / Supermercado,6-10,2,2.5,2.5,2.5,0,100
+54,1039,Johan Sebastian Bach N.º 25 / Supermercado,0-2,1,1.5,1.5,1.5,100,0
+55,113,Av. De La Ilustración N.º 21,6-10,4,-1.9,-3.1,-1.5,75,0
+55,113,Av. De La Ilustración N.º 21,3-5,2,0,-0.8,0.8,100,0
+55,113,Av. De La Ilustración N.º 21,11-20,1,-8.5,-8.5,-8.5,0,0
+55,113,Av. De La Ilustración N.º 21,0-2,1,1,1,1,100,0
+55,114,Av. De La Ilustración / Depósito,11-20,2,-8.5,-9.3,-7.8,0,0
+55,114,Av. De La Ilustración / Depósito,3-5,2,-0.3,-0.6,0.1,100,0
+55,114,Av. De La Ilustración / Depósito,0-2,1,0,0,0,100,0
+55,117,Av. De La Ilustración / Ibón,6-10,2,-3.5,-5.3,-1.8,50,0
+55,117,Av. De La Ilustración / Ibón,11-20,1,-8,-8,-8,0,0
+55,117,Av. De La Ilustración / Ibón,3-5,2,1,1,1,100,0
+55,118,Av. De La Ilustración / Iglesia,11-20,2,-8.5,-9,-8,0,0
+55,118,Av. De La Ilustración / Iglesia,0-2,1,1,1,1,100,0
+55,118,Av. De La Ilustración / Iglesia,6-10,1,-2,-2,-2,100,0
+55,118,Av. De La Ilustración / Iglesia,3-5,2,-1.5,-1.8,-1.3,100,0
+55,119,Av. De La Ilustración / Supermercado,11-20,2,-8.3,-8.9,-7.6,0,0
+55,119,Av. De La Ilustración / Supermercado,0-2,2,0.8,0.6,0.9,100,0
+55,119,Av. De La Ilustración / Supermercado,6-10,2,-5.8,-7.4,-4.1,0,0
+55,119,Av. De La Ilustración / Supermercado,3-5,2,-1.4,-2,-0.9,50,0
+55,1191,Av. De La Ilustración / Glorieta Santiago Loren,0-2,2,0.3,-0.1,0.6,100,0
+55,1191,Av. De La Ilustración / Glorieta Santiago Loren,11-20,2,-8.5,-9,-8,0,0
+55,1191,Av. De La Ilustración / Glorieta Santiago Loren,3-5,4,-0.5,-0.9,-0.5,100,0
+55,1191,Av. De La Ilustración / Glorieta Santiago Loren,6-10,1,-4,-4,-4,0,0
+60,811,Valle De Broto N.º 18 / Av. Salvador Allende,6-10,2,-1.8,-2.1,-1.4,50,0
+60,811,Valle De Broto N.º 18 / Av. Salvador Allende,11-20,1,-12.5,-12.5,-12.5,0,0
+60,3501,Valle De Broto N.º 9,11-20,1,-10,-10,-10,0,0
+60,3501,Valle De Broto N.º 9,6-10,4,1,0,2.1,75,25
+60,3501,Valle De Broto N.º 9,3-5,5,1,0,1.5,80,20
+CI1,284,Camino De Las Torres N.º 10,6-10,5,2,0.5,2,100,0
+CI1,284,Camino De Las Torres N.º 10,3-5,3,1,0.8,1.8,67,33
+CI1,284,Camino De Las Torres N.º 10,0-2,2,1,0.8,1.3,100,0
+CI1,3047,Rioja N.º 22,6-10,2,0.8,0.6,0.9,100,0
+CI1,3047,Rioja N.º 22,3-5,3,5,2.5,5.8,33,67
+CI1,3047,Rioja N.º 22,0-2,3,0,0,1,100,0
+CI1,3501,Valle De Broto N.º 9,0-2,4,0.8,0.3,1.3,100,0
+CI1,3501,Valle De Broto N.º 9,6-10,2,-0.8,-1.1,-0.4,100,0
+CI1,3501,Valle De Broto N.º 9,3-5,2,-0.8,-0.9,-0.6,100,0
+CI2,811,Valle De Broto N.º 18 / Av. Salvador Allende,3-5,5,2.5,1,3,40,60
+CI2,811,Valle De Broto N.º 18 / Av. Salvador Allende,0-2,1,3,3,3,0,100
+CI2,3042,Rioja / Parque Castillo Palomar,6-10,3,0.1,-3.2,0.3,67,0
+CI2,3042,Rioja / Parque Castillo Palomar,3-5,2,0.3,0.1,0.4,100,0
+CI2,3042,Rioja / Parque Castillo Palomar,0-2,2,0.3,0.1,0.4,100,0
+CI2,3076,María Zambrano N.º 32 / Centro Comercial,3-5,17,1.5,0.7,3,59,41
+CI2,3076,María Zambrano N.º 32 / Centro Comercial,0-2,15,2,0.3,4,60,40
+CI2,3076,María Zambrano N.º 32 / Centro Comercial,6-10,11,-0.5,-1.8,-0.1,64,18
+CI3,652,P. Echegaray Y Caballero N.º 12,6-10,3,0,0,0.3,100,0
+CI3,652,P. Echegaray Y Caballero N.º 12,3-5,3,0.5,0,1.3,100,0
+CI3,652,P. Echegaray Y Caballero N.º 12,0-2,1,2,2,2,100,0
+CI3,653,P. Echegaray Y Caballero / Colegio,6-10,2,1.8,1.1,2.4,50,50
+CI3,653,P. Echegaray Y Caballero / Colegio,3-5,3,3,2.3,4,33,67
+CI3,653,P. Echegaray Y Caballero / Colegio,0-2,3,1.5,0.8,2.5,67,33
+CI3,659,P. Echegaray Y Caballero / Plaza Del Pilar,6-10,1,0.5,0.5,0.5,100,0
+CI3,659,P. Echegaray Y Caballero / Plaza Del Pilar,3-5,1,0.5,0.5,0.5,100,0
+CI3,659,P. Echegaray Y Caballero / Plaza Del Pilar,0-2,1,1,1,1,100,0
+CI3,1236,Plaza Europa,3-5,3,3.5,1.5,4.5,33,67
+CI3,1236,Plaza Europa,0-2,3,1,0.8,2.5,67,33
+CI3,1236,Plaza Europa,6-10,1,0,0,0,100,0
+CI3,1236,Plaza Europa,11-20,1,-17,-17,-17,0,0
+CI3,1245,P. Echegaray Y Caballero N.º 80 / Once,6-10,3,2.5,2.3,3,33,67
+CI3,1245,P. Echegaray Y Caballero N.º 80 / Once,3-5,2,3,3,3,0,100
+CI3,1245,P. Echegaray Y Caballero N.º 80 / Once,0-2,3,2.5,1.3,3,33,67
+CI3,3047,Rioja N.º 22,11-20,1,2,2,2,100,0
+CI3,3047,Rioja N.º 22,6-10,1,4.5,4.5,4.5,0,100
+CI3,3047,Rioja N.º 22,3-5,3,3.5,3,3.8,0,100
+CI3,3047,Rioja N.º 22,0-2,1,1.5,1.5,1.5,100,0
+CI4,3042,Rioja / Parque Castillo Palomar,11-20,2,-2,-2.3,-1.8,50,0
+CI4,3042,Rioja / Parque Castillo Palomar,6-10,3,-0.5,-3,0,67,0
+CI4,3042,Rioja / Parque Castillo Palomar,3-5,4,1.3,1,1.5,100,0
+CI4,3042,Rioja / Parque Castillo Palomar,0-2,2,-0.3,-0.4,-0.1,100,0
