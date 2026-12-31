@@ -1,5 +1,5 @@
 tipo,poste,nombre,linea,veces
-visitas,,,,281
+visitas,,,,285
 poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,18
 poste_consultado,616,Pablo Ruiz Picasso N.º 35,,15
 poste_consultado,236,Av. San Juan Bosco N.º 7,,10
@@ -20,6 +20,7 @@ poste_consultado,1312,Paseo De La Ribera / Cosuenda,,2
 poste_consultado,218,Av. Salvador Allende / Del Somport,,2
 poste_consultado,356,Ctra. Castellón / Pol. Ind. San Valero,,2
 poste_consultado,115,Av. Ilustración  / Parque Félix De Azara,,2
+poste_consultado,42,Av. De La Almozara N.º 22,,1
 poste_consultado,139,Av. Gómez Laguna N.º 49,,1
 poste_consultado,235,Av. De San José / Av. Tenor Fleta,,1
 poste_consultado,1300,Café Florián / Vaporetto,,1
@@ -33,23 +34,23 @@ poste_consultado,296,Camino Del Pilón N.º 57,,1
 poste_consultado,2422,Un americano en París,,1
 poste_consultado,798,Sobrarbe N.º 3,,1
 linea,,,35,68
-linea,,,36,31
+linea,,,36,32
 linea,,,TRA,23
 linea,,,50,18
 linea,,,44,13
+linea,,,29,7
 linea,,,23,7
 linea,,,39,7
 linea,,,32,6
-linea,,,29,5
 linea,,,22,5
 linea,,,25,4
 linea,,,21,4
+linea,,,CI4,3
 linea,,,41,3
 linea,,,57,3
 linea,,,N2,3
 linea,,,31,3
 linea,,,53,3
-linea,,,CI4,2
 linea,,,42,2
 linea,,,33,2
 linea,,,34,2
