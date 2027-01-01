@@ -1,0 +1,302 @@
+linea,poste,nombre,tramo_anunciado_min,muestras,error_mediano_min,p25_min,p75_min,pct_a_tiempo_2min,pct_mas_tarde
+21,167,Av. De Madrid N.º 158,6-10,2,0,-0.5,0.5,100,0
+21,167,Av. De Madrid N.º 158,3-5,3,-0.5,-1,0.3,100,0
+21,167,Av. De Madrid N.º 158,0-2,1,-0.5,-0.5,-0.5,100,0
+21,169,Av. De Madrid N.º 170,6-10,3,1.5,0.8,2.3,67,33
+21,169,Av. De Madrid N.º 170,3-5,2,0.5,0,1,100,0
+21,169,Av. De Madrid N.º 170,0-2,2,1,0.8,1.3,100,0
+21,169,Av. De Madrid N.º 170,11-20,1,1,1,1,100,0
+21,171,Av. De Madrid N.º 183,11-20,3,-0.5,-6.5,1.4,33,33
+21,171,Av. De Madrid N.º 183,3-5,3,1.5,1,4.8,67,33
+21,171,Av. De Madrid N.º 183,0-2,3,6,3.3,7,33,67
+21,171,Av. De Madrid N.º 183,6-10,1,1.5,1.5,1.5,100,0
+21,173,Av. De Madrid N.º 215,11-20,2,-4.6,-8.6,-0.6,0,50
+21,173,Av. De Madrid N.º 215,3-5,2,4.8,2.6,6.9,50,50
+21,173,Av. De Madrid N.º 215,0-2,2,7,6.5,7.5,0,100
+21,173,Av. De Madrid N.º 215,6-10,1,-1,-1,-1,100,0
+21,175,Av. De Madrid N.º 220 / Los Enlaces,6-10,3,-1.5,-1.8,-0.3,100,0
+21,175,Av. De Madrid N.º 220 / Los Enlaces,3-5,3,1,0.3,1,100,0
+21,175,Av. De Madrid N.º 220 / Los Enlaces,0-2,1,-0.5,-0.5,-0.5,100,0
+21,180,Av. De Madrid N.º 285 / Los Enlaces,6-10,3,0.5,0,0.7,100,0
+21,180,Av. De Madrid N.º 285 / Los Enlaces,0-2,1,2,2,2,100,0
+21,180,Av. De Madrid N.º 285 / Los Enlaces,11-20,1,-2.5,-2.5,-2.5,0,0
+21,180,Av. De Madrid N.º 285 / Los Enlaces,3-5,2,-0.8,-1.1,-0.4,100,0
+21,340,Coso N.º 188,6-10,1,1.3,1.3,1.3,100,0
+21,340,Coso N.º 188,3-5,2,2,2,2,100,0
+21,340,Coso N.º 188,0-2,2,0.8,0.6,0.9,100,0
+21,340,Coso N.º 188,11-20,7,-7,-8.5,-6.5,0,0
+21,1297,Cosuenda / Paseo De Longares,21+,1,-9.5,-9.5,-9.5,0,0
+21,1297,Cosuenda / Paseo De Longares,11-20,1,-7.5,-7.5,-7.5,0,0
+21,1297,Cosuenda / Paseo De Longares,6-10,2,1,0.8,1.3,100,0
+21,1297,Cosuenda / Paseo De Longares,0-2,1,3.5,3.5,3.5,0,100
+21,1297,Cosuenda / Paseo De Longares,3-5,1,2.5,2.5,2.5,0,100
+21,3022,Marqués De La Cadena N.º 40,0-2,1,2.5,2.5,2.5,0,100
+21,3022,Marqués De La Cadena N.º 40,6-10,3,-1.5,-3,-1.3,67,0
+21,3022,Marqués De La Cadena N.º 40,11-20,1,-1,-1,-1,100,0
+21,3022,Marqués De La Cadena N.º 40,3-5,1,-1,-1,-1,100,0
+21,3071,Av. De Madrid / Aljafería,11-20,2,-4.9,-8.4,-1.4,0,50
+21,3071,Av. De Madrid / Aljafería,6-10,3,5,4,6.1,0,100
+21,3071,Av. De Madrid / Aljafería,3-5,4,3,1.5,4.5,50,50
+22,49,Anselmo Clavé N.º 21,11-20,2,0.3,0.2,0.5,100,0
+22,49,Anselmo Clavé N.º 21,6-10,4,0.8,0.4,1,100,0
+22,49,Anselmo Clavé N.º 21,3-5,3,0,-0.5,0.8,100,0
+22,49,Anselmo Clavé N.º 21,0-2,1,-0.5,-0.5,-0.5,100,0
+22,50,Anselmo Clavé N.º 45,6-10,5,1,1,1.2,100,0
+22,50,Anselmo Clavé N.º 45,3-5,3,0.5,-0.5,0.5,100,0
+22,50,Anselmo Clavé N.º 45,11-20,1,-0.5,-0.5,-0.5,100,0
+22,340,Coso N.º 188,6-10,3,1,0,1.9,67,33
+22,340,Coso N.º 188,3-5,2,1.5,1.5,1.5,100,0
+22,340,Coso N.º 188,0-2,2,1.5,1,2,50,50
+22,340,Coso N.º 188,11-20,2,-0.5,-1,0,100,0
+22,340,Coso N.º 188,21+,1,-20.5,-20.5,-20.5,0,0
+23,425,Cuarta Avenida N.º 21,21+,1,-20,-20,-20,0,0
+23,425,Cuarta Avenida N.º 21,0-2,1,-1,-1,-1,100,0
+23,425,Cuarta Avenida N.º 21,11-20,2,-7.5,-7.8,-7.3,0,0
+23,609,Oviedo N.º 175,21+,1,-20,-20,-20,0,0
+23,609,Oviedo N.º 175,3-5,2,-0.8,-0.9,-0.6,100,0
+23,609,Oviedo N.º 175,11-20,2,-7.3,-7.4,-7.1,0,0
+23,609,Oviedo N.º 175,0-2,1,0.5,0.5,0.5,100,0
+23,610,Pablo Parellada N.º 27,21+,1,-20,-20,-20,0,0
+23,610,Pablo Parellada N.º 27,3-5,3,0,-0.5,0.3,100,0
+23,610,Pablo Parellada N.º 27,11-20,2,-7.5,-7.8,-7.3,0,0
+23,866,Zafiro / Muza Ben Zeya,21+,1,-19.5,-19.5,-19.5,0,0
+23,866,Zafiro / Muza Ben Zeya,11-20,1,-8,-8,-8,0,0
+23,866,Zafiro / Muza Ben Zeya,6-10,1,-6.5,-6.5,-6.5,0,0
+23,1163,Av. Tiziano / G.Piranesi,21+,1,-19.5,-19.5,-19.5,0,0
+23,1163,Av. Tiziano / G.Piranesi,6-10,5,-1,-6.5,0,60,0
+23,1163,Av. Tiziano / G.Piranesi,3-5,1,-0.5,-0.5,-0.5,100,0
+29,340,Coso N.º 188,3-5,3,1,0.5,1.4,100,0
+29,340,Coso N.º 188,0-2,4,1.3,0,2.5,50,50
+29,340,Coso N.º 188,6-10,3,1,1,1.3,100,0
+31,44,Av.De América N.º 27,6-10,2,1.1,0.8,1.4,100,0
+31,44,Av.De América N.º 27,3-5,2,2.3,1.6,2.9,50,50
+31,44,Av.De América N.º 27,0-2,1,2.5,2.5,2.5,0,100
+31,47,Av. De América N.º 83,6-10,3,1.5,1,1.6,100,0
+31,47,Av. De América N.º 83,0-2,2,3,2.8,3.3,0,100
+31,47,Av. De América N.º 83,3-5,2,1.5,1,2,50,50
+31,47,Av. De América N.º 83,11-20,1,-0.5,-0.5,-0.5,100,0
+31,141,Av. Francisco De Goya N.º 2,6-10,4,0.8,-0.3,1.5,100,0
+31,141,Av. Francisco De Goya N.º 2,3-5,3,1,0.8,1,100,0
+31,144,Av. Francisco De Goya N.º 50,11-20,1,0,0,0,100,0
+31,144,Av. Francisco De Goya N.º 50,6-10,4,0.5,-1,1.6,75,0
+31,144,Av. Francisco De Goya N.º 50,3-5,3,0,0,0.8,100,0
+31,146,Av. Francisco De Goya N.º 66,11-20,1,0,0,0,100,0
+31,146,Av. Francisco De Goya N.º 66,6-10,2,1.8,1.6,1.9,100,0
+31,146,Av. Francisco De Goya N.º 66,3-5,2,0.3,-0.4,0.9,100,0
+31,148,Av. Francisco De Goya N.º 90,11-20,1,-0.5,-0.5,-0.5,100,0
+31,148,Av. Francisco De Goya N.º 90,6-10,4,1,0.4,1.1,100,0
+31,148,Av. Francisco De Goya N.º 90,0-2,1,0.5,0.5,0.5,100,0
+31,425,Cuarta Avenida N.º 21,3-5,2,0.1,-0.1,0.3,100,0
+31,425,Cuarta Avenida N.º 21,11-20,2,-1.5,-1.5,-1.5,100,0
+31,425,Cuarta Avenida N.º 21,6-10,2,-0.5,-0.5,-0.5,100,0
+31,472,Gabriel Gombao N.º 9,3-5,2,0.6,0.6,0.6,100,0
+31,472,Gabriel Gombao N.º 9,0-2,2,1,0.8,1.3,100,0
+31,472,Gabriel Gombao N.º 9,11-20,1,-0.5,-0.5,-0.5,100,0
+31,472,Gabriel Gombao N.º 9,6-10,3,0.5,0,0.5,100,0
+31,609,Oviedo N.º 175,3-5,2,1.1,0.9,1.3,100,0
+31,609,Oviedo N.º 175,11-20,1,-1.5,-1.5,-1.5,100,0
+31,609,Oviedo N.º 175,6-10,3,-0.5,-0.5,0,100,0
+31,610,Pablo Parellada N.º 27,3-5,2,1.1,0.9,1.3,100,0
+31,610,Pablo Parellada N.º 27,0-2,2,0,0,0,100,0
+31,610,Pablo Parellada N.º 27,11-20,2,-0.5,-0.5,-0.5,100,0
+31,610,Pablo Parellada N.º 27,6-10,2,-0.5,-0.5,-0.5,100,0
+31,636,P. De Cuéllar N.º 29,11-20,2,-4.4,-4.8,-4,0,0
+31,636,P. De Cuéllar N.º 29,6-10,4,-2.5,-2.6,-1.8,25,0
+31,636,P. De Cuéllar N.º 29,3-5,3,0.5,-0.3,1,100,0
+31,636,P. De Cuéllar N.º 29,0-2,2,0.3,0.1,0.4,100,0
+31,637,P. De Cuéllar N.º 47,6-10,2,-1.3,-2.1,-0.4,50,0
+31,637,P. De Cuéllar N.º 47,3-5,3,0,-0.5,1.3,67,33
+31,637,P. De Cuéllar N.º 47,0-2,2,0.5,-0.3,1.3,100,0
+31,638,P. De Cuéllar / San Fernando,6-10,3,1.2,1.1,1.4,100,0
+31,638,P. De Cuéllar / San Fernando,3-5,3,2.5,2.3,2.8,33,67
+31,638,P. De Cuéllar / San Fernando,0-2,2,1.5,1.5,1.5,100,0
+31,638,P. De Cuéllar / San Fernando,11-20,1,0,0,0,100,0
+31,695,P. De Sagasta N.º 51 / Cno. De Las Torres,6-10,1,1.5,1.5,1.5,100,0
+31,695,P. De Sagasta N.º 51 / Cno. De Las Torres,3-5,3,1,0.5,1.3,100,0
+31,695,P. De Sagasta N.º 51 / Cno. De Las Torres,0-2,1,1,1,1,100,0
+31,695,P. De Sagasta N.º 51 / Cno. De Las Torres,11-20,1,-12.5,-12.5,-12.5,0,0
+31,866,Zafiro / Muza Ben Zeya,0-2,3,0.5,0.1,1.5,67,33
+31,866,Zafiro / Muza Ben Zeya,11-20,3,-1,-1.3,-0.3,100,0
+31,866,Zafiro / Muza Ben Zeya,6-10,5,1,0,1,100,0
+31,866,Zafiro / Muza Ben Zeya,3-5,1,-0.5,-0.5,-0.5,100,0
+31,1043,Puerto Venecia / Teatro Malibrán,3-5,2,3.1,2,4.2,50,50
+31,1043,Puerto Venecia / Teatro Malibrán,11-20,1,0.5,0.5,0.5,100,0
+31,1043,Puerto Venecia / Teatro Malibrán,6-10,2,1.8,1.4,2.1,50,50
+31,1043,Puerto Venecia / Teatro Malibrán,0-2,1,1.5,1.5,1.5,100,0
+31,1163,Av. Tiziano / G.Piranesi,11-20,3,-0.5,-1,0.8,100,0
+31,1163,Av. Tiziano / G.Piranesi,6-10,5,-0.5,-1.5,2,80,20
+31,1163,Av. Tiziano / G.Piranesi,0-2,1,0,0,0,100,0
+31,1163,Av. Tiziano / G.Piranesi,3-5,2,1,0.8,1.3,100,0
+31,1171,Teatro Malibran N.º 11,6-10,5,0.7,0.5,1.5,80,20
+31,1171,Teatro Malibran N.º 11,3-5,3,0.5,0.5,0.8,100,0
+31,1171,Teatro Malibran N.º 11,11-20,1,0.5,0.5,0.5,100,0
+31,1179,Av. Isla De Murano / San Nicolo,6-10,6,1,1,1.1,100,0
+31,1179,Av. Isla De Murano / San Nicolo,3-5,2,0.8,0.6,0.9,100,0
+31,1179,Av. Isla De Murano / San Nicolo,0-2,2,0.8,0.6,0.9,100,0
+31,1179,Av. Isla De Murano / San Nicolo,11-20,1,1,1,1,100,0
+31,1210,Av. Isla De Murano / Jardines Reales,6-10,5,0.7,0.5,1,100,0
+31,1210,Av. Isla De Murano / Jardines Reales,3-5,3,0.5,0.5,0.5,100,0
+31,1210,Av. Isla De Murano / Jardines Reales,0-2,2,-0.3,-0.4,-0.1,100,0
+31,1210,Av. Isla De Murano / Jardines Reales,11-20,1,0,0,0,100,0
+31,1256,Av.Tiziano / Paolo Veronese,11-20,3,-0.5,-0.9,0.3,100,0
+31,1256,Av.Tiziano / Paolo Veronese,6-10,5,0.5,-1,1,100,0
+31,1256,Av.Tiziano / Paolo Veronese,3-5,2,0,-0.5,0.5,100,0
+31,1256,Av.Tiziano / Paolo Veronese,0-2,1,-0.5,-0.5,-0.5,100,0
+32,93,Av. César Augusto / Morería,6-10,3,-1,-1.8,-0.8,67,0
+32,93,Av. César Augusto / Morería,3-5,2,0.5,-0.5,1.5,50,50
+32,93,Av. César Augusto / Morería,0-2,1,2.5,2.5,2.5,0,100
+32,93,Av. César Augusto / Morería,11-20,2,-1,-1.3,-0.8,100,0
+32,152,Av. De Madrid N.º 29 / Aljafería,3-5,3,0.5,0.2,2.3,67,33
+32,152,Av. De Madrid N.º 29 / Aljafería,11-20,1,-7,-7,-7,0,0
+32,152,Av. De Madrid N.º 29 / Aljafería,0-2,1,1.5,1.5,1.5,100,0
+32,171,Av. De Madrid N.º 183,11-20,2,-8,-11,-5,50,0
+32,173,Av. De Madrid N.º 215,11-20,2,-7.8,-11.1,-4.4,50,0
+32,173,Av. De Madrid N.º 215,0-2,1,3.5,3.5,3.5,0,100
+32,315,Conde De Aranda N.º 2  / Colegio,6-10,2,0.5,-0.5,1.5,50,50
+32,315,Conde De Aranda N.º 2  / Colegio,3-5,1,3.5,3.5,3.5,0,100
+32,315,Conde De Aranda N.º 2  / Colegio,0-2,2,1,0.8,1.3,100,0
+32,321,Conde De Aranda N.º 62,6-10,4,0,-0.8,1.3,75,25
+32,321,Conde De Aranda N.º 62,3-5,3,3.5,1,4.5,33,67
+32,321,Conde De Aranda N.º 62,0-2,2,2,1.5,2.5,50,50
+32,321,Conde De Aranda N.º 62,11-20,1,-1.5,-1.5,-1.5,100,0
+32,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,3,0,-1,2,67,33
+32,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,5,3.5,0.5,4,40,60
+32,324,Conde De Aranda N.º 122 / Plaza Del Portillo,0-2,2,-0.3,-0.4,-0.1,100,0
+32,324,Conde De Aranda N.º 122 / Plaza Del Portillo,11-20,1,-1,-1,-1,100,0
+33,44,Av.De América N.º 27,6-10,2,1.1,0.9,1.3,100,0
+33,44,Av.De América N.º 27,3-5,5,1,1,1.5,100,0
+33,44,Av.De América N.º 27,0-2,4,0.5,-0.3,1.1,100,0
+33,93,Av. César Augusto / Morería,3-5,4,0.4,-0.9,1.5,100,0
+33,93,Av. César Augusto / Morería,6-10,2,-4,-4.5,-3.5,0,0
+33,93,Av. César Augusto / Morería,0-2,2,1.8,1.1,2.4,50,50
+33,152,Av. De Madrid N.º 29 / Aljafería,3-5,7,1,0.5,1.5,86,14
+33,152,Av. De Madrid N.º 29 / Aljafería,0-2,3,0,-0.5,0.8,100,0
+33,152,Av. De Madrid N.º 29 / Aljafería,6-10,1,-3,-3,-3,0,0
+33,163,Av. De Madrid N.º 134 / Rioja,0-2,1,-1.5,-1.5,-1.5,100,0
+33,167,Av. De Madrid N.º 158,6-10,1,9.5,9.5,9.5,0,100
+33,169,Av. De Madrid N.º 170,11-20,1,8,8,8,0,100
+33,169,Av. De Madrid N.º 170,0-2,2,14,13.5,14.5,0,100
+33,171,Av. De Madrid N.º 183,3-5,3,1.5,1,1.8,100,0
+33,171,Av. De Madrid N.º 183,0-2,2,1.3,1.1,1.4,100,0
+33,171,Av. De Madrid N.º 183,6-10,1,-0.5,-0.5,-0.5,100,0
+33,173,Av. De Madrid N.º 215,3-5,4,1.5,1.3,1.5,100,0
+33,173,Av. De Madrid N.º 215,0-2,2,1.5,1.5,1.5,100,0
+33,315,Conde De Aranda N.º 2  / Colegio,3-5,5,1.4,0.5,2.5,60,40
+33,315,Conde De Aranda N.º 2  / Colegio,0-2,2,0.3,-0.1,0.6,100,0
+33,315,Conde De Aranda N.º 2  / Colegio,11-20,1,1.5,1.5,1.5,100,0
+33,315,Conde De Aranda N.º 2  / Colegio,6-10,1,4,4,4,0,100
+33,321,Conde De Aranda N.º 62,3-5,4,-0.8,-1,-0.5,100,0
+33,321,Conde De Aranda N.º 62,6-10,2,0.5,0,1,100,0
+33,321,Conde De Aranda N.º 62,0-2,2,-1,-1.3,-0.8,100,0
+33,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,5,0.5,0,1,100,0
+33,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,2,1.5,1.3,1.8,100,0
+33,636,P. De Cuéllar N.º 29,6-10,3,-0.5,-0.5,0.6,100,0
+33,636,P. De Cuéllar N.º 29,3-5,4,0,0,0.4,100,0
+33,636,P. De Cuéllar N.º 29,0-2,1,1.5,1.5,1.5,100,0
+33,637,P. De Cuéllar N.º 47,6-10,2,1.6,1.1,2.2,50,50
+33,637,P. De Cuéllar N.º 47,3-5,7,1.5,0.8,1.5,100,0
+33,637,P. De Cuéllar N.º 47,0-2,1,0,0,0,100,0
+33,638,P. De Cuéllar / San Fernando,6-10,3,0.7,0.6,1.1,100,0
+33,638,P. De Cuéllar / San Fernando,3-5,7,1,-0.3,1.5,100,0
+33,638,P. De Cuéllar / San Fernando,0-2,2,0.3,0.1,0.4,100,0
+33,695,P. De Sagasta N.º 51 / Cno. De Las Torres,6-10,3,0.5,0.3,0.8,100,0
+33,695,P. De Sagasta N.º 51 / Cno. De Las Torres,3-5,4,1,0.6,1.4,75,25
+33,695,P. De Sagasta N.º 51 / Cno. De Las Torres,0-2,2,0.5,0.5,0.5,100,0
+34,44,Av.De América N.º 27,6-10,2,0.5,-0.8,1.8,50,50
+34,44,Av.De América N.º 27,0-2,1,0,0,0,100,0
+34,44,Av.De América N.º 27,11-20,4,0,-0.5,0.8,100,0
+34,44,Av.De América N.º 27,3-5,2,2,1.8,2.3,50,50
+34,93,Av. César Augusto / Morería,6-10,2,-2.8,-5.4,-0.1,0,50
+34,93,Av. César Augusto / Morería,0-2,4,1.5,0.1,3,50,50
+34,93,Av. César Augusto / Morería,3-5,1,0,0,0,100,0
+34,315,Conde De Aranda N.º 2  / Colegio,6-10,1,2.5,2.5,2.5,0,100
+34,315,Conde De Aranda N.º 2  / Colegio,3-5,3,1,0.5,1.3,100,0
+34,315,Conde De Aranda N.º 2  / Colegio,0-2,1,0,0,0,100,0
+34,321,Conde De Aranda N.º 62,6-10,1,3.5,3.5,3.5,0,100
+34,321,Conde De Aranda N.º 62,3-5,4,1,0.4,2,75,25
+34,321,Conde De Aranda N.º 62,0-2,1,0.5,0.5,0.5,100,0
+34,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,6,1.4,0.3,3,67,33
+34,324,Conde De Aranda N.º 122 / Plaza Del Portillo,11-20,1,4.5,4.5,4.5,0,100
+34,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,2,4.5,4,5,0,100
+34,636,P. De Cuéllar N.º 29,3-5,3,3,2,4.6,33,67
+34,636,P. De Cuéllar N.º 29,0-2,2,1.5,1,2,50,50
+34,637,P. De Cuéllar N.º 47,0-2,3,5.5,3.5,8.1,33,67
+34,637,P. De Cuéllar N.º 47,3-5,1,7.5,7.5,7.5,0,100
+34,638,P. De Cuéllar / San Fernando,0-2,2,3,2.5,3.5,50,50
+34,638,P. De Cuéllar / San Fernando,6-10,1,-1.5,-1.5,-1.5,100,0
+34,695,P. De Sagasta N.º 51 / Cno. De Las Torres,3-5,4,3.8,2.6,5.3,25,75
+34,695,P. De Sagasta N.º 51 / Cno. De Las Torres,0-2,1,2,2,2,100,0
+36,152,Av. De Madrid N.º 29 / Aljafería,11-20,3,0.5,-7,0.5,67,0
+36,152,Av. De Madrid N.º 29 / Aljafería,6-10,2,1,0.8,1.3,100,0
+36,152,Av. De Madrid N.º 29 / Aljafería,3-5,1,2.5,2.5,2.5,0,100
+36,152,Av. De Madrid N.º 29 / Aljafería,0-2,1,2.5,2.5,2.5,0,100
+36,167,Av. De Madrid N.º 158,3-5,4,0,-0.6,0.1,75,0
+36,167,Av. De Madrid N.º 158,0-2,1,1,1,1,100,0
+36,169,Av. De Madrid N.º 170,3-5,4,1.5,1,1.8,75,25
+36,169,Av. De Madrid N.º 170,6-10,2,-1,-1.8,-0.3,50,0
+36,169,Av. De Madrid N.º 170,0-2,1,-0.5,-0.5,-0.5,100,0
+36,175,Av. De Madrid N.º 220 / Los Enlaces,3-5,5,0,-0.5,0.5,100,0
+36,175,Av. De Madrid N.º 220 / Los Enlaces,0-2,1,1.5,1.5,1.5,100,0
+36,175,Av. De Madrid N.º 220 / Los Enlaces,6-10,1,-4,-4,-4,0,0
+36,180,Av. De Madrid N.º 285 / Los Enlaces,3-5,3,0.5,0.4,1.3,100,0
+36,180,Av. De Madrid N.º 285 / Los Enlaces,11-20,2,0,-0.3,0.3,100,0
+36,180,Av. De Madrid N.º 285 / Los Enlaces,6-10,1,1,1,1,100,0
+39,44,Av.De América N.º 27,3-5,6,1.3,0.6,1.5,83,17
+39,44,Av.De América N.º 27,0-2,4,1,0.1,1.6,100,0
+39,44,Av.De América N.º 27,6-10,2,0.3,0.1,0.4,100,0
+39,340,Coso N.º 188,11-20,2,-0.8,-1.9,0.4,50,0
+39,340,Coso N.º 188,6-10,3,1.5,0.5,2.5,67,33
+39,340,Coso N.º 188,3-5,5,1,0.5,1.5,100,0
+39,340,Coso N.º 188,0-2,2,-0.3,-0.4,-0.1,100,0
+39,638,P. De Cuéllar / San Fernando,3-5,6,0,-0.4,1.1,83,17
+39,638,P. De Cuéllar / San Fernando,0-2,3,-0.5,-0.5,0.3,100,0
+39,638,P. De Cuéllar / San Fernando,6-10,2,-3,-4.3,-1.8,50,0
+42,44,Av.De América N.º 27,6-10,4,-1.3,-1.9,-1,75,0
+42,44,Av.De América N.º 27,0-2,1,0,0,0,100,0
+42,44,Av.De América N.º 27,3-5,1,-0.5,-0.5,-0.5,100,0
+42,47,Av. De América N.º 83,6-10,4,0,-0.5,0,100,0
+42,47,Av. De América N.º 83,3-5,3,-1,-1,-0.5,100,0
+42,47,Av. De América N.º 83,0-2,1,0,0,0,100,0
+42,47,Av. De América N.º 83,11-20,1,-7,-7,-7,0,0
+42,472,Gabriel Gombao N.º 9,6-10,5,0.5,-0.3,0.5,80,0
+42,472,Gabriel Gombao N.º 9,3-5,2,0,-0.3,0.3,100,0
+42,472,Gabriel Gombao N.º 9,0-2,2,0,-0.3,0.3,100,0
+51,152,Av. De Madrid N.º 29 / Aljafería,11-20,2,-9.1,-12.5,-5.6,0,0
+51,152,Av. De Madrid N.º 29 / Aljafería,6-10,3,-1.5,-1.5,-1,100,0
+51,152,Av. De Madrid N.º 29 / Aljafería,3-5,1,0,0,0,100,0
+51,152,Av. De Madrid N.º 29 / Aljafería,0-2,1,-1,-1,-1,100,0
+52,93,Av. César Augusto / Morería,6-10,3,1.5,1,1.5,100,0
+52,93,Av. César Augusto / Morería,3-5,3,1.5,0.8,1.5,100,0
+52,93,Av. César Augusto / Morería,0-2,1,0,0,0,100,0
+52,93,Av. César Augusto / Morería,11-20,1,0.5,0.5,0.5,100,0
+52,315,Conde De Aranda N.º 2  / Colegio,6-10,2,2.2,1.6,2.9,50,50
+52,315,Conde De Aranda N.º 2  / Colegio,3-5,5,3,0.5,3.5,40,60
+52,315,Conde De Aranda N.º 2  / Colegio,11-20,1,3.5,3.5,3.5,0,100
+52,315,Conde De Aranda N.º 2  / Colegio,0-2,1,0,0,0,100,0
+52,321,Conde De Aranda N.º 62,6-10,4,1.7,-0.2,3.9,50,50
+52,321,Conde De Aranda N.º 62,3-5,4,1.8,0.3,3.1,50,50
+52,321,Conde De Aranda N.º 62,0-2,1,-1,-1,-1,100,0
+52,321,Conde De Aranda N.º 62,11-20,1,4,4,4,0,100
+52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,6-10,5,3,-0.5,3,40,60
+52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,3-5,3,-0.5,-0.5,1.5,67,33
+52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,11-20,1,3.5,3.5,3.5,0,100
+52,324,Conde De Aranda N.º 122 / Plaza Del Portillo,0-2,1,2.5,2.5,2.5,0,100
+52,3071,Av. De Madrid / Aljafería,0-2,2,0.6,0.2,1.1,100,0
+52,3071,Av. De Madrid / Aljafería,6-10,3,-0.5,-0.8,0,100,0
+52,3071,Av. De Madrid / Aljafería,3-5,3,2.5,1.5,2.5,33,67
+52,3071,Av. De Madrid / Aljafería,11-20,1,-2.5,-2.5,-2.5,0,0
+CI2,695,P. De Sagasta N.º 51 / Cno. De Las Torres,11-20,2,-10,-13.3,-6.8,0,0
+CI2,695,P. De Sagasta N.º 51 / Cno. De Las Torres,3-5,4,-1,-1.6,-0.5,100,0
+CI2,695,P. De Sagasta N.º 51 / Cno. De Las Torres,6-10,1,-3,-3,-3,0,0
+CI2,3022,Marqués De La Cadena N.º 40,11-20,1,0,0,0,100,0
+CI2,3022,Marqués De La Cadena N.º 40,6-10,3,0.5,0.5,0.5,100,0
+CI2,3022,Marqués De La Cadena N.º 40,3-5,1,0.5,0.5,0.5,100,0
+CI2,3022,Marqués De La Cadena N.º 40,0-2,1,0,0,0,100,0
+CI4,171,Av. De Madrid N.º 183,6-10,5,0.5,-0.5,1.5,100,0
+CI4,171,Av. De Madrid N.º 183,3-5,4,0.3,-0.3,0.8,100,0
+CI4,171,Av. De Madrid N.º 183,0-2,1,-0.5,-0.5,-0.5,100,0
+CI4,171,Av. De Madrid N.º 183,11-20,1,-0.5,-0.5,-0.5,100,0
+CI4,173,Av. De Madrid N.º 215,3-5,4,0.3,-0.9,1.3,75,0
+CI4,173,Av. De Madrid N.º 215,11-20,2,-0.8,-0.9,-0.6,100,0
+CI4,173,Av. De Madrid N.º 215,6-10,2,0.5,0.3,0.8,100,0
+CI4,173,Av. De Madrid N.º 215,0-2,2,0.5,-0.3,1.3,100,0

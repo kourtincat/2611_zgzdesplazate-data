@@ -4,7 +4,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 21,domingo,17,3,8,7,11.3
 21,domingo,21,1,15.5,15.5,15.5
 21,laborable,6,3,8.5,6.5,10.5
-21,laborable,7,2,12.3,12.1,12.4
+21,laborable,7,18,11,7.8,12
 21,laborable,8,12,8.4,8.2,9.2
 21,laborable,9,14,8,6.5,9.9
 21,laborable,10,18,6.8,5.8,9.4
@@ -36,7 +36,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 22,domingo,18,3,9.5,6.7,12.2
 22,domingo,21,2,12,9.2,14.8
 22,domingo,23,1,13.5,13.5,13.5
-22,laborable,7,5,9,9,9.5
+22,laborable,7,8,10,9,12.1
 22,laborable,8,3,11.5,9.8,11.5
 22,laborable,9,1,20.5,20.5,20.5
 22,laborable,10,4,10.3,9.4,11
@@ -55,7 +55,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 23,domingo,13,1,2,2,2
 23,domingo,17,8,9,5.9,9.3
 23,domingo,18,7,8,7.5,19.5
-23,laborable,7,1,8,8,8
+23,laborable,7,11,8,7,11
 23,laborable,8,1,9,9,9
 23,laborable,9,68,9.7,5.5,12.1
 23,laborable,10,42,9,5,13.4
@@ -88,7 +88,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 29,domingo,10,12,23.5,16.5,31.5
 29,domingo,21,26,8.5,6.1,9
 29,laborable,6,8,14,13.5,14.5
-29,laborable,7,6,11.8,8.6,14.6
+29,laborable,7,8,9.3,8.9,14.6
 29,laborable,8,1,12.2,12.2,12.2
 29,laborable,9,1,15,15,15
 29,laborable,10,4,12,11.4,13.2
@@ -114,6 +114,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 30,laborable,19,1,20.5,20.5,20.5
 30,sábado,12,1,7,7,7
 30,sábado,13,4,8.5,5.9,11.1
+31,laborable,7,24,13,12.4,13.3
 31,laborable,9,3,15,15,15
 31,laborable,10,10,12.3,8,13
 31,laborable,15,12,14,6.5,18.6
@@ -125,6 +126,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 32,domingo,10,18,14.5,12.2,18.4
 32,domingo,18,4,13.5,13.4,13.8
 32,laborable,6,5,15.2,9.5,16.2
+32,laborable,7,9,11.5,11,13
 32,laborable,8,17,9.1,8.1,10
 32,laborable,10,8,11,7,14.6
 32,laborable,11,2,9,8.5,9.5
@@ -147,6 +149,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 33,domingo,17,3,16,10,18
 33,domingo,18,8,12,10.9,12.1
 33,laborable,6,1,10,10,10
+33,laborable,7,37,6,5,7.5
 33,laborable,8,11,7.6,5.9,8.9
 33,laborable,9,7,7,4.8,8.2
 33,laborable,10,30,7,6,7.9
@@ -166,6 +169,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 33,sábado,23,3,39.7,39.1,40.2
 34,domingo,17,20,10.5,3.8,13
 34,domingo,18,14,14,8.6,28.2
+34,laborable,7,14,4.8,3.8,15.8
 34,laborable,8,5,8.2,7.2,8.3
 34,laborable,9,4,5.5,4.6,7.3
 34,laborable,10,56,7,4.5,8.5
@@ -214,7 +218,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 36,domingo,11,7,21,20.5,22.2
 36,domingo,21,1,6,6,6
 36,laborable,6,26,9.4,6.7,14.8
-36,laborable,7,14,9,8.5,11.4
+36,laborable,7,26,9,4.4,11.4
 36,laborable,9,69,7.5,6.5,8.5
 36,laborable,10,9,8,7.5,10.5
 36,laborable,11,73,8.5,7.5,10
@@ -259,6 +263,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 39,domingo,10,6,33.5,30.3,36.6
 39,domingo,17,10,7.8,6.4,9
 39,domingo,21,4,10.5,9,12
+39,laborable,7,11,5.5,4.8,6.8
 39,laborable,8,9,5.5,4.8,6
 39,laborable,9,2,5.5,4.8,6.3
 39,laborable,10,129,6.5,5,10
@@ -309,7 +314,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 42,domingo,17,5,12.5,12.5,13.5
 42,domingo,18,14,15.7,6.5,39.4
 42,laborable,6,18,11.6,9.1,13.5
-42,laborable,7,17,12.3,9.6,13.1
+42,laborable,7,24,10.8,9.4,12.6
 42,laborable,9,8,7,6.9,9.8
 42,laborable,10,29,7.5,7,9.5
 42,laborable,11,14,7.8,4.6,9.5
@@ -354,7 +359,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 50,sábado,22,1,89,89,89
 51,domingo,17,2,18.5,16,21
 51,domingo,18,1,8,8,8
-51,laborable,7,10,10.6,10.5,11.8
+51,laborable,7,11,10.6,10.5,12
 51,laborable,8,3,10.5,10.5,10.8
 51,laborable,9,12,9.8,8.9,11.5
 51,laborable,10,7,12,7.5,12.8
@@ -371,7 +376,7 @@ linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
 52,domingo,13,8,15,14.9,26.9
 52,domingo,14,4,14.2,13,15
 52,domingo,18,7,13,10.8,15
-52,laborable,7,3,9,6.7,12.3
+52,laborable,7,9,14,11,15
 52,laborable,8,2,10.4,10.2,10.6
 52,laborable,9,6,10.5,10,11.4
 52,laborable,11,8,7.3,5,7.5
@@ -460,6 +465,7 @@ CI2,domingo,12,3,4.5,4.3,4.7
 CI2,domingo,13,5,14.2,14.2,23.9
 CI2,domingo,17,1,16.5,16.5,16.5
 CI2,domingo,18,5,11,10.5,12.5
+CI2,laborable,7,3,3,3,5.5
 CI2,laborable,9,5,8,7,8.5
 CI2,laborable,10,10,6.3,4.7,7.4
 CI2,laborable,11,5,8.5,7.5,10
@@ -494,6 +500,7 @@ CI3,sábado,9,6,8.7,8,9.5
 CI3,sábado,13,9,10.5,8,11.5
 CI4,domingo,17,68,9.3,6.1,12
 CI4,domingo,18,11,12,9,28.7
+CI4,laborable,7,5,6.5,6.5,13
 CI4,laborable,9,7,5.5,4,23.5
 CI4,laborable,10,95,8.5,6.5,11.5
 CI4,laborable,15,8,6.5,4.3,16.5
