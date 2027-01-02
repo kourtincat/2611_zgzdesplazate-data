@@ -1,5 +1,5 @@
 tipo,poste,nombre,linea,veces
-visitas,,,,289
+visitas,,,,290
 poste_consultado,777,Av. San Juan De La Peña N.º 167 / Del Somport,,18
 poste_consultado,616,Pablo Ruiz Picasso N.º 35,,15
 poste_consultado,236,Av. San Juan Bosco N.º 7,,10
@@ -46,12 +46,12 @@ linea,,,21,5
 linea,,,22,5
 linea,,,31,4
 linea,,,25,4
+linea,,,42,3
 linea,,,CI4,3
 linea,,,41,3
 linea,,,57,3
 linea,,,N2,3
 linea,,,53,3
-linea,,,42,2
 linea,,,33,2
 linea,,,34,2
 linea,,,60,2

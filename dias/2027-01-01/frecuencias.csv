@@ -1,0 +1,14 @@
+linea,tipo_dia,hora,intervalos,intervalo_mediano_min,p25_min,p75_min
+23,laborable,12,5,13,13,13.5
+31,laborable,12,3,15,15,15
+33,laborable,12,2,9.5,8.8,10.3
+34,laborable,12,9,10,7.5,11
+35,laborable,12,7,8,7,10
+39,laborable,12,1,9,9,9
+42,laborable,12,47,15,11.8,16
+51,laborable,12,3,14,14,14.3
+52,laborable,12,4,14.3,10,17
+53,laborable,12,2,14.8,14.4,15.1
+C1,laborable,12,2,14.3,14.1,14.4
+CI1,laborable,12,13,8.5,7.5,10.5
+CI3,laborable,12,5,21,9.5,21
